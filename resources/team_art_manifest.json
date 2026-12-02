@@ -1,0 +1,1185 @@
+{
+	"actors": {
+		"ladron": {
+			"baseline": 112,
+			"bounds": [
+				[
+					27,
+					40,
+					73,
+					72
+				],
+				[
+					27,
+					41,
+					73,
+					71
+				],
+				[
+					28,
+					41,
+					72,
+					71
+				],
+				[
+					27,
+					38,
+					73,
+					74
+				],
+				[
+					28,
+					39,
+					72,
+					73
+				],
+				[
+					27,
+					38,
+					73,
+					74
+				],
+				[
+					26,
+					39,
+					74,
+					73
+				],
+				[
+					27,
+					39,
+					73,
+					73
+				],
+				[
+					26,
+					41,
+					75,
+					71
+				],
+				[
+					29,
+					41,
+					71,
+					71
+				],
+				[
+					29,
+					41,
+					69,
+					71
+				],
+				[
+					26,
+					40,
+					74,
+					72
+				],
+				[
+					26,
+					41,
+					75,
+					71
+				],
+				[
+					25,
+					40,
+					77,
+					72
+				],
+				[
+					27,
+					41,
+					74,
+					71
+				],
+				[
+					29,
+					40,
+					70,
+					72
+				],
+				[
+					27,
+					39,
+					74,
+					73
+				],
+				[
+					29,
+					41,
+					71,
+					71
+				],
+				[
+					17,
+					40,
+					92,
+					72
+				],
+				[
+					12,
+					47,
+					104,
+					65
+				],
+				[
+					29,
+					41,
+					70,
+					71
+				],
+				[
+					25,
+					42,
+					78,
+					70
+				],
+				[
+					28,
+					41,
+					72,
+					71
+				],
+				[
+					28,
+					42,
+					73,
+					70
+				],
+				[
+					27,
+					38,
+					74,
+					74
+				],
+				[
+					27,
+					38,
+					73,
+					74
+				],
+				[
+					29,
+					41,
+					71,
+					71
+				],
+				[
+					25,
+					47,
+					78,
+					65
+				],
+				[
+					23,
+					49,
+					83,
+					63
+				],
+				[
+					20,
+					50,
+					86,
+					62
+				],
+				[
+					27,
+					47,
+					74,
+					65
+				],
+				[
+					29,
+					48,
+					71,
+					64
+				],
+				[
+					29,
+					54,
+					71,
+					58
+				],
+				[
+					29,
+					59,
+					70,
+					53
+				],
+				[
+					23,
+					62,
+					81,
+					50
+				],
+				[
+					24,
+					66,
+					80,
+					46
+				],
+				[
+					20,
+					73,
+					89,
+					39
+				],
+				[
+					21,
+					77,
+					86,
+					35
+				],
+				[
+					22,
+					78,
+					84,
+					34
+				],
+				[
+					23,
+					77,
+					82,
+					35
+				]
+			],
+			"cell": 128,
+			"frames": 8,
+			"rows": {
+				"attack": 2,
+				"die": 4,
+				"hurt": 3,
+				"idle": 0,
+				"walk": 1
+			}
+		},
+		"nero": {
+			"baseline": 160,
+			"bounds": [
+				[
+					70,
+					64,
+					52,
+					96
+				],
+				[
+					69,
+					64,
+					53,
+					96
+				],
+				[
+					70,
+					65,
+					53,
+					95
+				],
+				[
+					69,
+					63,
+					54,
+					97
+				],
+				[
+					69,
+					63,
+					55,
+					97
+				],
+				[
+					70,
+					63,
+					52,
+					97
+				],
+				[
+					70,
+					64,
+					52,
+					96
+				],
+				[
+					70,
+					63,
+					52,
+					97
+				],
+				[
+					65,
+					63,
+					63,
+					97
+				],
+				[
+					63,
+					63,
+					66,
+					97
+				],
+				[
+					67,
+					62,
+					59,
+					98
+				],
+				[
+					62,
+					62,
+					68,
+					98
+				],
+				[
+					65,
+					62,
+					63,
+					98
+				],
+				[
+					64,
+					62,
+					64,
+					98
+				],
+				[
+					65,
+					62,
+					62,
+					98
+				],
+				[
+					69,
+					62,
+					55,
+					98
+				],
+				[
+					65,
+					76,
+					63,
+					84
+				],
+				[
+					63,
+					75,
+					66,
+					85
+				],
+				[
+					53,
+					76,
+					86,
+					84
+				],
+				[
+					58,
+					83,
+					76,
+					77
+				],
+				[
+					49,
+					74,
+					93,
+					86
+				],
+				[
+					55,
+					76,
+					83,
+					84
+				],
+				[
+					64,
+					74,
+					63,
+					86
+				],
+				[
+					63,
+					76,
+					66,
+					84
+				],
+				[
+					70,
+					67,
+					51,
+					93
+				],
+				[
+					59,
+					76,
+					75,
+					84
+				],
+				[
+					59,
+					72,
+					74,
+					88
+				],
+				[
+					58,
+					67,
+					76,
+					93
+				],
+				[
+					59,
+					86,
+					74,
+					74
+				],
+				[
+					60,
+					68,
+					71,
+					92
+				],
+				[
+					59,
+					82,
+					73,
+					78
+				],
+				[
+					71,
+					67,
+					51,
+					93
+				],
+				[
+					70,
+					68,
+					51,
+					92
+				],
+				[
+					63,
+					73,
+					65,
+					87
+				],
+				[
+					60,
+					77,
+					72,
+					83
+				],
+				[
+					51,
+					83,
+					89,
+					77
+				],
+				[
+					46,
+					86,
+					99,
+					74
+				],
+				[
+					59,
+					75,
+					75,
+					85
+				],
+				[
+					65,
+					70,
+					62,
+					90
+				],
+				[
+					70,
+					67,
+					52,
+					93
+				],
+				[
+					69,
+					59,
+					54,
+					101
+				],
+				[
+					66,
+					74,
+					60,
+					86
+				],
+				[
+					66,
+					83,
+					60,
+					77
+				],
+				[
+					65,
+					98,
+					62,
+					62
+				],
+				[
+					65,
+					97,
+					63,
+					63
+				],
+				[
+					68,
+					74,
+					56,
+					86
+				],
+				[
+					68,
+					70,
+					56,
+					90
+				],
+				[
+					71,
+					65,
+					51,
+					95
+				],
+				[
+					72,
+					68,
+					48,
+					92
+				],
+				[
+					60,
+					72,
+					72,
+					88
+				],
+				[
+					58,
+					79,
+					75,
+					81
+				],
+				[
+					60,
+					79,
+					73,
+					81
+				],
+				[
+					51,
+					81,
+					90,
+					79
+				],
+				[
+					61,
+					79,
+					70,
+					81
+				],
+				[
+					69,
+					71,
+					54,
+					89
+				],
+				[
+					72,
+					71,
+					48,
+					89
+				],
+				[
+					70,
+					66,
+					53,
+					94
+				],
+				[
+					57,
+					68,
+					78,
+					92
+				],
+				[
+					62,
+					70,
+					68,
+					90
+				],
+				[
+					67,
+					89,
+					59,
+					71
+				],
+				[
+					66,
+					89,
+					59,
+					71
+				],
+				[
+					67,
+					69,
+					59,
+					91
+				],
+				[
+					67,
+					66,
+					57,
+					94
+				],
+				[
+					70,
+					65,
+					52,
+					95
+				],
+				[
+					70,
+					62,
+					52,
+					98
+				],
+				[
+					63,
+					67,
+					65,
+					93
+				],
+				[
+					62,
+					71,
+					68,
+					89
+				],
+				[
+					61,
+					88,
+					69,
+					72
+				],
+				[
+					56,
+					95,
+					80,
+					65
+				],
+				[
+					53,
+					116,
+					86,
+					44
+				],
+				[
+					52,
+					121,
+					88,
+					39
+				],
+				[
+					52,
+					121,
+					89,
+					39
+				]
+			],
+			"cell": 192,
+			"frames": 8,
+			"rows": {
+				"attack": 6,
+				"crouch": 5,
+				"dash": 4,
+				"die": 8,
+				"hurt": 7,
+				"idle": 0,
+				"jump": 3,
+				"run": 2,
+				"walk": 1
+			}
+		},
+		"vigia": {
+			"baseline": 112,
+			"bounds": [
+				[
+					24,
+					40,
+					79,
+					72
+				],
+				[
+					24,
+					39,
+					81,
+					73
+				],
+				[
+					23,
+					39,
+					82,
+					73
+				],
+				[
+					24,
+					40,
+					81,
+					72
+				],
+				[
+					24,
+					39,
+					79,
+					73
+				],
+				[
+					24,
+					40,
+					81,
+					72
+				],
+				[
+					24,
+					40,
+					79,
+					72
+				],
+				[
+					23,
+					40,
+					83,
+					72
+				],
+				[
+					25,
+					36,
+					77,
+					76
+				],
+				[
+					28,
+					35,
+					72,
+					77
+				],
+				[
+					28,
+					35,
+					72,
+					77
+				],
+				[
+					28,
+					36,
+					71,
+					76
+				],
+				[
+					28,
+					35,
+					72,
+					77
+				],
+				[
+					28,
+					35,
+					72,
+					77
+				],
+				[
+					28,
+					35,
+					70,
+					77
+				],
+				[
+					29,
+					36,
+					70,
+					76
+				],
+				[
+					22,
+					37,
+					84,
+					75
+				],
+				[
+					18,
+					21,
+					92,
+					91
+				],
+				[
+					17,
+					25,
+					94,
+					87
+				],
+				[
+					11,
+					39,
+					104,
+					73
+				],
+				[
+					8,
+					53,
+					112,
+					59
+				],
+				[
+					11,
+					48,
+					107,
+					64
+				],
+				[
+					16,
+					46,
+					95,
+					66
+				],
+				[
+					24,
+					38,
+					80,
+					74
+				],
+				[
+					26,
+					39,
+					76,
+					73
+				],
+				[
+					34,
+					37,
+					59,
+					75
+				],
+				[
+					27,
+					41,
+					74,
+					71
+				],
+				[
+					27,
+					47,
+					75,
+					65
+				],
+				[
+					28,
+					46,
+					71,
+					66
+				],
+				[
+					32,
+					48,
+					64,
+					64
+				],
+				[
+					29,
+					45,
+					69,
+					67
+				],
+				[
+					28,
+					41,
+					73,
+					71
+				],
+				[
+					30,
+					44,
+					67,
+					68
+				],
+				[
+					21,
+					59,
+					86,
+					53
+				],
+				[
+					18,
+					64,
+					92,
+					48
+				],
+				[
+					16,
+					68,
+					95,
+					44
+				],
+				[
+					19,
+					68,
+					91,
+					44
+				],
+				[
+					15,
+					76,
+					97,
+					36
+				],
+				[
+					15,
+					76,
+					97,
+					36
+				],
+				[
+					17,
+					76,
+					93,
+					36
+				]
+			],
+			"cell": 128,
+			"frames": 8,
+			"rows": {
+				"attack": 2,
+				"die": 4,
+				"hurt": 3,
+				"idle": 0,
+				"walk": 1
+			}
+		}
+	},
+	"families": {
+		"asteria": {
+			"background": "asteria_background.png",
+			"tiles": "asteria_tiles.png"
+		},
+		"galerias": {
+			"background": "galerias_background.png",
+			"tiles": "galerias_tiles.png"
+		},
+		"refugio": {
+			"background": "refugio_background.png",
+			"tiles": "refugio_tiles.png"
+		}
+	},
+	"generated": {
+		"equipment_source_sha256": "11e54727f819485dc9bea6f955a659b2911f64d59d816b76ce000cca902663bd",
+		"method": "built-in imagegen",
+		"npc_source_sha256": "01108accd30195d3f7632fbe278156245aebf714aedab86ae08a354ef23f27fd",
+		"prompts": "assets/game/PROCEDENCIA.md"
+	},
+	"sources": [
+		{
+			"path": "Assets/Player/Nero/Nero_Animaciones_8x9_8frames_Corregido.png",
+			"sha256": "6cc67233abfd551c6c2d1924c0dba2b8e4890f1fe93dde5711462e621dc20a75",
+			"size": [
+				6144,
+				6912
+			]
+		},
+		{
+			"path": "Assets/Enemigos/Vigia_de_Ceniza_8x5.png",
+			"sha256": "e50a678e6bcc921a4cf683a2a3f6850e70eb832549625d3f35df6508cc4ffe98",
+			"size": [
+				1536,
+				960
+			]
+		},
+		{
+			"path": "Assets/Enemigos/Ladron_de_Resonancia_8x5.png",
+			"sha256": "f6b8e926e4f917c4420064ce75e7f035a71c5745d1813127fa5f8e6104ead36f",
+			"size": [
+				1536,
+				960
+			]
+		},
+		{
+			"path": "Assets/Fondos_Mundos_Asteria/Mundo_01_Refugio_de_Ceniza/Fondo_Lejano.png",
+			"sha256": "01dafb08949d7e59994e362239c83582504ac3bbb52566a456524a34f0c933ac",
+			"size": [
+				1672,
+				941
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Terreno/Refugio_Tileset_128.png",
+			"sha256": "298276fdff9b9fa4dadc402f764a9dfb2f7fd45245174ef6df086c3851d1890a",
+			"size": [
+				1024,
+				512
+			]
+		},
+		{
+			"path": "Assets/Fondos_Mundos_Asteria/Mundo_02_Galerias_Hundidas/Fondo_Lejano.png",
+			"sha256": "dcadfdbfc0c3cdb062493829398f4f75ce3a7568073317c70bfa872e81f2d6c9",
+			"size": [
+				1672,
+				941
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Terreno/Galerias_Hundidas_Tileset_128.png",
+			"sha256": "c97408c32ae925440abecca8f40ec88b4bfae8fdf8b6010efe9c50c95d0d499a",
+			"size": [
+				512,
+				512
+			]
+		},
+		{
+			"path": "Assets/Fondos_Mundos_Asteria/Mundo_07_Ciudad_Original/Fondo_Lejano.png",
+			"sha256": "0d1012fee233192f51d5b39d8418d0b63afdeccfc24b8187cf8f4771aace5824",
+			"size": [
+				1672,
+				941
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_7_Ciudad_Original/Terreno/Ciudad_Original_Tileset_128.png",
+			"sha256": "d1f7a0f97568912b697866bd1c05840ed330a3f229eb12e9ec87d762baa4dcc0",
+			"size": [
+				512,
+				512
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Caseta.png",
+			"sha256": "de578ce9b32354e13f617e9b99e30fadad7f9ec9763e26fe751a27405bf31822",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Capsula_Abierta.png",
+			"sha256": "b3d60f395138765c8873c01512a5832053cf93af71fa58f6283e7ba8ff8e252e",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Escombros.png",
+			"sha256": "9932481503a3fd5c3e53dcb12c15df960b89c049a76a12dcc13609222406b71b",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Columna.png",
+			"sha256": "9374201bc58c8f9ad9495356fef284cdcde3f4219bfc85aa72e977584a3f4b3a",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Barril.png",
+			"sha256": "5b5b6c89c520f441b9d4932a44f1fc552c611dbcc4cfb330d92f870cadc2083b",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Banco_de_Trabajo.png",
+			"sha256": "c8f9e5fecf274483862d825b849ea2d91ff6fd33bc46c767f367f65c62f8704f",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Puerta_Cerrada.png",
+			"sha256": "e0f6cab6741c85409574feb2f5c62d999e20d9b8525159914e7d7fe25f0ce0de",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Arco.png",
+			"sha256": "e210c437cfd01ab6bb881838092da5d856a4faba484ecb75d759ff53e25b9c4a",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Tuberia.png",
+			"sha256": "38ddb25b1ff03ca2b955947af91071702b6b16d37f445b1fecf53bd5eb35953e",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_1_Refugio_de_Ceniza/Objetos/Cajas.png",
+			"sha256": "1075dbd1259254e211913103daaa0242e7e9a527c6b2b9f6bcdc5e3b1696fc59",
+			"size": [
+				768,
+				768
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Objetos/Plataforma_Presente.png",
+			"sha256": "790690484850c281e2a6aaf66831beaead02587d22e39d448cf8c0648628198a",
+			"size": [
+				256,
+				256
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Objetos/Plataforma_Recordada.png",
+			"sha256": "97b086069383ceb72c060e3040610c6cf30289b9570acfeb1ab731f59345c13c",
+			"size": [
+				256,
+				256
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Objetos/Mecanismo_Presente.png",
+			"sha256": "022e3fddeb6844a653c54ca0d9097f844fee8303233761555c883c34d286169f",
+			"size": [
+				256,
+				256
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Objetos/Mecanismo_Recordado.png",
+			"sha256": "4c61e6b2890fe0c97c8caa9ab2e6ef47c1f602d2d2319b1e099a1aa33a6ac1f5",
+			"size": [
+				256,
+				256
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Objetos/Puerta_Presente.png",
+			"sha256": "6d982931b7300aa12aa9e078ea84b205003f792e45d80c29a69ae8cea22996d3",
+			"size": [
+				256,
+				256
+			]
+		},
+		{
+			"path": "Assets/World/Mundo_2_Galerias_Hundidas/Objetos/Puerta_Recordada.png",
+			"sha256": "a926adeedc77c89dc5fd4c216bca47150b2bf613f87abbf9af3fee6b2f280c07",
+			"size": [
+				256,
+				256
+			]
+		}
+	],
+	"version": "arte-v02"
+}

@@ -1,0 +1,25 @@
+{
+  "version": "0.5.0-e09-e10",
+  "date": "2026-11-25",
+  "godot": "4.7.2.stable",
+  "tests": 104,
+  "assertions": 1349,
+  "status": "pending_result_review",
+  "files": [
+    {
+      "path": "entregas/Ecos-E09-E10.exe",
+      "bytes": 119528616,
+      "sha256": "e6947cd1b297ac25296b323eb2b5dc57ae684d82a62dc93a81e9dde1476867af"
+    },
+    {
+      "path": "entregas/Probar-E09-E10.cmd",
+      "bytes": 52,
+      "sha256": "62728493593d8d2420ad9f09b31b37436a9b219a8c54ba3b6279a4647e39bfc9"
+    },
+    {
+      "path": "entregas/Probar-Finales.cmd",
+      "bytes": 53,
+      "sha256": "23070f04d7f982eb83ae1c5bb8110897f59318d3800275066be7ff5140259c42"
+    }
+  ]
+}

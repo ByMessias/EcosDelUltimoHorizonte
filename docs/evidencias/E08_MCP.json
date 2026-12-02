@@ -1,0 +1,35 @@
+{
+  "date": "2026-10-27",
+  "project": {
+    "name": "EcosDelUltimoHorizonte",
+    "path": "C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte",
+    "godotVersion": "4.7.2.stable.official.ed1daf0bf",
+    "structure": {
+      "scenes": 62,
+      "scripts": 144,
+      "assets": 121,
+      "other": 348
+    }
+  },
+  "scene": "scenes/e08_review.tscn",
+  "debug": {
+    "output": [
+      "Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\r",
+      "",
+      "OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU\r",
+      ""
+    ],
+    "errors": []
+  },
+  "final_stop": {
+    "ready_line": "E08_REVIEW_READY: S08 · H1/H3 preparadas, guardado aislado",
+    "errors": []
+  },
+  "capabilities_used": [
+    "get_project_info",
+    "run_project",
+    "get_debug_output",
+    "stop_project"
+  ],
+  "note": "La línea de disponibilidad y la lista final de errores se observaron en stop_project. Las capturas provienen de Godot por CLI; no se atribuye entrada de controles ni captura a MCP."
+}

@@ -1,0 +1,444 @@
+{
+  "S01": {
+	"name": "Refugio",
+	"width": 520,
+	"spawn": [
+	  64,
+	  144
+	],
+	"hint": "A/D o palanca: mover · Espacio/A: salto · F/Y: hablar y descansar. Canal →",
+	"solids": [
+	  [
+		0,
+		144,
+		520,
+		100
+	  ]
+	],
+	"enemies": [],
+	"echoes": [],
+	"gates": [],
+	"points": [
+	  {
+		"id": "S01_CP",
+		"at": [
+		  64,
+		  144
+		],
+		"kind": "checkpoint",
+		"label": "Descansar"
+	  },
+	  {
+		"id": "ORUN",
+		"at": [
+		  150,
+		  144
+		],
+		"kind": "talk",
+		"label": "Orun"
+	  },
+	  {
+		"id": "LYRA",
+		"at": [
+		  230,
+		  144
+		],
+		"kind": "talk",
+		"label": "Lyra"
+	  },
+	  {
+		"id": "S01_S06",
+		"at": [
+		  360,
+		  144
+		],
+		"kind": "shortcut_return",
+		"label": "Atajo: compuerta"
+	  },
+	  {
+		"id": "S01_S02",
+		"at": [
+		  480,
+		  144
+		],
+		"kind": "door",
+		"to": "S02",
+		"spawn": [
+		  40,
+		  144
+		],
+		"label": "Canal →"
+	  }
+	]
+  },
+  "S02": {
+	"name": "Canal",
+	"width": 520,
+	"spawn": [
+	  40,
+	  144
+	],
+	"hint": "E/LT crea el Eco blanco. Espacio/A: salto. Ámbar avisa el final. Coste 0.",
+	"solids": [
+	  [
+		0,
+		144,
+		180,
+		100
+	  ],
+	  [
+		340,
+		144,
+		180,
+		100
+	  ]
+	],
+	"enemies": [],
+	"gates": [],
+	"echoes": [
+	  {
+		"id": "S02_E01",
+		"at": [
+		  220,
+		  134
+		],
+		"powered": true
+	  },
+	  {
+		"id": "S02_E02",
+		"at": [
+		  300,
+		  134
+		],
+		"powered": true
+	  }
+	],
+	"points": [
+	  {
+		"id": "S02_S01",
+		"at": [
+		  28,
+		  144
+		],
+		"kind": "door",
+		"to": "S01",
+		"spawn": [
+		  450,
+		  144
+		],
+		"label": "← Refugio"
+	  },
+	  {
+		"id": "S02_ARCHIVE",
+		"at": [
+		  390,
+		  144
+		],
+		"kind": "archive",
+		"label": "Archivo"
+	  },
+	  {
+		"id": "S02_S03",
+		"at": [
+		  480,
+		  144
+		],
+		"kind": "door",
+		"to": "S03",
+		"spawn": [
+		  40,
+		  144
+		],
+		"label": "Taller →"
+	  }
+	]
+  },
+  "S03": {
+	"name": "Taller abandonado",
+	"width": 640,
+	"spawn": [
+	  40,
+	  144
+	],
+	"hint": "Clic/X: ataque; mantén: carga. Q/RB: cura quieto. Mayús/B: esquiva. Registro arriba.",
+	"solids": [
+	  [
+		0,
+		144,
+		640,
+		100
+	  ],
+	  [
+		260,
+		120,
+		40,
+		24
+	  ],
+	  [
+		300,
+		100,
+		100,
+		10
+	  ]
+	],
+	"enemies": [
+	  [
+		210,
+		144
+	  ],
+	  [
+		480,
+		144
+	  ]
+	],
+	"echoes": [],
+	"gates": [
+	  {
+		"id": "S03_GATE_S05",
+		"at": [
+		  334,
+		  75
+		],
+		"size": [
+		  12,
+		  50
+		]
+	  }
+	],
+	"points": [
+	  {
+		"id": "S03_S02",
+		"at": [
+		  28,
+		  144
+		],
+		"kind": "door",
+		"to": "S02",
+		"spawn": [
+		  450,
+		  144
+		],
+		"label": "← Canal"
+	  },
+	  {
+		"id": "S03_S05",
+		"at": [
+		  372,
+		  100
+		],
+		"kind": "branch",
+		"to": "S05",
+		"spawn": [
+		  40,
+		  144
+		],
+		"label": "Registro ↑",
+		"gate": "S03_GATE_S05"
+	  },
+	  {
+		"id": "S03_S04",
+		"at": [
+		  600,
+		  144
+		],
+		"kind": "door",
+		"to": "S04",
+		"spawn": [
+		  40,
+		  144
+		],
+		"label": "Centinela →"
+	  }
+	]
+  },
+  "S04": {
+	"name": "Centinela",
+	"width": 520,
+	"spawn": [
+	  40,
+	  144
+	],
+	"hint": "Anticipa el barrido amarillo; rodea y golpea durante la recuperación.",
+	"solids": [
+	  [
+		0,
+		144,
+		520,
+		100
+	  ]
+	],
+	"enemies": [],
+	"gates": [],
+	"echoes": [
+	  {
+		"id": "S04_E01",
+		"at": [
+		  250,
+		  94
+		],
+		"powered": true
+	  }
+	],
+	"points": [
+	  {
+		"id": "S04_S03",
+		"at": [
+		  28,
+		  144
+		],
+		"kind": "arena_door",
+		"to": "S03",
+		"spawn": [
+		  565,
+		  144
+		],
+		"label": "← Taller"
+	  },
+	  {
+		"id": "S04_S06",
+		"at": [
+		  480,
+		  144
+		],
+		"kind": "arena_door",
+		"to": "S06",
+		"spawn": [
+		  40,
+		  144
+		],
+		"label": "Compuerta →"
+	  }
+	]
+  },
+  "S05": {
+	"name": "Registro cerrado",
+	"width": 420,
+	"spawn": [
+	  40,
+	  144
+	],
+	"hint": "Ramal opcional. El registro y la mejora son únicos y quedan guardados.",
+	"solids": [
+	  [
+		0,
+		144,
+		420,
+		100
+	  ],
+	  [
+		150,
+		120,
+		32,
+		24
+	  ]
+	],
+	"enemies": [
+	  [
+		220,
+		144
+	  ]
+	],
+	"echoes": [],
+	"gates": [],
+	"points": [
+	  {
+		"id": "S05_S03",
+		"at": [
+		  28,
+		  144
+		],
+		"kind": "door",
+		"to": "S03",
+		"spawn": [
+		  372,
+		  100
+		],
+		"label": "← Taller"
+	  },
+	  {
+		"id": "S05_RECORD",
+		"at": [
+		  330,
+		  144
+		],
+		"kind": "record",
+		"label": "Registro y vitalidad"
+	  }
+	]
+  },
+  "S06": {
+	"name": "Compuerta",
+	"width": 640,
+	"spawn": [
+	  40,
+	  144
+	],
+	"hint": "H1: mantén clic/X y suelta junto a la marca violeta. No cuesta energía.",
+	"solids": [
+	  [
+		0,
+		144,
+		640,
+		100
+	  ]
+	],
+	"enemies": [],
+	"echoes": [],
+	"gates": [
+	  {
+		"id": "S06_GATE_EXIT",
+		"at": [
+		  190,
+		  84
+		],
+		"size": [
+		  12,
+		  120
+		]
+	  }
+	],
+	"points": [
+	  {
+		"id": "S06_S04",
+		"at": [
+		  28,
+		  144
+		],
+		"kind": "door",
+		"to": "S04",
+		"spawn": [
+		  450,
+		  144
+		],
+		"label": "← Centinela"
+	  },
+	  {
+		"id": "S06_CP",
+		"at": [
+		  380,
+		  144
+		],
+		"kind": "checkpoint",
+		"label": "Descansar"
+	  },
+	  {
+		"id": "S06_SHORTCUT",
+		"at": [
+		  480,
+		  144
+		],
+		"kind": "shortcut",
+		"label": "Abrir atajo al Refugio"
+	  },
+	  {
+		"id": "S06_END",
+		"at": [
+		  595,
+		  144
+		],
+		"kind": "end",
+		"label": "Fin del fragmento v0.1"
+	  }
+	]
+  }
+}

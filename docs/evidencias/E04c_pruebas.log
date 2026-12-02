@@ -1,0 +1,208 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Inicialización del proyecto (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Escaneando la estructura del archivo...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Cargando nombres de clases globales...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verificando GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creando scripts de carga automática...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Inicializando plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Iniciando escaneo de archivos...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | Started Registrando clases globales... (7 steps)[39m[0m
+[   0% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  12% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  25% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  37% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  50% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  62% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[  75% ] [90m[1mupdate_scripts_classes[22m | [39m[0m
+[92m[ DONE ][39m [1mupdate_scripts_classes[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Cargando editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Cargando diseño del editor...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Cargando docks...[39m[0m
+[  33% ] [90m[1mloading_editor_layout[22m | Reabriendo escenas...[39m[0m
+[  50% ] [90m[1mloading_editor_layout[22m | Cargando el diseño del editor central...[39m[0m
+[  66% ] [90m[1mloading_editor_layout[22m | Cargando Layout de la ventana del plugin...[39m[0m
+[  83% ] [90m[1mloading_editor_layout[22m | Diseño del editor listo.[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+[4m
+
+res://tests/test_e01.gd
+[0m* test_main_scene_can_start
+E01_READY: escena mínima cargada
+* test_failure_detector
+[1m2/2 passed.
+[0m[4m
+
+res://tests/test_e02.gd
+[0m* test_walk_wall_and_recovery
+E02_READY: recorrido de movimiento
+* test_jump_height_and_no_double_jump
+E02_READY: recorrido de movimiento
+* test_coyote_window_and_expiry
+E02_READY: recorrido de movimiento
+* test_jump_buffer_before_landing
+E02_READY: recorrido de movimiento
+* test_ground_dodge_cooldown_and_air_rejection
+E02_READY: recorrido de movimiento
+* test_keyboard_and_gamepad_bindings
+E02_READY: recorrido de movimiento
+* test_keyboard_and_synthetic_pad_move_same_distance
+E02_READY: recorrido de movimiento
+* test_buffer_expires_and_invulnerability_ends
+E02_READY: recorrido de movimiento
+* test_camera_tracks_and_ceiling_does_not_trap
+E02_READY: recorrido de movimiento
+[1m9/9 passed.
+[0m[4m
+
+res://tests/test_e03.gd
+[0m* test_powered_zero_energy_and_range
+E03_READY: tres situaciones de Eco
+* test_waiting_no_charge_and_materialize_after_exit
+E03_READY: tres situaciones de Eco
+* test_wait_cancels_when_leaving_range
+E03_READY: tres situaciones de Eco
+* test_personal_energy_limit_and_preview
+E03_READY: tres situaciones de Eco
+* test_warning_expiry_and_fall_recovery
+E03_READY: tres situaciones de Eco
+* test_pause_freezes_and_exit_clears
+E03_READY: tres situaciones de Eco
+* test_wall_blocks_target
+E03_READY: tres situaciones de Eco
+* test_cross_powered_gap_with_zero_energy
+E03_READY: tres situaciones de Eco
+[1m8/8 passed.
+[0m[4m
+
+res://tests/test_e04_combat.gd
+[0m* test_damage_grace_dodge_and_death
+E02_READY: recorrido de movimiento
+* test_heal_cost_completion_and_interruption
+E02_READY: recorrido de movimiento
+* test_combo_charge_and_air_no_bounce
+E02_READY: recorrido de movimiento
+* test_regeneration_delay_and_cap
+E02_READY: recorrido de movimiento
+[1m4/4 passed.
+[0m[4m
+
+res://tests/test_e04_enemy.gd
+[0m* test_attack_multi_target_rewards_once_and_no_repeat_hit
+E02_READY: recorrido de movimiento
+* test_telegraph_before_jump_and_charged_interrupts
+E02_READY: recorrido de movimiento
+* test_contact_only_once_during_leap
+E02_READY: recorrido de movimiento
+[1m3/3 passed.
+[0m[4m
+
+res://tests/test_e04_save.gd
+[0m* test_roundtrip_and_previous_snapshot
+* test_corruption_recovers_without_destroying_backup
+* test_invalid_payload_rejected_and_temporary_ignored
+* test_both_corrupt_preserved_and_checksum_detects_tamper
+* test_unique_object_transaction_and_reload
+[1m5/5 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m
+Totals
+------
+Scripts               6
+Tests                31
+Passing Tests        31
+Asserts             129
+Time              14.144s
+
+
+[32m---- All tests passed! ----
+[0m
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Inicialización del proyecto (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Escaneando la estructura del archivo...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Cargando nombres de clases globales...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verificando GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creando scripts de carga automática...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Inicializando plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Iniciando escaneo de archivos...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1msavepack[22m | Started Empaquetando (102 steps)[39m[0m
+[   1% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-d2b79c8e7260d5ee4eb26d42c5595fe7-combat_settings.res[39m[0m
+[   4% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-9bfb1eb5e73deadf1d9ba7041807e0ee-echo_settings.res[39m[0m
+[   8% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-61c4fba4e855f948693e64164ebe80e1-nero_movement.res[39m[0m
+[  12% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-b91871b11de624d6b333e025305a55c3-stalker_settings.res[39m[0m
+[  15% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7e7cb4d7f3635a2618846126928904f1-e01_smoke.scn[39m[0m
+[  19% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-fc15ac07fd18f3d5ae0074e20f2eb34c-e02_movement.scn[39m[0m
+[  23% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-bb345893a4b5248a2a24854b1e3adba5-e03_echo.scn[39m[0m
+[  26% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-7b24358bba786d02d8db9656965718fb-e04_combat.scn[39m[0m
+[  30% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/exported/133200997/export-df938a2cc9d1da5ca8d3fd509112f359-nero.scn[39m[0m
+[  33% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/campaign_progress.gdc[39m[0m
+[  37% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/combat_room.gdc[39m[0m
+[  40% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/combat_settings.gdc[39m[0m
+[  44% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/e01_smoke.gdc[39m[0m
+[  48% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_controller.gdc[39m[0m
+[  51% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_pause.gdc[39m[0m
+[  55% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_platform.gdc[39m[0m
+[  59% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_room.gdc[39m[0m
+[  62% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_settings.gdc[39m[0m
+[  66% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/movement_room.gdc[39m[0m
+[  69% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/movement_settings.gdc[39m[0m
+[  73% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/nero.gdc[39m[0m
+[  76% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/nero_combat.gdc[39m[0m
+[  80% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/save_store.gdc[39m[0m
+[  84% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/stalker.gdc[39m[0m
+[  87% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/stalker_settings.gdc[39m[0m
+[  91% ] [90m[1msavepack[22m | Almacenando Archivo: res://tool_versions.json[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://tool_versions.example.json[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://resources/combat_settings.tres.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://resources/echo_settings.tres.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://resources/nero_movement.tres.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://resources/stalker_settings.tres.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scenes/e01_smoke.tscn.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scenes/e02_movement.tscn.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scenes/e03_echo.tscn.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scenes/e04_combat.tscn.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scenes/nero.tscn.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/campaign_progress.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/combat_room.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/combat_settings.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/e01_smoke.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_controller.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_pause.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_platform.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_room.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/echo_settings.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/movement_room.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/movement_settings.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/nero.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/nero_combat.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/save_store.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/stalker.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://scripts/stalker_settings.gd.remap[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/global_script_class_cache.cfg[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://.godot/uid_cache.bin[39m[0m
+[  95% ] [90m[1msavepack[22m | Almacenando Archivo: res://project.binary[39m[0m
+[92m[ DONE ][39m [1msavepack[22m
+[0m
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+E04_READY: combate y persistencia
+E04_EXPORT_LOOP: PASS

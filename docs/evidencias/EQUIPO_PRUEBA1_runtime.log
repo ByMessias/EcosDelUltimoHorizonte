@@ -1,0 +1,31 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+SCENE: res://Ecenas/Mundo_1_Refugio_de_Ceniza.tscn player=(235.0, 262.0316) floor=true scale=(0.466473, 0.491874)
+ANIMATIONS: ["Attack", "Crouch", "Damage", "Dash", "Die", "Idle", "Jump", "Run", "Walk"]
+ANIM: Attack frames=8 fps=12.0 loop=false
+ANIM: Crouch frames=8 fps=8.0 loop=false
+ANIM: Damage frames=8 fps=10.0 loop=false
+ANIM: Dash frames=8 fps=14.0 loop=false
+ANIM: Die frames=8 fps=8.0 loop=false
+ANIM: Idle frames=8 fps=7.0 loop=true
+ANIM: Jump frames=8 fps=10.0 loop=false
+ANIM: Run frames=8 fps=12.0 loop=true
+ANIM: Walk frames=8 fps=10.0 loop=true
+ATTACK_SIDE: facing=-1 center_dx=40.6923217773438 halfwidth=60.9263828561125
+ATTACK_SIDE: facing=1 center_dx=79.8760681152344 halfwidth=60.9263828561125
+AIR_DASH: true
+SCENE: res://Ecenas/Mundo_2_Galerias_Hundidas.tscn player=(377.0, 181.9728) floor=true scale=(0.599045, 0.5855)
+ANIMATIONS: ["Attack", "Crouch", "Damage", "Dash", "Die", "Idle", "Jump", "Run", "Walk"]
+ANIM: Attack frames=8 fps=12.0 loop=false
+ANIM: Crouch frames=8 fps=8.0 loop=false
+ANIM: Damage frames=8 fps=10.0 loop=false
+ANIM: Dash frames=8 fps=14.0 loop=false
+ANIM: Die frames=8 fps=8.0 loop=false
+ANIM: Idle frames=8 fps=7.0 loop=true
+ANIM: Jump frames=8 fps=10.0 loop=false
+ANIM: Run frames=8 fps=12.0 loop=true
+ANIM: Walk frames=8 fps=10.0 loop=true
+ATTACK_SIDE: facing=-1 center_dx=52.2571411132813 halfwidth=78.2417024209572
+ATTACK_SIDE: facing=1 center_dx=102.576904296875 halfwidth=78.2417024209572
+AIR_DASH: true
+REVIEW_RUNTIME_COMPLETED

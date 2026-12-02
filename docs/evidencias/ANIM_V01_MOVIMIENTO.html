@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="es"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ecos · Revisión de movimiento</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui;background:#101b23;color:#e0dacb}body{max-width:1050px;margin:40px auto;padding:0 20px}h1{font-size:30px;font-weight:600}p{line-height:1.6;color:#b5c3c1}button,select{font:inherit;padding:10px 14px;border:1px solid #74674f;border-radius:5px;background:#182831;color:#e0dacb}button{cursor:pointer}button:focus-visible,select:focus-visible{outline:2px solid #8ae0ce}nav{display:flex;gap:10px;flex-wrap:wrap;margin:20px 0}figure{margin:0;border:1px solid #74674f;background:#080f14}img{width:100%;height:auto;display:block;image-rendering:pixelated;aspect-ratio:16/9}figcaption{padding:12px;color:#8ae0ce}a{color:#cdb17b}small{color:#a7b7b4}
+</style>
+<h1>Ecos del Último Horizonte · Animaciones V01</h1>
+<p>Capturas reales de Godot: ocho instantes por acción. Esta secuencia muestreada sirve para inspeccionar poses y efectos. Para valorar la fluidez y jugar, usa los accesos de la versión exportada.</p>
+<nav aria-label="Acciones"><button id="prev" aria-label="Acción anterior">←</button><select id="actions" aria-label="Elegir acción"></select><button id="next" aria-label="Acción siguiente">→</button><button id="play">Pausar</button></nav>
+<figure><img id="frame" alt="Captura de animación del juego"><figcaption id="caption" aria-live="polite"></figcaption></figure>
+<p><a href="../../entregas/Probar-Animaciones.cmd">Visor de 17 muestras en Godot</a> · <a href="../../entregas/Jugar-Animaciones.cmd">Prueba jugable aislada con H1/H3</a> · <a href="../ANIMACIONES_V01.md">Guía de revisión</a></p>
+<small>Tab/Shift+Tab cambia de muestra en Godot; R la repite. F8 reduce movimiento y estelas. Mara y Horizonte siguen siendo vistas previas para E09.</small>
+<script>
+const names=['Reposo y personajes','Carrera y apoyos','Salto y aterrizaje','Esquiva y estela','Combo de dos golpes','Carga y ruptura H1','Reacción al daño','Curación','Pulso de Eco','Acechador: salto','Centinela: barrido','Guardián: aviso y estocada','Devorador: vínculo','Derrota del enemigo','Encuentro combinado','Mara y Horizonte: vistas previas','Derrota de Nero'];
+const times=[.35,.50,.55,.65,.85,1.05,1.25,1.7];let page=0,elapsed=0,playing=true,last=performance.now(),lastFrame=-1;
+const select=document.querySelector('#actions'),img=document.querySelector('#frame'),caption=document.querySelector('#caption');
+names.forEach((name,i)=>select.add(new Option(`${i+1}. ${name}`,i)));
+function choose(index){page=(index+names.length)%names.length;select.value=page;elapsed=0;lastFrame=-1;render()}
+function render(){let index=0;for(let i=0;i<times.length;i++)if(elapsed>=times[i])index=i;if(index===lastFrame)return;lastFrame=index;img.src=`ANIM_V01_frames/${String(page).padStart(2,'0')}_${String(index).padStart(2,'0')}.png`;img.alt=`${names[page]}, instante ${times[index].toFixed(2)} segundos`;caption.textContent=`${names[page]} · ${times[index].toFixed(2)} s · captura ${index+1}/8`}
+select.onchange=()=>choose(Number(select.value));document.querySelector('#prev').onclick=()=>choose(page-1);document.querySelector('#next').onclick=()=>choose(page+1);document.querySelector('#play').onclick=e=>{playing=!playing;e.target.textContent=playing?'Pausar':'Reproducir'};
+function tick(now){if(playing)elapsed=(elapsed+Math.min((now-last)/1000,.1))%2;last=now;render();requestAnimationFrame(tick)}
+choose(0);requestAnimationFrame(tick);
+</script></html>

@@ -1,0 +1,17 @@
+.godot/
+.tools/
+entregas/
+*.local.json
+docs/referencia/.gdignore
+
+# Credenciales y ajustes privados del equipo.
+.env
+.env.*
+!.env.example
+export_credentials.cfg
+*.p12
+*.pfx
+*.key
+
+# Partidas o copias locales colocadas accidentalmente en la raíz.
+/campaign*.json*

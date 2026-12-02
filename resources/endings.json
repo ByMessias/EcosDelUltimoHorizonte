@@ -1,0 +1,17 @@
+{
+  "ARCHIVO": {
+    "title": "Archivo · Un mundo conservado",
+    "cost": "Restaurar las manifestaciones mantiene su continuidad bajo el control del núcleo y limita su autonomía. Veya y Mara conservan su continuidad resonante sometida a esa sincronización.",
+    "epilogue": "Nero entrega el control de la red al Archivo. Las calles recuperan sus manifestaciones y Veya vuelve a escuchar las voces del barrio.\n\nEl núcleo decide qué recuerdos pueden coexistir. Mara acepta la continuidad que había temido perder. La ciudad permanece, pero cambiar exige permiso. Nero recuerda los caminos compartidos y el precio de haberlos conservado."
+  },
+  "OLVIDO": {
+    "title": "Olvido · El silencio del núcleo",
+    "cost": "Apagar abruptamente pierde los archivos resonantes y extingue a Veya y la continuidad resonante de Mara. Los recuerdos biológicos y las huellas ordinarias del mundo permanecen.",
+    "epilogue": "El Horizonte queda en silencio. Las manifestaciones del barrio se extinguen; Veya ya no responde y la continuidad resonante de Mara termina. Los archivos sostenidos por la red se pierden.\n\nOrun y Lyra recorren las calles físicas. Nada borra lo que vivieron ni las huellas ordinarias de quienes las habitaron. Nero conserva su memoria biológica y afronta un futuro sin la promesa de recuperarlo todo."
+  },
+  "TRANSFORMACION": {
+    "title": "Transformación · Lo que podemos llevar",
+    "cost": "Exportar información parcial permite una despedida, pero extingue las manifestaciones y destruye irreversiblemente la interfaz resonante de Nero. Veya no resucita y la grabación no contiene una copia consciente. Nero conserva cuerpo y memoria biológica.",
+    "epilogue": "El aislamiento de Orun y el trazado de Lyra contienen la descarga ensayada en el laboratorio. Veya deja su relato por decisión propia y se despide antes de que su manifestación se extinga. El soporte ordinario conserva información parcial, no una copia consciente.\n\nLa interfaz de Nero se destruye. Ya no puede conducir Ecos; su cuerpo y su memoria biológica permanecen. Junto a Lyra y Orun comienza a construir caminos que podrán cambiar sin pedir permiso al pasado."
+  }
+}

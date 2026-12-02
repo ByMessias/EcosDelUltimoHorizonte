@@ -1,0 +1,42 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+[4m
+
+res://tests/test_art_v02.gd
+[0m* test_attack_and_charge_visuals_do_not_change_combat_clock
+SECTOR_READY: 18 salas · E06 · MAPA / DEPURACIÓN
+E06_READY: 18 salas; H3 y jefes posteriores simulados
+* test_animations_follow_damage_heal_pulse_and_pause
+SECTOR_READY: 18 salas · E06 · MAPA / DEPURACIÓN
+E06_READY: 18 salas; H3 y jefes posteriores simulados
+* test_every_room_has_art_and_preserves_geometry_registry
+SECTOR_READY: 18 salas · E06 · MAPA / DEPURACIÓN
+E06_READY: 18 salas; H3 y jefes posteriores simulados
+* test_enemy_death_removes_collision_while_art_finishes
+SECTOR_READY: 18 salas · E06 · MAPA / DEPURACIÓN
+E06_READY: 18 salas; H3 y jefes posteriores simulados
+[33m    --- Awaiting 0.6 seconds  ---
+[0m[1m4/4 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m
+Totals
+------
+Scripts               1
+Tests                 4
+Passing Tests         4
+Asserts              92
+Time              3.147s
+
+
+[32m---- All tests passed! ----
+[0m

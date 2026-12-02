@@ -1,0 +1,9 @@
+Lee AGENTS.md, PLAN_8_SEMANAS.md, docs/ALCANCE_V8.md, docs/ESTADO.md y la ficha E00 de docs/ETAPAS_Y_PROMPTS.md.
+
+Trabajaremos tres personas con experiencia inicial, veinte horas por semana cada una, durante ocho semanas. Tu función es implementar y verificar tareas pequeñas; nosotros revisamos el resultado antes de autorizar la siguiente etapa.
+
+Ejecuta solamente E00. Inspecciona la carpeta y conserva todos los cambios existentes. Prepara el alcance de la edición breve, asignaciones todavía pendientes, tareas iniciales y riesgos concretos. No instales herramientas, no conectes servicios ni comiences a programar el juego en esta etapa.
+
+La edición de dieciocho salas es una propuesta para confirmar, no una aceptación ya registrada. Si el equipo exige las setenta y dos salas originales, explica la incompatibilidad con este presupuesto y registra la decisión pendiente, sin alterar silenciosamente el calendario.
+
+Devuelve una lista breve y concreta de lo que debemos revisar para cerrar E00. Actualiza docs/ESTADO.md como pendiente de revisión humana; nunca te asignes nuestra aprobación.

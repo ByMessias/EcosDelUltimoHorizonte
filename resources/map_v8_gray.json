@@ -1,0 +1,1344 @@
+{
+  "S01": {
+    "name": "Refugio",
+    "width": 520,
+    "spawn": [
+      64,
+      144
+    ],
+    "hint": "A/D o palanca: mover · Espacio/A: salto · F/Y: hablar y descansar. Canal →",
+    "solids": [
+      [
+        0,
+        144,
+        520,
+        100
+      ]
+    ],
+    "enemies": [],
+    "echoes": [],
+    "gates": [],
+    "points": [
+      {
+        "id": "S01_CP",
+        "at": [
+          64,
+          144
+        ],
+        "kind": "checkpoint",
+        "label": "Descansar"
+      },
+      {
+        "id": "ORUN",
+        "at": [
+          150,
+          144
+        ],
+        "kind": "talk",
+        "label": "Orun"
+      },
+      {
+        "id": "LYRA",
+        "at": [
+          230,
+          144
+        ],
+        "kind": "talk",
+        "label": "Lyra"
+      },
+      {
+        "id": "S01_S06",
+        "at": [
+          360,
+          144
+        ],
+        "kind": "map_shortcut_return",
+        "label": "Atajo: compuerta",
+        "link_id": "S06_TO_S01",
+        "to": "S06",
+        "spawn": [
+          480,
+          144
+        ]
+      },
+      {
+        "id": "S01_S02",
+        "at": [
+          480,
+          144
+        ],
+        "kind": "door",
+        "to": "S02",
+        "spawn": [
+          40,
+          144
+        ],
+        "label": "Canal →"
+      }
+    ]
+  },
+  "S02": {
+    "name": "Canal",
+    "width": 520,
+    "spawn": [
+      40,
+      144
+    ],
+    "hint": "E/LT crea el Eco blanco. Espacio/A: salto. Ámbar avisa el final. Coste 0.",
+    "solids": [
+      [
+        0,
+        144,
+        180,
+        100
+      ],
+      [
+        340,
+        144,
+        180,
+        100
+      ]
+    ],
+    "enemies": [],
+    "gates": [],
+    "echoes": [
+      {
+        "id": "S02_E01",
+        "at": [
+          220,
+          134
+        ],
+        "powered": true
+      },
+      {
+        "id": "S02_E02",
+        "at": [
+          300,
+          134
+        ],
+        "powered": true
+      }
+    ],
+    "points": [
+      {
+        "id": "S02_S01",
+        "at": [
+          28,
+          144
+        ],
+        "kind": "door",
+        "to": "S01",
+        "spawn": [
+          450,
+          144
+        ],
+        "label": "← Refugio"
+      },
+      {
+        "id": "S02_ARCHIVE",
+        "at": [
+          390,
+          144
+        ],
+        "kind": "archive",
+        "label": "Archivo"
+      },
+      {
+        "id": "S02_S03",
+        "at": [
+          480,
+          144
+        ],
+        "kind": "door",
+        "to": "S03",
+        "spawn": [
+          40,
+          144
+        ],
+        "label": "Taller →"
+      }
+    ]
+  },
+  "S03": {
+    "name": "Taller abandonado",
+    "width": 640,
+    "spawn": [
+      40,
+      144
+    ],
+    "hint": "Clic/X: ataque; mantén: carga. Q/RB: cura quieto. Mayús/B: esquiva. Registro arriba.",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        260,
+        120,
+        40,
+        24
+      ],
+      [
+        300,
+        100,
+        100,
+        10
+      ]
+    ],
+    "enemies": [
+      [
+        210,
+        144
+      ],
+      [
+        480,
+        144
+      ]
+    ],
+    "echoes": [],
+    "gates": [
+      {
+        "id": "S03_GATE_S05",
+        "at": [
+          334,
+          75
+        ],
+        "size": [
+          12,
+          50
+        ]
+      }
+    ],
+    "points": [
+      {
+        "id": "S03_S02",
+        "at": [
+          28,
+          144
+        ],
+        "kind": "door",
+        "to": "S02",
+        "spawn": [
+          450,
+          144
+        ],
+        "label": "← Canal"
+      },
+      {
+        "id": "S03_S05",
+        "at": [
+          372,
+          100
+        ],
+        "kind": "branch",
+        "to": "S05",
+        "spawn": [
+          40,
+          144
+        ],
+        "label": "Registro ↑",
+        "gate": "S03_GATE_S05"
+      },
+      {
+        "id": "S03_S04",
+        "at": [
+          600,
+          144
+        ],
+        "kind": "door",
+        "to": "S04",
+        "spawn": [
+          40,
+          144
+        ],
+        "label": "Centinela →"
+      }
+    ]
+  },
+  "S04": {
+    "name": "Centinela",
+    "width": 520,
+    "spawn": [
+      40,
+      144
+    ],
+    "hint": "Anticipa el barrido amarillo; rodea y golpea durante la recuperación.",
+    "solids": [
+      [
+        0,
+        144,
+        520,
+        100
+      ]
+    ],
+    "enemies": [],
+    "gates": [],
+    "echoes": [
+      {
+        "id": "S04_E01",
+        "at": [
+          250,
+          94
+        ],
+        "powered": true
+      }
+    ],
+    "points": [
+      {
+        "id": "S04_S03",
+        "at": [
+          28,
+          144
+        ],
+        "kind": "arena_door",
+        "to": "S03",
+        "spawn": [
+          565,
+          144
+        ],
+        "label": "← Taller"
+      },
+      {
+        "id": "S04_S06",
+        "at": [
+          480,
+          144
+        ],
+        "kind": "arena_door",
+        "to": "S06",
+        "spawn": [
+          40,
+          144
+        ],
+        "label": "Compuerta →"
+      }
+    ]
+  },
+  "S05": {
+    "name": "Registro cerrado",
+    "width": 420,
+    "spawn": [
+      40,
+      144
+    ],
+    "hint": "Ramal opcional. El registro y la mejora son únicos y quedan guardados.",
+    "solids": [
+      [
+        0,
+        144,
+        420,
+        100
+      ],
+      [
+        150,
+        120,
+        32,
+        24
+      ]
+    ],
+    "enemies": [
+      [
+        220,
+        144
+      ]
+    ],
+    "echoes": [],
+    "gates": [],
+    "points": [
+      {
+        "id": "S05_S03",
+        "at": [
+          28,
+          144
+        ],
+        "kind": "door",
+        "to": "S03",
+        "spawn": [
+          372,
+          100
+        ],
+        "label": "← Taller"
+      },
+      {
+        "id": "S05_RECORD",
+        "at": [
+          330,
+          144
+        ],
+        "kind": "record",
+        "label": "Registro y vitalidad"
+      }
+    ]
+  },
+  "S06": {
+    "name": "Compuerta",
+    "width": 640,
+    "spawn": [
+      40,
+      144
+    ],
+    "hint": "H1: mantén clic/X y suelta junto a la marca violeta. No cuesta energía.",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ]
+    ],
+    "enemies": [],
+    "echoes": [],
+    "gates": [
+      {
+        "id": "S06_GATE_EXIT",
+        "at": [
+          190,
+          84
+        ],
+        "size": [
+          12,
+          120
+        ]
+      }
+    ],
+    "points": [
+      {
+        "id": "S06_S04",
+        "at": [
+          28,
+          144
+        ],
+        "kind": "door",
+        "to": "S04",
+        "spawn": [
+          450,
+          144
+        ],
+        "label": "← Centinela"
+      },
+      {
+        "id": "S06_CP",
+        "at": [
+          380,
+          144
+        ],
+        "kind": "checkpoint",
+        "label": "Descansar"
+      },
+      {
+        "id": "S06_SHORTCUT",
+        "at": [
+          480,
+          144
+        ],
+        "kind": "map_shortcut",
+        "label": "Abrir atajo al Refugio",
+        "link_id": "S06_TO_S01",
+        "to": "S01",
+        "spawn": [
+          360,
+          144
+        ]
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S07",
+        "id": "S06_S07",
+        "at": [
+          595,
+          144
+        ],
+        "requires": "H1",
+        "label": "Barrio S07 →"
+      },
+      {
+        "spawn": [
+          470,
+          144
+        ],
+        "kind": "map_shortcut_return",
+        "link_id": "S12_TO_S06",
+        "id": "S12_TO_S06_RETURN",
+        "at": [
+          520,
+          144
+        ],
+        "label": "Atajo a S12",
+        "to": "S12"
+      }
+    ]
+  },
+  "S07": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S06",
+        "id": "S07_S06",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S06"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S08",
+        "id": "S07_S08",
+        "at": [
+          600,
+          144
+        ],
+        "label": "S08 →"
+      },
+      {
+        "id": "S07_CP",
+        "kind": "checkpoint",
+        "label": "Checkpoint",
+        "at": [
+          380,
+          144
+        ]
+      },
+      {
+        "id": "E06_DEBUG_VEYA",
+        "flag": "E06_DEBUG_VEYA",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Veya pendiente E07",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Veya pendiente"
+      }
+    ],
+    "gray": true,
+    "name": "Barrio de Veya",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S08": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S07",
+        "id": "S08_S07",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S07"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S09",
+        "id": "S08_S09",
+        "at": [
+          600,
+          144
+        ],
+        "label": "S09 →"
+      },
+      {
+        "id": "E06_DEBUG_GUARDIAN",
+        "flag": "E06_DEBUG_GUARDIAN",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Guardián pendiente E08",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Guardián pendiente"
+      }
+    ],
+    "gray": true,
+    "name": "Mercado",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S09": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S08",
+        "id": "S09_S08",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S08"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S10",
+        "id": "S09_S10",
+        "at": [
+          600,
+          144
+        ],
+        "requires": "H3_DEBUG",
+        "label": "S10 →"
+      },
+      {
+        "id": "E06_DEBUG_H3",
+        "flag": "E06_DEBUG_H3",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: H3 simulada: no es Ancla",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "H3 simulada"
+      }
+    ],
+    "gray": true,
+    "name": "Regulador",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S10": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S09",
+        "id": "S10_S09",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S09"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S12",
+        "id": "S10_S12",
+        "at": [
+          600,
+          144
+        ],
+        "requires": "H3_DEBUG",
+        "label": "S12 →"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S11",
+        "id": "S10_S11",
+        "at": [
+          350,
+          144
+        ],
+        "label": "Testimonio S11 ↑"
+      },
+      {
+        "id": "E06_DEBUG_BRIDGE",
+        "flag": "E06_DEBUG_BRIDGE",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Puente y Ancla pendientes E07",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Puente pendiente"
+      }
+    ],
+    "gray": true,
+    "name": "Puente",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S11": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          350,
+          144
+        ],
+        "kind": "door",
+        "to": "S10",
+        "id": "S11_S10",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S10"
+      },
+      {
+        "id": "E06_DEBUG_STORY",
+        "flag": "E06_DEBUG_STORY",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Testimonio pendiente E10",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Testimonio pendiente"
+      }
+    ],
+    "gray": true,
+    "name": "Testimonio",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S12": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S10",
+        "id": "S12_S10",
+        "at": [
+          28,
+          144
+        ],
+        "requires": "H3_DEBUG",
+        "label": "← S10"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S13",
+        "id": "S12_S13",
+        "at": [
+          600,
+          144
+        ],
+        "requires": "H3_DEBUG",
+        "label": "S13 →"
+      },
+      {
+        "id": "S12_CP",
+        "kind": "checkpoint",
+        "label": "Checkpoint",
+        "at": [
+          380,
+          144
+        ]
+      },
+      {
+        "spawn": [
+          520,
+          144
+        ],
+        "kind": "map_shortcut",
+        "link_id": "S12_TO_S06",
+        "id": "S12_TO_S06_OPEN",
+        "at": [
+          470,
+          144
+        ],
+        "label": "Abrir atajo a S06",
+        "to": "S06"
+      },
+      {
+        "spawn": [
+          470,
+          144
+        ],
+        "kind": "map_shortcut_return",
+        "link_id": "S16_TO_S12",
+        "id": "S16_TO_S12_RETURN",
+        "at": [
+          520,
+          144
+        ],
+        "label": "Atajo a S16",
+        "to": "S16"
+      }
+    ],
+    "gray": true,
+    "name": "Estación",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S13": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S12",
+        "id": "S13_S12",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S12"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S14",
+        "id": "S13_S14",
+        "at": [
+          600,
+          144
+        ],
+        "label": "S14 →"
+      },
+      {
+        "id": "E06_DEBUG_N0",
+        "flag": "E06_DEBUG_N0",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: N-0 y ensayo pendientes E09/E10",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "N-0 pendiente"
+      }
+    ],
+    "gray": true,
+    "name": "Laboratorio",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S14": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S13",
+        "id": "S14_S13",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S13"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S15",
+        "id": "S14_S15",
+        "at": [
+          600,
+          144
+        ],
+        "requires": "E06_DEBUG_MARA",
+        "label": "S15 →"
+      },
+      {
+        "id": "E06_DEBUG_MARA",
+        "flag": "E06_DEBUG_MARA",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Mara simulada: sin jefe E09",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Mara simulada"
+      }
+    ],
+    "gray": true,
+    "name": "Mara",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S15": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S14",
+        "id": "S15_S14",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S14"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S16",
+        "id": "S15_S16",
+        "at": [
+          600,
+          144
+        ],
+        "label": "S16 →"
+      },
+      {
+        "id": "E06_DEBUG_RECAP",
+        "flag": "E06_DEBUG_RECAP",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Recapitulación pendiente E09",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Archivo pendiente"
+      }
+    ],
+    "gray": true,
+    "name": "Archivo final",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S16": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S15",
+        "id": "S16_S15",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S15"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S17",
+        "id": "S16_S17",
+        "at": [
+          600,
+          144
+        ],
+        "label": "S17 →"
+      },
+      {
+        "id": "S16_CP",
+        "kind": "checkpoint",
+        "label": "Checkpoint",
+        "at": [
+          380,
+          144
+        ]
+      },
+      {
+        "spawn": [
+          520,
+          144
+        ],
+        "kind": "map_shortcut",
+        "link_id": "S16_TO_S12",
+        "id": "S16_TO_S12_OPEN",
+        "at": [
+          470,
+          144
+        ],
+        "label": "Abrir atajo a S12",
+        "to": "S12"
+      }
+    ],
+    "gray": true,
+    "name": "Antesala",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S17": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S16",
+        "id": "S17_S16",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S16"
+      },
+      {
+        "spawn": [
+          48,
+          144
+        ],
+        "kind": "door",
+        "to": "S18",
+        "id": "S17_S18",
+        "at": [
+          600,
+          144
+        ],
+        "requires": "E06_DEBUG_HORIZON",
+        "label": "S18 →"
+      },
+      {
+        "id": "E06_DEBUG_HORIZON",
+        "flag": "E06_DEBUG_HORIZON",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: Horizonte simulado: sin jefe E09",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Horizonte simulado"
+      }
+    ],
+    "gray": true,
+    "name": "Horizonte",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  },
+  "S18": {
+    "enemies": [],
+    "hint": "DEPURACIÓN E06 · geometría provisional; F/Y: puertas y marcadores.",
+    "echoes": [],
+    "points": [
+      {
+        "spawn": [
+          560,
+          144
+        ],
+        "kind": "door",
+        "to": "S17",
+        "id": "S18_S17",
+        "at": [
+          28,
+          144
+        ],
+        "label": "← S17"
+      },
+      {
+        "id": "S18_CP",
+        "kind": "checkpoint",
+        "label": "Checkpoint",
+        "at": [
+          380,
+          144
+        ]
+      },
+      {
+        "id": "E06_DEBUG_ENDING",
+        "flag": "E06_DEBUG_ENDING",
+        "kind": "debug_marker",
+        "label": "DEPURACIÓN: No hay finales: pendientes E09/E10",
+        "at": [
+          260,
+          144
+        ],
+        "world_label": "Finales pendientes"
+      }
+    ],
+    "gray": true,
+    "name": "Cierre",
+    "solids": [
+      [
+        0,
+        144,
+        640,
+        100
+      ],
+      [
+        100,
+        120,
+        32,
+        24
+      ]
+    ],
+    "spawn": [
+      48,
+      144
+    ],
+    "gates": [],
+    "width": 640
+  }
+}

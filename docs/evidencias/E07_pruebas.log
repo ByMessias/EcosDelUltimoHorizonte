@@ -1,0 +1,61 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+[4m
+
+res://tests/test_e07.gd
+[0m* test_h3_real_acquisition_ignores_debug_and_persists
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_hold_toggle_single_anchor_and_option_reload
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_powered_extension_capped_per_activation_at_zero_energy
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_personal_drain_exact_and_exhaustion_grace
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_damage_distance_obstruction_and_room_cleanup
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_pause_freezes_anchor_energy_and_platform
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_bridge_upgrade_veya_and_return_persist_without_final_flags
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_old_debug_checkpoint_can_return_without_fake_h3
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_real_zero_energy_crossings_both_directions
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+* test_engine_input_hold_and_toggle_without_holding
+SECTOR_READY: 18 salas · E07 · Segundo sector y Ancla
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+[1m10/10 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m
+Totals
+------
+Scripts               1
+Tests                10
+Passing Tests        10
+Asserts             144
+Time              52.417s
+
+
+[32m---- All tests passed! ----
+[0m

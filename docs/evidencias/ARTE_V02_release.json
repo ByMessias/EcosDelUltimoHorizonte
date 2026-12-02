@@ -1,0 +1,16 @@
+{
+  "version": "0.2.1-art-v02",
+  "date": "2026-10-25",
+  "tests": 56,
+  "asserts": 637,
+  "files": {
+    "entregas/Ecos-ARTE-V02.exe": {
+      "bytes": 119364688,
+      "sha256": "f4a0aacf73f008d729fb4b1a8926675e360dd3fb104cc3425a0cf3c8c51821bb"
+    },
+    "entregas/Ver-Galeria-ARTE-V02.cmd": {
+      "bytes": 53,
+      "sha256": "83568f652cef0a3fc46a3daf56f331f95c5103b7a47988d170b951b931556217"
+    }
+  }
+}

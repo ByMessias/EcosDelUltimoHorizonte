@@ -1,0 +1,16 @@
+{
+  "version": "0.3.0-e07",
+  "date": "2026-10-25",
+  "tests": 66,
+  "asserts": 784,
+  "files": {
+    "entregas/Ecos-E07.exe": {
+      "bytes": 119404728,
+      "sha256": "d8b355d968f7684e882d6debfba620742b22afe28501f934a2c25ff8a160f7d3"
+    },
+    "entregas/Probar-E07.cmd": {
+      "bytes": 47,
+      "sha256": "10d9c2291fa9e0a912800e3ed697be385e86f7ac93fa30c889a5b8238bf4690a"
+    }
+  }
+}

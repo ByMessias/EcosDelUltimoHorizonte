@@ -1,0 +1,236 @@
+extends "res://scripts/sector03.gd"
+const RULES = preload("res://scripts/ending_rules.gd")
+@export var finale_review: bool = false
+var finale_ui
+var retry_room: String = ""
+var boss
+
+func _ready() -> void:
+	room_data_path="res://resources/final_campaign.json"
+	version_label="E09 + E10 · El destino del Horizonte"
+	progress_factory=preload("res://scripts/finale_progress.gd")
+	var args := OS.get_cmdline_user_args()
+	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args:
+		save_path="user://tests/final_review_%s/campaign.json" % Time.get_ticks_usec()
+		options_path=save_path.get_base_dir().path_join("anchor_options.cfg")
+	await super._ready()
+	if "--art-gallery" in args or "--animation-review" in args: return
+	finale_ui=preload("res://scripts/finale_overlay.gd").new()
+	finale_ui.sector=self
+	add_child(finale_ui)
+	if finale_review or "--final-review" in args or "--ending-review" in args:
+		prepare_review_content("--ending-review" in args)
+	if not progress.blocked:
+		if progress.data.closure.status=="epilogue": finale_ui.epilogue(progress.data.closure.selected)
+		elif progress.data.closure.status=="decision": finale_ui.decision()
+	print("E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional")
+	if "--final-smoke" in args: await export_check_final()
+
+func change_room(id: String, at: Vector2) -> void:
+	super.change_room(id,at)
+	boss=null
+	if id in ["S14","S17"]:
+		boss=preload("res://scripts/final_boss.gd").new()
+		boss.identity="MARA" if id=="S14" else "HORIZONTE"
+		boss.defeated=boss.identity in progress.data.bosses
+		boss.position=Vector2(440,144)
+		boss.sector=self
+		boss.player=player
+		room.add_child(boss)
+		if not boss.defeated: room.enemies.append(boss)
+	message=room.data.hint+" · J/↓: diario"
+
+func permitted(requirement: String) -> bool:
+	if requirement.begins_with("E06_DEBUG_"): return false
+	if requirement=="FINAL_READY": return "MARA" in progress.data.bosses and progress.data.missions.get("DESCARGA_PROBADA",false)
+	return super.permitted(requirement)
+
+func boss_victory(id: String) -> bool:
+	if not progress.win_boss(id): return save_error()
+	if id=="MARA":
+		message="Mara se rinde y sigue viva. Habla con ella o continúa al Archivo final."
+	else:
+		message="Defensas desactivadas. El núcleo permanece intacto."
+		enter_decision.call_deferred()
+	return true
+
+func enter_decision() -> void:
+	if not is_inside_tree(): return
+	change_room("S18",Vector2(260,144))
+	combat.restore()
+	finale_ui.decision()
+
+func choose_ending(id: String) -> bool:
+	if current_room!="S18" or not room.enemies.is_empty() or combat.dead or not progress.choose(id):
+		message="No se pudo confirmar el final; la decisión anterior sigue disponible."
+		return false
+	finale_ui.epilogue(id)
+	return true
+
+func prepare_again() -> bool:
+	if not progress.return_to_s16(): return save_error()
+	finale_ui.close()
+	restore_checkpoint()
+	message="S16 restaurada. Los finales vistos se conservan. Puedes regresar a preparar encargos."
+	return true
+
+func restore_checkpoint() -> void:
+	# No delega la antigua recuperación de S18, que dependía de un marcador de depuración.
+	apply_upgrades()
+	combat.restore()
+	player.controlled=true
+	combat.controls_enabled=true
+	respawning=false
+	var id: String = checkpoint_rooms[progress.data.checkpoint]
+	if progress.data.closure.status in ["decision","epilogue"]:
+		id="S18"
+	elif id=="S18": id="S16"
+	if not retry_room.is_empty():
+		id=retry_room
+		retry_room=""
+	change_room(id,Vector2(72,144) if id=="S14" else Vector2(260 if id=="S18" else (64 if id=="S01" else 380),144))
+
+func continue_game() -> bool:
+	if not progress.load_or_start():
+		progress.blocked=true
+		block_save()
+		return false
+	if progress.data.closure.status=="epilogue":
+		return prepare_again()
+	if finale_ui!=null: finale_ui.close()
+	restore_checkpoint()
+	if progress.data.closure.status=="decision" and finale_ui!=null: finale_ui.decision()
+	return true
+
+func on_death() -> void:
+	if current_room=="S14" and "MARA" not in progress.data.bosses: retry_room="S14"
+	await super.on_death()
+
+func interact() -> bool:
+	if dialogue_open or (finale_ui!=null and not finale_ui.mode.is_empty()): return false
+	var target := nearest_point()
+	if target.is_empty() or combat.dead or progress.blocked: return false
+	var candidate: Dictionary = progress.data.duplicate(true)
+	if target.has("requires") and not permitted(target.requires):
+		var names := {"DESCARGA_PROBADA":"el ensayo de descarga en el laboratorio S13", "MARA_AUTORIZA":"la autorización de Mara en S14", "FINAL_READY":"el ensayo de S13 y la autorización de Mara", "DEFENSAS_DESACTIVADAS":"desactivar las defensas de Horizonte", "S12_PORT_OPEN":"abrir el puerto de S12 con Ancla", "H1":"obtener Ruptura H1"}
+		message="Falta "+str(names.get(target.requires,"completar el paso anterior"))+". Consulta J/↓."
+		return false
+	match target.kind:
+		"origin":
+			candidate.missions["N0_ORIGEN"]=true
+			if not progress.commit(candidate): return save_error()
+			finale_ui.message("N-0 · Una firma que no puede indexarse","Nero despertó hace dos años y después trabajó como recolector. «MEMORIA: VACÍA» describía su creación, no su capacidad actual de recordar.\n\nSu firma variable impide que Horizonte lo reconstruya como un Eco personal. Conserva memoria biológica, aprende y deja huellas ordinarias.\n\nFue diseñado como interfaz de arranque y descarga. El puerto permite ensayar un apagado local; usarlo a escala global destruirá su interfaz, sin borrar su cuerpo ni sus recuerdos biológicos.")
+			return true
+		"discharge":
+			if not candidate.missions.get("N0_ORIGEN",false):
+				message="Lee primero el archivo N-0 del laboratorio."
+				return false
+			if not has_h3() or not connected():
+				message="Conecta Ancla al Eco alimentado junto al puerto y pulsa F/Y para ensayar."
+				return false
+			candidate.missions["DESCARGA_PROBADA"]=true
+			candidate.missions["S13_NODE"]=true
+			if not progress.commit(candidate): return save_error()
+			finale_ui.message("Descarga probada · Coste conocido","El puerto alimentado conduce una descarga local sin copiar una identidad. El Resonador se sobrecalienta; el brazo de Nero pierde sensibilidad por un instante y se recupera.\n\nEl ensayo confirma el protocolo. A escala global destruirá su interfaz resonante de manera irreversible. Orun debe preparar el aislamiento, Lyra el trazado y Veya autorizar su relato. Esta prueba sola no habilita Transformación.")
+			return true
+		"recap":
+			finale_ui.journal()
+			return true
+		"mara_after":
+			if "MARA" not in candidate.bosses:
+				message="Mara mantiene el campo de supresión. Observa las zonas anunciadas."
+				return false
+			finale_ui.message("Mara · La autorización","Mara baja su instrumento y sigue viva. Su continuidad resonante depende de la red; su temor a otro desastre era real.\n\n«He visto un nodo crecer fuera de control. Ahora has demostrado que puedes detener mis defensas sin destruirme. El cierre te reconocerá. Decide conociendo lo que perderemos.»\n\nPuedes regresar por el Archivo final y los atajos para preparar otra solución.")
+			return true
+		"closure":
+			if progress.data.closure.status!="decision": return false
+			finale_ui.decision()
+			return true
+		"prepare_return": return prepare_again()
+	if target.kind=="door" and target.to=="S17":
+		if not progress.prepare_attempt(): return save_error()
+	if target.id=="S18_CP":
+		if "HORIZONTE" not in candidate.bosses: return false
+		return progress.rest("S18_CP")
+	if target.kind=="talk" and target.id in ["ORUN","LYRA","VEYA"]:
+		var text := ""
+		match target.id:
+			"ORUN":
+				candidate.missions["S01_ORUN_MET"]=true
+				if "S05_ORUN_RECORD" in candidate.items:
+					candidate.missions["ORUN_LISTO"]=true
+					text="El registro confirma mi participación en Horizonte. Mi longevidad incluye años en suspensión, no una vida sin coste. He preparado el aislamiento y verificado los disipadores del trazado. No puedo decidir por ti; este módulo permite conducir la descarga sin copiar una identidad."
+				else: text="Trae el registro sellado de S05. H1 abre el paso. Podré preparar el aislamiento incluso si encontraste el registro antes de hablar conmigo."
+			"LYRA":
+				candidate.missions["S01_LYRA_MET"]=true
+				if candidate.missions.get("LYRA_BRIDGE_FIXED",false):
+					candidate.missions["LYRA_BRIDGE_REPORTED"]=true
+					candidate.missions["LYRA_LISTA"]=true
+					text="El puente físico de S10 está confirmado. El trazado conecta canales de servicio y disipadores reales; Orun verificará su compatibilidad. Los caminos seguirán existiendo cuando los Ecos se extingan. Mi plano de descarga está preparado."
+				else: text="Repara el puente permanente de S10 con Ancla y vuelve a informarme. Un mapa por sí solo no disipa energía: necesitamos sus canales físicos."
+			"VEYA":
+				candidate.missions["VEYA_MET"]=true
+				if "S11_TESTIMONY" in candidate.items:
+					candidate.missions["VEYA_TESTIMONY_RETURNED"]=true
+					candidate.missions["VEYA_LISTA"]=true
+					text="El testimonio confirma que morí antes de esta manifestación. Lo que he aprendido desde entonces también importa. Elijo grabar mi relato y autorizo exportarlo sin mantener mi ancla.\n\nEsta grabación ordinaria no será una copia consciente ni una resurrección. Si extingues la red me despediré de verdad. Gracias por dejarme elegir qué puedo llevar."
+				else: text="Busca el testimonio de S11. Mi voz pertenece a una mujer que murió, pero esta manifestación puede aprender y decidir qué relato dejar."
+		if not progress.commit(candidate): return save_error()
+		finale_ui.message(str(target.id).capitalize(),text)
+		return true
+	return super.interact()
+
+func _physics_process(delta: float) -> void:
+	super._physics_process(delta)
+	if Input.is_action_just_pressed("journal") and finale_ui!=null and not dialogue_open: finale_ui.journal()
+
+func prepare_review_content(all_tasks: bool = false) -> void:
+	var candidate: Dictionary = progress.data.duplicate(true)
+	for item in ["H1_RUPTURE","H3_ANCHOR"]:
+		if item not in candidate.items: candidate.items.append(item)
+	if "CENTINEL" not in candidate.bosses: candidate.bosses.append("CENTINEL")
+	for flag in ["S04_NODE","S09_NODE","S12_PORT_OPEN"]: candidate.missions[flag]=true
+	candidate.checkpoint="S12_CP"
+	if all_tasks:
+		for flag in RULES.FLAGS: candidate.missions[flag]=true
+		candidate.missions["N0_ORIGEN"]=true
+		candidate.missions["MARA_AUTORIZA"]=true
+		candidate.missions["MARA_VIVA"]=true
+		if "MARA" not in candidate.bosses: candidate.bosses.append("MARA")
+		candidate.checkpoint="S16_CP"
+	if not progress.commit(candidate): return
+	restore_checkpoint()
+	if not all_tasks: change_room("S13",Vector2(48,144))
+	message="REVISIÓN AISLADA · H1/H3 preparadas. J/↓ muestra requisitos. No modifica la campaña normal."
+	print("E09_E10_REVIEW: ",current_room," · guardado aislado")
+
+func export_check_final() -> void:
+	player.controlled=false
+	combat.controls_enabled=false
+	set_physics_process(false)
+	var valid := true
+	prepare_review_content(false)
+	change_room("S14",Vector2(400,144))
+	boss.set_physics_process(false)
+	boss.begin_pattern()
+	valid=boss.receive_hit(1000,true) and valid
+	boss.tick(boss.settings.phase_pause+0.01)
+	valid=boss.receive_hit(1000,true) and valid
+	valid=progress.data.missions.get("MARA_VIVA",false) and boss.defeated and valid
+	prepare_review_content(true)
+	for ending in ["ARCHIVO","OLVIDO","TRANSFORMACION"]:
+		valid=progress.prepare_attempt() and valid
+		change_room("S17",Vector2(400,144))
+		boss.set_physics_process(false)
+		boss.begin_pattern()
+		valid=boss.receive_hit(1000,true) and valid
+		boss.tick(boss.settings.phase_pause+0.01)
+		valid=boss.receive_hit(1000,true) and valid
+		await get_tree().process_frame
+		await get_tree().process_frame
+		valid=current_room=="S18" and progress.data.closure.status=="decision" and valid
+		valid=choose_ending(ending) and valid
+		valid=prepare_again() and current_room=="S16" and ending in progress.data.closure.seen and "HORIZONTE" not in progress.data.bosses and valid
+	valid=progress.data.closure.seen.size()==3 and valid
+	print("E09_E10_EXPORT: ","PASS" if valid else "FAIL")
+	get_tree().quit(0 if valid else 1)

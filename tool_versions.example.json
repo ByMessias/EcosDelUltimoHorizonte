@@ -1,0 +1,20 @@
+{
+  "status": "propuesta_no_validada",
+  "godot_candidate": "4.7.2-stable-standard",
+  "godot_verified_version": null,
+  "godot_executable": null,
+  "export_templates_verified_version": null,
+  "renderer": "gl_compatibility",
+  "gut_candidate": "9.7.1",
+  "gut_verified_tag_or_commit": null,
+  "node_candidate": "24 LTS",
+  "node_verified_version": null,
+  "codex_verified_version": null,
+  "mcp_repository": "https://github.com/Coding-Solo/godot-mcp",
+  "mcp_verified_commit": null,
+  "mcp_test_status": "pendiente",
+  "direct_cli_test_status": "pendiente",
+  "git_verified_version": null,
+  "verified_by": null,
+  "verified_at": null
+}

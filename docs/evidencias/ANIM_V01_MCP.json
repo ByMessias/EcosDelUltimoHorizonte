@@ -1,0 +1,22 @@
+{
+  "projectPath": "C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte",
+  "version": "4.7.2.stable.official.ed1daf0bf",
+  "scene": "scenes/art_review/animaciones.tscn",
+  "debug": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"output\": [\n    \"Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\\r\",\n    \"\",\n    \"OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU\\r\",\n    \"\",\n    \"\\r\",\n    \"\",\n    \"SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos\\r\",\n    \"\",\n    \"E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración\\r\",\n    \"\",\n    \"E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes\\r\",\n    \"\",\n    \"ANIM_V01_REVIEW_READY: 17 muestras, guardado aislado, Tab/Shift+Tab, R, F8\\r\",\n    \"\"\n  ],\n  \"errors\": []\n}"
+      }
+    ]
+  },
+  "stop": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"message\": \"Godot project stopped\",\n  \"finalOutput\": [\n    \"Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\\r\",\n    \"\",\n    \"OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU\\r\",\n    \"\",\n    \"\\r\",\n    \"\",\n    \"SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos\\r\",\n    \"\",\n    \"E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración\\r\",\n    \"\",\n    \"E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes\\r\",\n    \"\",\n    \"ANIM_V01_REVIEW_READY: 17 muestras, guardado aislado, Tab/Shift+Tab, R, F8\\r\",\n    \"\"\n  ],\n  \"finalErrors\": []\n}"
+      }
+    ]
+  },
+  "note": "Ruta comprobada con get_project_info. Capturas desde Godot CLI; entradas automatizadas por GUT. Advertencias iniciales corregidas y nuevo arranque sin advertencias."
+}

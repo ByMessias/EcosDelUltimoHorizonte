@@ -1,0 +1,20 @@
+{
+  "status": "E09_E10_entrega_conjunta_pendiente_revision_resultado",
+  "godot_verified_version": "4.7.2.stable.official.ed1daf0bf",
+  "godot_executable": "C:/Program Files/Godot/Godot_v4.7.2-stable_win64.exe",
+  "export_templates_verified_version": "4.7.2.stable",
+  "renderer": "gl_compatibility",
+  "gut_verified_tag": "v9.7.1",
+  "gut_verified_commit": "aeb5d4f3f7f0a6c9b5e178876d6c99b791fda605",
+  "node_verified_version": "22.14.0",
+  "npm_verified_version": "10.9.2",
+  "codex_verified_version": "0.163.0-alpha.11.2",
+  "mcp_package": "@coding-solo/godot-mcp",
+  "mcp_version": "0.1.1",
+  "mcp_verified_commit": null,
+  "mcp_test_status": "crear_anadir_guardar_ejecutar_error_corregir_detener_OK",
+  "direct_cli_test_status": "import_GUT_export_arranque_OK",
+  "git_verified_version": "2.53.0.windows.3",
+  "verified_by": "Codex, comprobaciones automaticas",
+  "verified_at": "2026-10-24"
+}

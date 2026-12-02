@@ -1,0 +1,21 @@
+ERROR: Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
+   at: _close (drivers/windows/file_access_windows.cpp:277)
+ERROR: Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
+   at: _close (drivers/windows/file_access_windows.cpp:277)
+ERROR: Safe save failed. This may be a permissions problem, but also may happen because you are running a paranoid antivirus. If this is the case, please switch to Windows Defender or disable the 'safe save' option in editor settings. This makes it work, but increases the risk of file corruption in a crash.
+   at: _close (drivers/windows/file_access_windows.cpp:277)
+ERROR: Can't open file from path 'C:/Users/ByMessias/AppData/Local/Packages/sandbox.{1003199a-bedf-4f8b-a0f1-dd37899869a1}/AC/Temp/tmpproject.binary'.
+   at: get_file_as_bytes (core/io/file_access.cpp:907)
+ERROR: Cannot remove non-existent file or directory: 'C:/Users/ByMessias/AppData/Local/Packages/sandbox.{1003199a-bedf-4f8b-a0f1-dd37899869a1}/AC/Temp/tmpproject.binary'.
+   at: remove_file_or_error (./core/io/dir_access.h:129)
+ERROR: Attempting to parent and popup a dialog that already has a parent.
+   at: _try_parent_dialog (scene/main/window.cpp:2297)
+ERROR: Corrupted header in binary project.binary (not ECFG).
+   at: _load_settings_binary (core/config/project_settings.cpp:918)
+ERROR: Couldn't load file 'res://project.binary', error code 16.
+   at: _load_settings_text_or_binary (core/config/project_settings.cpp:1004)
+ERROR: Error: Couldn't load project data at path "C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/entregas". Is the .pck file missing?
+
+"project.godot" was found in the current working directory. To be able to load a project from the CWD, use the `disable_path_overrides=no` SCons option when compiling Godot.
+
+   at: setup (main/main.cpp:2130)

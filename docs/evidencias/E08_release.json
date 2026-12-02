@@ -1,0 +1,16 @@
+{
+  "version": "0.4.0-e08",
+  "date": "2026-10-27",
+  "tests": 78,
+  "asserts": 889,
+  "files": {
+    "entregas/Ecos-E08.exe": {
+      "bytes": 119448328,
+      "sha256": "f63ffe3cae8db9c3604c9f188dd8c344147dc2a0b199e7f3787fa1fdaafc2dcf"
+    },
+    "entregas/Probar-E08.cmd": {
+      "bytes": 47,
+      "sha256": "3f67a169925ae01783c2019f1c9f792b63b2b249b7efdb18cdab5c79774fc275"
+    }
+  }
+}

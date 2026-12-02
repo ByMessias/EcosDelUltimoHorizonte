@@ -1,0 +1,25 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU
+
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+ANIM_V01_REVIEW_READY: 17 muestras, guardado aislado, Tab/Shift+Tab, R, F8
+ANIM_V01_CAPTURE: 0 Reposo y personajes
+ANIM_V01_CAPTURE: 1 Carrera y apoyos
+ANIM_V01_CAPTURE: 2 Salto y aterrizaje
+ANIM_V01_CAPTURE: 3 Esquiva y estela
+ANIM_V01_CAPTURE: 4 Combo de dos golpes
+ANIM_V01_CAPTURE: 5 Carga y ruptura H1
+ANIM_V01_CAPTURE: 6 Reacción al daño
+ANIM_V01_CAPTURE: 7 Curación
+ANIM_V01_CAPTURE: 8 Pulso de Eco
+ANIM_V01_CAPTURE: 9 Acechador: salto
+ANIM_V01_CAPTURE: 10 Centinela: barrido
+ANIM_V01_CAPTURE: 11 Guardián: aviso y estocada
+ANIM_V01_CAPTURE: 12 Devorador: vínculo
+ANIM_V01_CAPTURE: 13 Derrota del enemigo
+ANIM_V01_CAPTURE: 14 Encuentro combinado
+ANIM_V01_CAPTURE: 15 Mara y Horizonte: vistas previas
+ANIM_V01_CAPTURE: 16 Derrota de Nero
+ANIM_V01_CAPTURE_OK: 17 acciones, ocho fotogramas por acción

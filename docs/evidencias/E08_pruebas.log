@@ -1,0 +1,77 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[1m[INFO]:  [0musing [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+[4m
+
+res://tests/test_e08.gd
+[0m* test_guardian_blocks_front_without_reward_but_back_takes_damage
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_h1_charge_breaks_guard_and_regular_hits_work_afterwards
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_guardian_telegraphs_locks_facing_and_hits_once_per_thrust
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_guardian_stops_at_gap_and_cannot_hit_through_wall
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_drain_has_windup_bounded_duration_rate_and_zero_floor
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_wall_range_and_dodge_break_drain_without_hidden_consumption
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_basic_hit_interrupts_channel_and_plays_damage_pose
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_close_melee_deals_eight_once_and_does_not_drain
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_no_progress_rewards_for_common_enemies_and_respawn_rebuilds_shield
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_three_archetypes_limited_combinations_and_retired_marker
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_powered_echo_crossing_at_zero_during_live_drain
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+* test_personal_anchor_loses_link_after_drain_exhausts_energy
+SECTOR_READY: 18 salas · E08 · Tres arquetipos enemigos
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E08_READY: Acechador, Guardián y Devorador; jefes finales pendientes
+[1m12/12 passed.
+[0m
+
+
+
+[33m==============================================
+[0m[33m= Run Summary
+[0m[33m==============================================
+[0m
+Totals
+------
+Scripts               1
+Tests                12
+Passing Tests        12
+Asserts             105
+Time              10.928s
+
+
+[32m---- All tests passed! ----
+[0m

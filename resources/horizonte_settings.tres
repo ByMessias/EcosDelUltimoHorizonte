@@ -1,0 +1,9 @@
+[gd_resource type="Resource" load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/final_boss_settings.gd" id="1"]
+[resource]
+script = ExtResource("1")
+health = 700.0
+damage = 14.0
+windup = 0.95
+recovery = 1.25
+phase_recovery = 1.8

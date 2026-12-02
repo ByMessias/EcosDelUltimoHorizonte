@@ -1,0 +1,109 @@
+{
+  "version": "arte-v02",
+  "world_resolution": [
+    320,
+    180
+  ],
+  "nero": {
+    "height": 24,
+    "body_collider": [
+      12,
+      24
+    ],
+    "feet_origin": [
+      0,
+      0
+    ],
+    "authored_rows": [
+      "idle",
+      "walk",
+      "run",
+      "jump",
+      "dash",
+      "crouch",
+      "attack",
+      "hurt",
+      "die"
+    ],
+    "adapted_states": {
+      "fall": "jump frame 5",
+      "attack2": "attack, impacto frame 4",
+      "charge": "attack frame 1 y luz",
+      "pulse": "idle y onda",
+      "heal": "idle y anillo"
+    },
+    "unused_mechanics": [
+      "walk",
+      "crouch"
+    ]
+  },
+  "families": {
+    "refugio": [
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06"
+    ],
+    "galerias": [
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11",
+      "S12"
+    ],
+    "asteria": [
+      "S13",
+      "S14",
+      "S15",
+      "S16",
+      "S17",
+      "S18"
+    ]
+  },
+  "cast": {
+    "orun": "integrado S01",
+    "lyra": "integrado S01",
+    "veya": "figura estática junto a marcador de prueba S07, interacción E07 pendiente",
+    "mara": "figura estática junto a marcador de prueba S14, jefe E09 pendiente"
+  },
+  "enemies": {
+    "acechador": {
+      "atlas": "ladron",
+      "height": 18,
+      "status": "integrado, IA V8"
+    },
+    "centinela": {
+      "atlas": "vigia",
+      "height": 34,
+      "status": "integrado, IA V8"
+    },
+    "guardian": {
+      "atlas": "vigia",
+      "height": 28,
+      "status": "integrado E08: frente blindado, espalda vulnerable, Ruptura H1"
+    },
+    "devorador": {
+      "atlas": "ladron",
+      "height": 24,
+      "status": "integrado E08: vínculo visible, alcance, interrupción y golpe cercano"
+    }
+  },
+  "future_visual_resources": {
+    "bosses": "scripts/presentation/boss_art.gd, fases y avisos controlables",
+    "endings": {
+      "ARCHIVO": "res://assets/game/ending_archivo.png",
+      "OLVIDO": "res://assets/game/ending_olvido.png",
+      "TRANSFORMACION": "res://assets/game/ending_transformacion.png"
+    },
+    "theme": "res://resources/game_theme.tres"
+  },
+  "future_integration_work": [
+    "E09: conectar fase/aviso/sondas de Mara y núcleo Horizonte a patrones reales y revisar lectura",
+    "E10: revisar narrativa y texto de epílogos, seleccionar composición desde progreso",
+    "E11: aplicar tema al mapa, diario, opciones y menús funcionales",
+    "Revisión humana del acabado en movimiento y accesibilidad antes de aceptación final"
+  ]
+}

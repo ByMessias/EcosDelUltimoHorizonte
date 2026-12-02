@@ -1,0 +1,24 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://scripts/nero.gd" id="1"]
+[ext_resource type="Resource" path="res://resources/nero_movement.tres" id="2"]
+[sub_resource type="RectangleShape2D" id="shape"]
+size = Vector2(12, 24)
+
+[node name="Nero" type="CharacterBody2D"]
+floor_snap_length = 4.0
+script = ExtResource("1")
+settings = ExtResource("2")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, -12)
+shape = SubResource("shape")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+position = Vector2(24, -44)
+limit_left = 0
+limit_top = -120
+limit_right = 1600
+limit_bottom = 280
+position_smoothing_enabled = true
+position_smoothing_speed = 8.0

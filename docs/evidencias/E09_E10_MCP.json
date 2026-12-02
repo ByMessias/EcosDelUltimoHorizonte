@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-25",
+  "projectPath": "C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte",
+  "godotVersion": "4.7.2.stable.official.ed1daf0bf",
+  "scene": "scenes/e09_e10_review.tscn",
+  "debug": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"output\": [\n    \"Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\\r\",\n    \"\",\n    \"OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU\\r\",\n    \"\",\n    \"\\r\",\n    \"\",\n    \"SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte\\r\",\n    \"\",\n    \"E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración\\r\",\n    \"\",\n    \"E09_E10_REVIEW: S13 · guardado aislado\\r\",\n    \"\",\n    \"E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional\\r\",\n    \"\"\n  ],\n  \"errors\": []\n}"
+      }
+    ]
+  },
+  "stop": {
+    "content": [
+      {
+        "type": "text",
+        "text": "{\n  \"message\": \"Godot project stopped\",\n  \"finalOutput\": [\n    \"Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org\\r\",\n    \"\",\n    \"OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU\\r\",\n    \"\",\n    \"\\r\",\n    \"\",\n    \"SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte\\r\",\n    \"\",\n    \"E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración\\r\",\n    \"\",\n    \"E09_E10_REVIEW: S13 · guardado aislado\\r\",\n    \"\",\n    \"E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional\\r\",\n    \"\"\n  ],\n  \"finalErrors\": []\n}"
+      }
+    ]
+  },
+  "note": "Ruta comprobada antes de operar. Capturas por Godot CLI y entrada automatizada por GUT, no por MCP."
+}

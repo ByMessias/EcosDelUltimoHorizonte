@@ -1,0 +1,25 @@
+{
+  "version": "0.4.1-anim-v01",
+  "date": "2026-10-27",
+  "godot": "4.7.2.stable",
+  "tests": 85,
+  "assertions": 943,
+  "status": "pending_human_review",
+  "files": [
+    {
+      "path": "entregas/Ecos-Animaciones.exe",
+      "bytes": 119468560,
+      "sha256": "cc1b74bc3ff8fd6dbd8262ca1161c1446a5f31a0ce401ab5b6f828fcca94e29a"
+    },
+    {
+      "path": "entregas/Probar-Animaciones.cmd",
+      "bytes": 60,
+      "sha256": "3488b68e7b2424deebad1da87097b5f6dfa17642ba47f09c9e1d54bb10a4a225"
+    },
+    {
+      "path": "entregas/Jugar-Animaciones.cmd",
+      "bytes": 54,
+      "sha256": "fb910fadfcd7d303b8757d1e3a19425a01e77791bac0f121d6b2ac24fd5ef8bc"
+    }
+  ]
+}
