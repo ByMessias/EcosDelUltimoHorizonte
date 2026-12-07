@@ -1,0 +1,17 @@
+{
+  "source_commit": "bce047153eee57c1efa512d64af2bb13dcb1cfbd",
+  "source_archive_sha256": "1580bf121cebc262d574dd02d2ec40efaf756e5fcb783e25fb29257e86a77830",
+  "initial_cache_absent": true,
+  "initial_profiles_absent": true,
+  "only_external_inputs": [
+    "Godot executable fixed by tool_versions.json",
+    "matching export templates copied byte-for-byte",
+    "Python standard library"
+  ],
+  "godot_sha256": "ab1824f85bfd8e0e4128182c000c4003a3e042245b2967848d089b2a04b22424",
+  "template_sha256": {
+    "windows_debug_x86_64.exe": "51498b72b3a237f882ebd7d1787f06a4bc1eaf0572daab93837adcfd3cfdc107",
+    "windows_release_x86_64.exe": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562",
+    "version.txt": "38885c88f75abbc797a1db7559719800279a00cfb9fa8b2e2868a7f6f84bad2e"
+  }
+}

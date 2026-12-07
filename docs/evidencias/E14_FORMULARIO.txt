@@ -1,0 +1,15 @@
+REVISIÓN E14 — 0.8.0-rc1
+Persona / fecha / equipo / teclado o mando:
+Partida nueva o existente:
+¿Se entiende el propósito inicial y el objetivo visible?:
+S12 → S13: pasos y resultado:
+Velocidad, saltos, esquiva y dificultad de Mercado/Testimonio:
+Mapa, diario, controles, opciones y audio:
+Guardado, carga y regreso después de un final:
+Legibilidad de señales de jefes y comodidad con efectos reducidos:
+Fallo: sala, pasos exactos, esperado, observado, frecuencia:
+Resultado humano: pendiente / aceptado / requiere correcciones:
+
+Usar el EXE normal para comprobar Continuar entre arranques. El lanzador
+aislado crea un perfil nuevo cada vez. No borrar partidas para probar.
+Otro ordenador y mando físico: no disponibles actualmente; siguen pendientes.

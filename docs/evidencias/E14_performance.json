@@ -1,0 +1,510 @@
+{
+  "cases": [
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 1260.07711765274,
+      "configuration": "960_uncapped",
+      "draw_calls_monitor_mean": 41.0796085691616,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.831,
+      "frame_ms_p50": 0.75,
+      "frame_ms_p95": 1.05,
+      "frame_ms_p99": 1.385,
+      "frames": 3781,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 90.0,
+      "physics_monitor_mean_ms": 0.615189632372404,
+      "process_monitor_mean_ms": 3.34987913250498,
+      "reduced_motion": false,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S01",
+      "seconds": 3.00061
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 1199.62028134912,
+      "configuration": "960_uncapped",
+      "draw_calls_monitor_mean": 52.703806612948,
+      "fps_limit": 0.0,
+      "frame_ms_max": 2.15,
+      "frame_ms_p50": 0.798,
+      "frame_ms_p95": 1.081,
+      "frame_ms_p99": 1.338,
+      "frames": 3599,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 102.0,
+      "physics_monitor_mean_ms": 0.739679911086464,
+      "process_monitor_mean_ms": 9.54521756043238,
+      "reduced_motion": false,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S03",
+      "seconds": 3.000116
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 1255.67436178218,
+      "configuration": "960_uncapped",
+      "draw_calls_monitor_mean": 53.0631634819533,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.89,
+      "frame_ms_p50": 0.758,
+      "frame_ms_p95": 1.028,
+      "frame_ms_p99": 1.269,
+      "frames": 3768,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 99.0,
+      "physics_monitor_mean_ms": 0.542497611464929,
+      "process_monitor_mean_ms": 15.7021568471341,
+      "reduced_motion": false,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S08",
+      "seconds": 3.000778
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 1171.40973746425,
+      "configuration": "960_uncapped",
+      "draw_calls_monitor_mean": 58.0674253200569,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.805,
+      "frame_ms_p50": 0.812,
+      "frame_ms_p95": 1.118,
+      "frame_ms_p99": 1.342,
+      "frames": 3515,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 102.0,
+      "physics_monitor_mean_ms": 0.547310953058344,
+      "process_monitor_mean_ms": 8.66648165007058,
+      "reduced_motion": false,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S11",
+      "seconds": 3.000658
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 1189.63652920793,
+      "configuration": "960_uncapped",
+      "draw_calls_monitor_mean": 57.0193331465396,
+      "fps_limit": 0.0,
+      "frame_ms_max": 3.361,
+      "frame_ms_p50": 0.794,
+      "frame_ms_p95": 1.117,
+      "frame_ms_p99": 1.428,
+      "frames": 3569,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 95.0,
+      "physics_monitor_mean_ms": 0.884181283272575,
+      "process_monitor_mean_ms": 8.90041216026828,
+      "reduced_motion": false,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S14",
+      "seconds": 3.000076
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 1106.2806006247,
+      "configuration": "960_uncapped",
+      "draw_calls_monitor_mean": 57.0641759566134,
+      "fps_limit": 0.0,
+      "frame_ms_max": 3.327,
+      "frame_ms_p50": 0.832,
+      "frame_ms_p95": 1.345,
+      "frame_ms_p99": 1.88,
+      "frames": 3319,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 97.0,
+      "physics_monitor_mean_ms": 0.505376318168155,
+      "process_monitor_mean_ms": 7.70203404639936,
+      "reduced_motion": false,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S17",
+      "seconds": 3.000143
+    },
+    {
+      "actual_resolution": [
+        1920,
+        1080
+      ],
+      "average_fps": 1291.06522212221,
+      "configuration": "1920_uncapped",
+      "draw_calls_monitor_mean": 41.0227155394941,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.667,
+      "frame_ms_p50": 0.743,
+      "frame_ms_p95": 0.988,
+      "frame_ms_p99": 1.164,
+      "frames": 3874,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 90.0,
+      "physics_monitor_mean_ms": 1.94260815694399,
+      "process_monitor_mean_ms": 46.0491884357241,
+      "reduced_motion": false,
+      "requested_resolution": [
+        1920.0,
+        1080.0
+      ],
+      "room": "S01",
+      "seconds": 3.000623
+    },
+    {
+      "actual_resolution": [
+        1920,
+        1080
+      ],
+      "average_fps": 1204.41614810786,
+      "configuration": "1920_uncapped",
+      "draw_calls_monitor_mean": 52.7501383508578,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.883,
+      "frame_ms_p50": 0.797,
+      "frame_ms_p95": 1.052,
+      "frame_ms_p99": 1.238,
+      "frames": 3614,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 102.0,
+      "physics_monitor_mean_ms": 0.430121195351449,
+      "process_monitor_mean_ms": 4.77768898727185,
+      "reduced_motion": false,
+      "requested_resolution": [
+        1920.0,
+        1080.0
+      ],
+      "room": "S03",
+      "seconds": 3.000624
+    },
+    {
+      "actual_resolution": [
+        1920,
+        1080
+      ],
+      "average_fps": 1260.95628684872,
+      "configuration": "1920_uncapped",
+      "draw_calls_monitor_mean": 53.0348929421094,
+      "fps_limit": 0.0,
+      "frame_ms_max": 2.058,
+      "frame_ms_p50": 0.758,
+      "frame_ms_p95": 1.017,
+      "frame_ms_p99": 1.27,
+      "frames": 3783,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 99.0,
+      "physics_monitor_mean_ms": 0.390049167327521,
+      "process_monitor_mean_ms": 10.9870301348128,
+      "reduced_motion": false,
+      "requested_resolution": [
+        1920.0,
+        1080.0
+      ],
+      "room": "S08",
+      "seconds": 3.000104
+    },
+    {
+      "actual_resolution": [
+        1920,
+        1080
+      ],
+      "average_fps": 1187.78540676984,
+      "configuration": "1920_uncapped",
+      "draw_calls_monitor_mean": 58.0656565656566,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.903,
+      "frame_ms_p50": 0.806,
+      "frame_ms_p95": 1.084,
+      "frame_ms_p99": 1.262,
+      "frames": 3564,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 102.0,
+      "physics_monitor_mean_ms": 0.484324354657642,
+      "process_monitor_mean_ms": 4.47034652076296,
+      "reduced_motion": false,
+      "requested_resolution": [
+        1920.0,
+        1080.0
+      ],
+      "room": "S11",
+      "seconds": 3.000542
+    },
+    {
+      "actual_resolution": [
+        1920,
+        1080
+      ],
+      "average_fps": 1197.45790983772,
+      "configuration": "1920_uncapped",
+      "draw_calls_monitor_mean": 57.0434177567492,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.913,
+      "frame_ms_p50": 0.797,
+      "frame_ms_p95": 1.089,
+      "frame_ms_p99": 1.259,
+      "frames": 3593,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 95.0,
+      "physics_monitor_mean_ms": 0.475285833565246,
+      "process_monitor_mean_ms": 4.27569830225461,
+      "reduced_motion": false,
+      "requested_resolution": [
+        1920.0,
+        1080.0
+      ],
+      "room": "S14",
+      "seconds": 3.000523
+    },
+    {
+      "actual_resolution": [
+        1920,
+        1080
+      ],
+      "average_fps": 1190.16710666077,
+      "configuration": "1920_uncapped",
+      "draw_calls_monitor_mean": 56.9199103892467,
+      "fps_limit": 0.0,
+      "frame_ms_max": 1.706,
+      "frame_ms_p50": 0.799,
+      "frame_ms_p95": 1.103,
+      "frame_ms_p99": 1.288,
+      "frames": 3571,
+      "frames_above_16_667_ms": 0,
+      "frames_above_33_333_ms": 0,
+      "node_count": 97.0,
+      "physics_monitor_mean_ms": 0.70324502940359,
+      "process_monitor_mean_ms": 2.2614508541025,
+      "reduced_motion": false,
+      "requested_resolution": [
+        1920.0,
+        1080.0
+      ],
+      "room": "S17",
+      "seconds": 3.000419
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 60.0196705351168,
+      "configuration": "960_60_reduced",
+      "draw_calls_monitor_mean": 39.9558011049724,
+      "fps_limit": 60.0,
+      "frame_ms_max": 17.032,
+      "frame_ms_p50": 16.658,
+      "frame_ms_p95": 16.833,
+      "frame_ms_p99": 17.02,
+      "frames": 181,
+      "frames_above_16_667_ms": 84,
+      "frames_above_33_333_ms": 0,
+      "node_count": 90.0,
+      "physics_monitor_mean_ms": 0.882563535911605,
+      "process_monitor_mean_ms": 86.6556519337015,
+      "reduced_motion": true,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S01",
+      "seconds": 3.015678
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 60.0140784407215,
+      "configuration": "960_60_reduced",
+      "draw_calls_monitor_mean": 51.5193370165746,
+      "fps_limit": 60.0,
+      "frame_ms_max": 17.078,
+      "frame_ms_p50": 16.669,
+      "frame_ms_p95": 16.873,
+      "frame_ms_p99": 17.014,
+      "frames": 181,
+      "frames_above_16_667_ms": 92,
+      "frames_above_33_333_ms": 0,
+      "node_count": 102.0,
+      "physics_monitor_mean_ms": 0.568104972375689,
+      "process_monitor_mean_ms": 4.011591160221,
+      "reduced_motion": true,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S03",
+      "seconds": 3.015959
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 60.0132824977727,
+      "configuration": "960_60_reduced",
+      "draw_calls_monitor_mean": 52.0,
+      "fps_limit": 60.0,
+      "frame_ms_max": 17.456,
+      "frame_ms_p50": 16.666,
+      "frame_ms_p95": 16.843,
+      "frame_ms_p99": 17.091,
+      "frames": 181,
+      "frames_above_16_667_ms": 90,
+      "frames_above_33_333_ms": 0,
+      "node_count": 99.0,
+      "physics_monitor_mean_ms": 0.715408839779004,
+      "process_monitor_mean_ms": 8.22684530386735,
+      "reduced_motion": true,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S08",
+      "seconds": 3.015999
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 60.0102382108064,
+      "configuration": "960_60_reduced",
+      "draw_calls_monitor_mean": 57.0,
+      "fps_limit": 60.0,
+      "frame_ms_max": 17.208,
+      "frame_ms_p50": 16.663,
+      "frame_ms_p95": 16.838,
+      "frame_ms_p99": 16.904,
+      "frames": 181,
+      "frames_above_16_667_ms": 89,
+      "frames_above_33_333_ms": 0,
+      "node_count": 102.0,
+      "physics_monitor_mean_ms": 0.591132596685081,
+      "process_monitor_mean_ms": 3.927182320442,
+      "reduced_motion": true,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S11",
+      "seconds": 3.016152
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 60.0116906752111,
+      "configuration": "960_60_reduced",
+      "draw_calls_monitor_mean": 55.232044198895,
+      "fps_limit": 60.0,
+      "frame_ms_max": 17.59,
+      "frame_ms_p50": 16.666,
+      "frame_ms_p95": 16.861,
+      "frame_ms_p99": 17.049,
+      "frames": 181,
+      "frames_above_16_667_ms": 89,
+      "frames_above_33_333_ms": 0,
+      "node_count": 95.0,
+      "physics_monitor_mean_ms": 0.799193370165747,
+      "process_monitor_mean_ms": 3.85069060773483,
+      "reduced_motion": true,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S14",
+      "seconds": 3.016079
+    },
+    {
+      "actual_resolution": [
+        960,
+        540
+      ],
+      "average_fps": 60.0078308561592,
+      "configuration": "960_60_reduced",
+      "draw_calls_monitor_mean": 55.9005524861878,
+      "fps_limit": 60.0,
+      "frame_ms_max": 16.982,
+      "frame_ms_p50": 16.668,
+      "frame_ms_p95": 16.854,
+      "frame_ms_p99": 16.97,
+      "frames": 181,
+      "frames_above_16_667_ms": 92,
+      "frames_above_33_333_ms": 0,
+      "node_count": 97.0,
+      "physics_monitor_mean_ms": 0.734773480662983,
+      "process_monitor_mean_ms": 2.40181767955802,
+      "reduced_motion": true,
+      "requested_resolution": [
+        960.0,
+        540.0
+      ],
+      "room": "S17",
+      "seconds": 3.016273
+    }
+  ],
+  "complete": true,
+  "metadata": {
+    "audio_active": true,
+    "cpu": "13th Gen Intel(R) Core(TM) i7-13700HX",
+    "damage_suspended": true,
+    "display_server": "Windows",
+    "godot": "4.7.2-stable (official)",
+    "gpu": "NVIDIA GeForce RTX 4070 Laptop GPU",
+    "gpu_api": "3.3.0 NVIDIA 616.56",
+    "logical_processors": 24,
+    "memory_monitor_release_note": "Static memory monitor is unavailable in release; use external process counters.",
+    "os": "Windows",
+    "os_version": "10.0.26300",
+    "physics_ticks_per_second": 60,
+    "prepared_scenes": true,
+    "renderer": "gl_compatibility",
+    "time_scale": 1.0,
+    "version": "0.8.0-rc1",
+    "vsync": "disabled for measurement"
+  }
+}

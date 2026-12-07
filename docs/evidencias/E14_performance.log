@@ -1,0 +1,25 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+OpenGL API 3.3.0 NVIDIA 616.56 - Compatibility - Using Device: NVIDIA - NVIDIA GeForce RTX 4070 Laptop GPU
+
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+E14_PERF_CASE: 960_uncapped S01 · FPS 1260.1 · p95 ms 1.05
+E14_PERF_CASE: 960_uncapped S03 · FPS 1199.6 · p95 ms 1.08
+E14_PERF_CASE: 960_uncapped S08 · FPS 1255.7 · p95 ms 1.03
+E14_PERF_CASE: 960_uncapped S11 · FPS 1171.4 · p95 ms 1.12
+E14_PERF_CASE: 960_uncapped S14 · FPS 1189.6 · p95 ms 1.12
+E14_PERF_CASE: 960_uncapped S17 · FPS 1106.3 · p95 ms 1.35
+E14_PERF_CASE: 1920_uncapped S01 · FPS 1291.1 · p95 ms 0.99
+E14_PERF_CASE: 1920_uncapped S03 · FPS 1204.4 · p95 ms 1.05
+E14_PERF_CASE: 1920_uncapped S08 · FPS 1261.0 · p95 ms 1.02
+E14_PERF_CASE: 1920_uncapped S11 · FPS 1187.8 · p95 ms 1.08
+E14_PERF_CASE: 1920_uncapped S14 · FPS 1197.5 · p95 ms 1.09
+E14_PERF_CASE: 1920_uncapped S17 · FPS 1190.2 · p95 ms 1.1
+E14_PERF_CASE: 960_60_reduced S01 · FPS 60.0 · p95 ms 16.83
+E14_PERF_CASE: 960_60_reduced S03 · FPS 60.0 · p95 ms 16.87
+E14_PERF_CASE: 960_60_reduced S08 · FPS 60.0 · p95 ms 16.84
+E14_PERF_CASE: 960_60_reduced S11 · FPS 60.0 · p95 ms 16.84
+E14_PERF_CASE: 960_60_reduced S14 · FPS 60.0 · p95 ms 16.86
+E14_PERF_CASE: 960_60_reduced S17 · FPS 60.0 · p95 ms 16.85
+E14_PERFORMANCE: PASS · 18 casos gráficos medidos

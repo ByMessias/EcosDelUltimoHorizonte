@@ -1,0 +1,31 @@
+{
+  "version": "0.8.0-rc1",
+  "source_commit": "bce047153eee57c1efa512d64af2bb13dcb1cfbd",
+  "status": "pendiente_revision_humana",
+  "gut_tests": 141,
+  "gut_assertions": 1675,
+  "audit_tests": 6,
+  "walkthrough_checks": 128,
+  "physics_steps": 14744,
+  "performance_cases": 18,
+  "other_pc_tested": false,
+  "physical_controller_tested": false,
+  "artifacts": [
+    {
+      "path": "entregas/Ecos-RC1.exe",
+      "bytes": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    {
+      "path": "entregas/Ecos-RC1.pck",
+      "bytes": 11705280,
+      "sha256": "57773ee4fc87f1534e4d67b7d1200571217defb5ae8c257213839d70280819f3"
+    },
+    {
+      "path": "entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.8.0-RC1-Windows.zip",
+      "bytes": 49361212,
+      "sha256": "251ea1c161d1b90155b06b900b7725593a2665523774905262746db31380a93b"
+    }
+  ],
+  "zip_extracted_input_test": "E13_EXPORT: PASS"
+}

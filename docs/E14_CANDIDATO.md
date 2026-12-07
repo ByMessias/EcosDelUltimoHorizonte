@@ -31,3 +31,9 @@ No se miden GPU frametimes ni se simula un segundo equipo cambiando la resoluci�
 Se requieren importación y exportación desde la copia limpia, pruebas críticas correctas, ejecución nativa del paquete y mediciones registradas. Si aparece un fallo crítico o alto se corrige y se repiten los casos afectados antes de entregar el candidato.
 
 El usuario indica que no hay otro equipo ni mando disponibles. Esas comprobaciones quedan como pendientes reales y no como aprobadas. La valoración subjetiva de música, comodidad y presentación también corresponde a personas. Se mantendrá un formulario de revisión y se indicarán los resultados técnicos concretos en docs/evidencias/E14_INFORME.md al terminar.
+
+## Resultado técnico registrado
+
+Candidato construido desde `bce047153eee57c1efa512d64af2bb13dcb1cfbd`. Importación limpia, 141 pruebas, 1.675 aserciones, seis pruebas de auditoría, recorrido automático de 128 comprobaciones con tres finales y cuatro comprobaciones del ejecutable correctos. Dieciocho casos gráficos medidos en el equipo disponible y paquete extraído comprobado. Los informes posteriores no cambian el juego ni el commit del binario.
+
+Consultar [informe](evidencias/E14_INFORME.md), [matriz QA](evidencias/E14_QA.md), [formulario](evidencias/E14_FORMULARIO.txt) y [hashes de entrega](evidencias/E14_release.json). E14 queda preparada para revisión humana. E15 requiere continuar después de esa revisión; no se inicia aquí.

@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 aceptada operativamente por el usuario para continuar. Candidato 0.8.0-rc1 de E14 en validación; E15 no iniciada. No se inventan pruebas humanas adicionales.
+E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 aceptada operativamente por el usuario para continuar. Candidato 0.8.0-rc1 de E14 preparado técnicamente y pendiente de revisión humana; E15 no iniciada. No se inventan pruebas humanas adicionales.
 
 ARTE-V02 fue aceptada para continuar por el usuario el 2026-10-25. Indicó que hay detalles visuales que pueden corregirse a futuro, sin enumerarlos; no se inventa una lista de fallos concretos. Ver INCIDENCIAS_VISUALES.md. ARTE-V01 queda como referencia histórica sustituida.
 
@@ -36,7 +36,7 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 | E11 Interfaz sonido y accesibilidad | 6 | Aceptada por el usuario como base | Usuario, 2026-12-06: todo parece estar bien, continuar | [Guía E11](E11_INTERFAZ_AUDIO.md) e [informe](evidencias/E11_INFORME.md) |
 | E12 Alfa y congelación de contenido | 6 | Aceptada como base para E13 | Usuario, 2026-12-06, al pedir la siguiente etapa | [Alfa](E12_ALFA.md) e [informe](evidencias/E12_INFORME.md) |
 | E13 Pruebas externas y corrección | 7 | Aceptada como base para E14 | Usuario, 2026-12-06, solicita siguiente etapa; sin inventar retest detallado | [Pruebas](E13_PRUEBAS.md) e [informe](evidencias/E13_INFORME.md) |
-| E14 Candidato final reproducible | 8 | En validación; revisión humana pendiente | Usuario autoriza continuar, 2026-12-06 | [Plan del candidato](E14_CANDIDATO.md); resultados por registrar |
+| E14 Candidato final reproducible | 8 | Preparado; revisión humana pendiente | Usuario autoriza continuar, 2026-12-06 | [Plan](E14_CANDIDATO.md) e [informe](evidencias/E14_INFORME.md) |
 | E15 Paquete y entrega | 8 | Pendiente | Sin revisión | Sin ejecución |
 
 ## Entorno
@@ -48,7 +48,7 @@ Git local main con remoto origin público por instrucción expresa del usuario. 
 
 ## Última entrega
 
-Entrega actual: 0.7.1-qa. Se corrige el alcance del puerto al estar sobre el Eco de S12 y se muestran los motivos de bloqueo. Nueva presentación del propósito y objetivo visible por progreso, velocidad activa 150 px/s, dos encuentros con resolución persistente y obstáculos bajos en Mercado/Testimonio. Se corrigen conflictos con C, perfiles de controles duplicados y reapertura de mapa/diario/conversaciones. Comprobaciones técnicas, recorrido y ejecutable en docs/evidencias/E13_INFORME.md. ZIP de pruebas, instrucciones y formulario preparados. El usuario elige probar estos ajustes antes de incorporar el banco de mejoras propuesto. E13 pendiente de retest de S12→S13 y valoración humana de orientación, velocidad y dificultad; no se inventan participantes externos ni prueba física de mando. E14 no iniciada. La alfa anterior se conserva.
+Entrega actual: 0.8.0-rc1, fuente exacta bce047153eee57c1efa512d64af2bb13dcb1cfbd. Reconstrucción desde archivo Git limpio y versiones fijadas; mismas mecánicas de 0.7.1. Importación/exportación, 141/141 pruebas, 1.675 aserciones, seis pruebas de auditoría, recorrido automático de 128 comprobaciones y tres finales, nueve capturas y cuatro comprobaciones del ejecutable correctos. Dieciocho mediciones gráficas en este equipo: modo limitado con media de 60 FPS; ningún fotograma >33,333 ms en las muestras. Pico residente de proceso 296,88 MiB. Resultados y límites en docs/evidencias/E14_INFORME.md. ZIP con EXE/PCK, instrucciones, formulario y fuente/hashes en BUILDINFO.json. Versiones anteriores conservadas. Banco pospuesto por decisión del usuario. E14 pendiente de revisión humana; otro equipo y mando físico no disponibles, valoración de orientación/dificultad y mezcla pendiente. E15 no iniciada.
 
 ## Decisiones y recortes
 
