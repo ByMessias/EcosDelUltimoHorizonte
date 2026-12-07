@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09 y E10 implementadas en entrega conjunta 0.5.0-e09-e10, pendientes de revisión del resultado. E11 no iniciada.
+E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 aceptada como base por el usuario. Entrega actual 0.7.0-alpha: E12 preparada, catálogo auditado y alfa pendiente de revisión humana. E13 no iniciada.
 
 ARTE-V02 fue aceptada para continuar por el usuario el 2026-10-25. Indicó que hay detalles visuales que pueden corregirse a futuro, sin enumerarlos; no se inventa una lista de fallos concretos. Ver INCIDENCIAS_VISUALES.md. ARTE-V01 queda como referencia histórica sustituida.
 
@@ -33,8 +33,8 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 | ANIM-V01 Pulido de movimiento sobre E08 | 4 | Aceptada como base para continuar | Usuario, 2026-11-25 | [Guía](ANIMACIONES_V01.md) e [informe](evidencias/ANIM_V01_INFORME.md) |
 | E09 Mara Horizonte y ruta final | 5 | Implementada; revisión de resultado pendiente | Encargo conjunto autorizado, 2026-11-25 | [Diseño conjunto](E09_E10_DISENO.md) e [informe](evidencias/E09_E10_INFORME.md) |
 | E10 Encargos y Transformación | 5 | Implementada; revisión de resultado pendiente | Encargo conjunto autorizado, 2026-11-25 | [Diseño conjunto](E09_E10_DISENO.md) e [informe](evidencias/E09_E10_INFORME.md) |
-| E11 Interfaz sonido y accesibilidad | 6 | Pendiente | Sin revisión | Sin ejecución |
-| E12 Alfa y congelación de contenido | 6 | Pendiente | Sin revisión | Sin ejecución |
+| E11 Interfaz sonido y accesibilidad | 6 | Aceptada por el usuario como base | Usuario, 2026-12-06: todo parece estar bien, continuar | [Guía E11](E11_INTERFAZ_AUDIO.md) e [informe](evidencias/E11_INFORME.md) |
+| E12 Alfa y congelación de contenido | 6 | Preparada; pendiente de revisión humana | Encargo del usuario, 2026-12-06 | [Alfa](E12_ALFA.md) e [informe](evidencias/E12_INFORME.md) |
 | E13 Pruebas externas y corrección | 7 | Pendiente | Sin revisión | Sin ejecución |
 | E14 Candidato final reproducible | 8 | Pendiente | Sin revisión | Sin ejecución |
 | E15 Paquete y entrega | 8 | Pendiente | Sin revisión | Sin ejecución |
@@ -44,13 +44,19 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 tool_versions.json: completado con versiones comprobadas en E01.
 Godot estándar 4.7.2: importación, ejecución y exportación comprobadas.
 MCP Godot existente: conservado y comprobado con creación, ejecución, error y recuperación.
-Git local main inicializado; sin remoto ni identidad de autor configurada. Acceso compartido pendiente.
+Git local main con remoto origin configurado. Base 3bfe23d; la entrega E12 conserva cambios locales previos y no realiza commit, push ni publicación.
 
 ## Última entrega
 
-Entrega actual: 0.5.0-e09-e10. Último sector, dos jefes de dos fases, tres encargos, diario, ensayo de descarga, elección segura, tres epílogos y recuperación/continuación desde S16. Guardado schema 2 con lectura de schema 1 y copia previa de migración. Regresión: 104 pruebas y 1.349 aserciones; render de 17 vistas y prueba de los tres finales en el ejecutable. Ejecutable entregas/Ecos-E09-E10.exe; accesos aislados entregas/Probar-E09-E10.cmd y entregas/Probar-Finales.cmd. Sin commit; índice previo conservado. E09/E10 pendientes de revisión del resultado; E11 no iniciada.
+Entrega actual: 0.7.0-alpha. Catálogo V8 de 18 salas auditado, terminales finales diferenciados, pistas ajustadas al HUD y salida segura de diálogos tras reasignación. 126/126 pruebas GUT y 1.582 aserciones; 6/6 pruebas de auditoría. Recorrido físico automatizado completo con mejoras, encargos, tres finales y carga posterior. 18 capturas de salas y tres epílogos; arranque directo, menú, E11 y finales comprobados en Windows. El EXE incrustado fue bloqueado por Control de aplicaciones; se usa exportación estándar EXE + PCK, con plantilla intacta y sin modificar seguridad del sistema. Ejecutable entregas/Ecos-Alfa.exe junto a Ecos-Alfa.pck; Probar-Alfa.cmd aislado y ZIP 0.7.0-Alfa. Sello SHA256 del catálogo, créditos de contenido y licencias del motor registrados. Pendientes de revisión humana: E12, observación visual VIS-001, partida humana, mando físico, mezcla y equipos alternativos. E13 no iniciada. Sin commit ni publicación de esta entrega; versiones anteriores preservadas.
 
 ## Decisiones y recortes
+
+2026-12-06 — Usuario: «Vale todo parece estar bien, sigue con la siguiente etapa», tras E11. Se registra aceptación operativa de E11 y se autoriza E12. Se auditan salas, recursos, recompensas, textos y finales; se corrigen terminales genéricos, pistas y Esc tras reasignar pausa. No se añaden funciones ni recortes. Catálogo sellado para revisión; el cierre se acepta solo por una persona. Cambio de empaquetado autorizado dentro de la exportación: EXE + PCK estándar después de bloqueo de Windows al EXE incrustado; el formato separado pasó los smoke directos, sin desactivar controles. Se preservan cambios previos y entregas anteriores. E12 pendiente de revisión humana; E13 no iniciada.
+
+2026-12-06 — Usuario: «Pues continua con la siguiente etapa», tras indicar que el paso inmediato era completar E11. Autoriza el resto de E11 sobre la entrega anterior como base. No se inventa revisión humana de E09/E10 ni del menú. Mapa basado en progreso existente (VISITED_Sxx en missions, sin cambio de esquema), opciones de teclado y mando separadas, música/efectos originales y destellos reducidos. Se corrige la asignación RB de curación y Vista pasa al mapa; C conserva carga histórica. No se amplían salas ni sistemas. E11 queda implementada pendiente de revisión del resultado; no se inicia E12.
+
+2026-12-02 — Usuario solicita implementar menú de inicio, controles y apartados habituales; añade una entrada épica con sonido inmersivo. Autoriza E11-A: menú inicial y pausa, opciones persistentes, asistencia de daño, música/efectos originales del menú y nueva exportación. Se reutiliza el arte del equipo y se sintetiza audio propio sin dependencias adicionales. No se presenta como E11 completa: mapa, reasignación y audio de salas siguen pendientes. Nueva partida conserva archivos anteriores y requiere confirmar si existen. No se inventan nombres del equipo ni revisión física de mando.
 
 2026-11-25 — Usuario: «vamos a seguir con la etapas 09 y 10 a la vez» y «todos lo que necesite aprovacion esta positivo». Se acepta E08/ANIM-V01 como base y se autoriza ejecutar E09 y E10 sin una parada de aprobación intermedia. No se inventan pruebas humanas ni nombres. Se entrega una sola campaña y ejecutable para ambas etapas; no se inicia E11. Se implementa transición al 50 % de vida, daños 12/14 y tiempos ajustables como decisiones propias dentro de V8. El estado de cierre y la instantánea S16 se guardan juntos con historial separado de la instantánea; schema 2 conserva recuperación del formato previo. Los textos respetan la pérdida de Veya y de la interfaz resonante de Nero en Transformación.
 
@@ -81,3 +87,8 @@ Entrega anterior: E01 revisión 1; consultar docs/evidencias/E01_INFORME.md y to
 2026-10-24 — Usuario: «todo funcionando correctamente, puedes proseguir con la siguiente etapa», tras E04. Se acepta E04 y se autoriza E05. Entrega v0.1 pendiente de revisión humana. Sin cambio del alcance de 18 salas. El guardado v0.1 usa campaign_v01.json para conservar la partida de ensayo E04.
 
 2026-10-24 — Usuario acepta E05: «vale hice la prueba y todo funciono, sigue con siguiente parte». Se registra el resultado comunicado, sin inventar participantes, tiempos u observaciones no aportadas. Autoriza E06; queda pendiente de revisión humana.
+
+
+2026-12-06 — Usuario: «actualiza los cambio en github». Autoriza subir la actualización local E11/E12 al remoto origin existente. Se restaura la visibilidad privada solicitada originalmente; se conservan fuera cachés, perfiles, credenciales y entregas generadas. Se prepara un commit de la alfa y se verifica la subida contra main, sin forzar historial ni publicar una Release. Esta sincronización no aprueba E12 ni inicia E13. El hash final se consulta en el historial de GitHub.
+
+2026-12-06 — Corrección expresa del usuario: «déjalo público porque se lo pasé a mi amiga para que pudiera descargarlo desde ahí». Sustituye la preferencia anterior de privacidad. Se deja público el repositorio y se prepara una Release preliminar v0.7.0-alpha con el ZIP Windows ya probado, para jugar sin Godot. Las fuentes se actualizan en main; los binarios se adjuntan a la Release, sin incluirlos en Git. Esta distribución de pruebas no implica aprobar E12 ni avanzar E13.

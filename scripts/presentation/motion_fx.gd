@@ -16,7 +16,7 @@ func burst(at: Vector2, color: Color, heavy: bool = false, dust: bool = false) -
 		particles.append({"at": at, "velocity": Vector2.from_angle(angle) * speed,
 			"age": 0.0, "life": 0.24 + (i % 3) * 0.055, "color": color,
 			"dust": dust, "size": 1.0 if dust else (1.6 if heavy else 1.1)})
-	if heavy and rings.size() < 3 and not settings.reduced_motion and settings.intensity > 0:
+	if heavy and rings.size() < 3 and not settings.reduced_motion and not settings.reduced_flashes and settings.intensity > 0:
 		rings.append({"at": at, "age": 0.0, "color": color})
 
 func tick(delta: float) -> void:
@@ -40,6 +40,7 @@ func clear() -> void:
 func draw(canvas: Node2D) -> void:
 	for p in particles:
 		var color: Color = p.color
+		if settings.reduced_flashes: color.a*=0.35
 		color.a *= 1.0 - p.age / p.life
 		var at: Vector2 = canvas.to_local(p.at)
 		if p.dust:

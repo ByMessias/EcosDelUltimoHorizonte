@@ -1,0 +1,17 @@
+# Créditos de contenido · Alfa V8
+
+Desarrollo, diseño y arte base: equipo de Ecos del Último Horizonte. Los nombres individuales se incorporarán cuando el equipo los confirme; no se atribuye autoría a personas no identificadas.
+
+Integración, adaptación, herramientas y comprobaciones asistidas: Codex. El equipo conserva la responsabilidad de revisión y aceptación.
+
+Motor: Godot Engine 4.7.2, licencia MIT. Las licencias y avisos de terceros se extrajeron del ejecutable del motor fijado y se conservan íntegros en [LICENCIAS_GODOT.json](LICENCIAS_GODOT.json). No se modificó la versión del motor.
+
+Pruebas de desarrollo: GUT 9.7.1, MIT; texto del addon en `addons/gut/LICENSE.md`. No se necesita GUT para ejecutar el juego exportado.
+
+Arte de escenarios, atlas y objetos: recursos del paquete del equipo `ecos-prueba-1`, adaptados sin modificar el original. Trazabilidad y hashes en `resources/team_art_manifest.json`. Procedencia detallada y complementos generados en `assets/game/PROCEDENCIA.md`. Las figuras suplementarias son estáticas con movimiento sutil; los epílogos reutilizan composiciones del mismo paquete. No se afirma autoría ni licencia pública del material del equipo que no haya sido documentada por sus autores.
+
+Música y efectos: síntesis original del proyecto, sin muestras externas. Procedencia en `assets/ui/PROCEDENCIA.md` y `assets/audio/PROCEDENCIA.md`; generadores reproducibles bajo `tools/`.
+
+Narrativa de la alfa: adaptación V8 del diseño del equipo; no se inventan doblaje, actores de voz ni créditos musicales externos.
+
+Pendiente para la distribución pública de E15: confirmar nombres, autoría y permisos de los recursos aportados por el equipo y completar los créditos individuales. Esta lista identifica las fuentes conocidas de la alfa y no constituye una aprobación de publicación.

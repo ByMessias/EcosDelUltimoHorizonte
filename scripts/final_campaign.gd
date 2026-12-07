@@ -4,13 +4,16 @@ const RULES = preload("res://scripts/ending_rules.gd")
 var finale_ui
 var retry_room: String = ""
 var boss
+var game_menu
+var campaign_audio
+@export var ui_settings_path: String = ""
 
 func _ready() -> void:
 	room_data_path="res://resources/final_campaign.json"
 	version_label="E09 + E10 · El destino del Horizonte"
 	progress_factory=preload("res://scripts/finale_progress.gd")
 	var args := OS.get_cmdline_user_args()
-	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args:
+	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args:
 		save_path="user://tests/final_review_%s/campaign.json" % Time.get_ticks_usec()
 		options_path=save_path.get_base_dir().path_join("anchor_options.cfg")
 	await super._ready()
@@ -18,6 +21,15 @@ func _ready() -> void:
 	finale_ui=preload("res://scripts/finale_overlay.gd").new()
 	finale_ui.sector=self
 	add_child(finale_ui)
+	game_menu=preload("res://scenes/ui/game_menu.tscn").instantiate()
+	game_menu.campaign=self
+	game_menu.save_path=save_path
+	game_menu.anchor_path=options_path
+	game_menu.settings_path=ui_settings_path if not ui_settings_path.is_empty() else (save_path.get_base_dir().path_join("menu.cfg") if save_path.begins_with("user://tests/") else "user://menu_settings.cfg")
+	add_child(game_menu)
+	campaign_audio=preload("res://scripts/audio/campaign_audio.gd").new()
+	campaign_audio.campaign=self
+	add_child(campaign_audio)
 	if finale_review or "--final-review" in args or "--ending-review" in args:
 		prepare_review_content("--ending-review" in args)
 	if not progress.blocked:
@@ -25,9 +37,14 @@ func _ready() -> void:
 		elif progress.data.closure.status=="decision": finale_ui.decision()
 	print("E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional")
 	if "--final-smoke" in args: await export_check_final()
+	if "--e11-smoke" in args: await preload("res://scripts/ui/e11_smoke.gd").run(self)
 
 func change_room(id: String, at: Vector2) -> void:
 	super.change_room(id,at)
+	if rooms.has(id) and not progress.blocked and not progress.data.missions.get("VISITED_"+id,false):
+		var candidate: Dictionary=progress.data.duplicate(true)
+		candidate.missions["VISITED_"+id]=true
+		if not progress.commit(candidate): message="No se guardó la exploración: "+progress.store.message
 	boss=null
 	if id in ["S14","S17"]:
 		boss=preload("res://scripts/final_boss.gd").new()
@@ -44,6 +61,13 @@ func permitted(requirement: String) -> bool:
 	if requirement.begins_with("E06_DEBUG_"): return false
 	if requirement=="FINAL_READY": return "MARA" in progress.data.bosses and progress.data.missions.get("DESCARGA_PROBADA",false)
 	return super.permitted(requirement)
+
+func pause_game_menu() -> void:
+	if game_menu!=null and not dialogue_open and finale_ui.mode.is_empty(): game_menu.show_pause()
+
+func toggle_reduced_motion() -> void:
+	if game_menu!=null:
+		game_menu.change_option("reduced_motion",not preload("res://resources/motion_settings.tres").reduced_motion)
 
 func boss_victory(id: String) -> bool:
 	if not progress.win_boss(id): return save_error()
@@ -182,6 +206,9 @@ func interact() -> bool:
 
 func _physics_process(delta: float) -> void:
 	super._physics_process(delta)
+	if Input.is_action_just_pressed("world_map") and game_menu!=null and not dialogue_open and finale_ui.mode.is_empty():
+		game_menu.show_pause()
+		game_menu.show_map()
 	if Input.is_action_just_pressed("journal") and finale_ui!=null and not dialogue_open: finale_ui.journal()
 
 func prepare_review_content(all_tasks: bool = false) -> void:

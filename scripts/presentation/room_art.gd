@@ -77,6 +77,27 @@ func _draw() -> void:
 					continue
 				prop("mecanismo_presente",at,24)
 				draw_circle(at+Vector2(0,-17),2,Color("#91e5e0"))
+			"origin", "recap":
+				prop("banco_de_trabajo",at,19)
+				prop("mecanismo_presente",at+Vector2(0,-15),15)
+				draw_rect(Rect2(at+Vector2(-7,-28),Vector2(14,8)),Color("#142a33"))
+				for line in range(3): draw_line(at+Vector2(-5,-26+line*2),at+Vector2(4-line,-26+line*2),Color("#b7e9e2"),1)
+			"discharge":
+				prop("mecanismo_presente",at,32)
+				var complete: bool=room.sector.progress.data.missions.get("DESCARGA_PROBADA",false)
+				var color:=Color("#8ae0ce") if complete else Color("#e6bd7c")
+				draw_line(at+Vector2(-15,-8),at+Vector2(15,-8),color,2)
+				draw_arc(at+Vector2(0,-22),9,0,TAU,24,color,1)
+				draw_string(ThemeDB.fallback_font,at+Vector2(-12,-36),"LISTO" if complete else "ENSAYO",HORIZONTAL_ALIGNMENT_LEFT,-1,6,color)
+			"mara_after":
+				# La figura pertenece al jefe real, que permanece en la arena al rendirse.
+				if "MARA" in room.sector.progress.data.bosses:
+					draw_string(ThemeDB.fallback_font,at+Vector2(-14,-43),"Mara",HORIZONTAL_ALIGNMENT_LEFT,-1,7,Color("#c6ded6"))
+			"closure":
+				prop("mecanismo_presente",at,45)
+				draw_arc(at+Vector2(0,-28),23,0,TAU,48,Color("#8ae0ce"),1)
+				draw_line(at+Vector2(-38,-2),at+Vector2(38,-2),Color("#c0ac7e"),2)
+				for x in [-28,0,28]: draw_rect(Rect2(at+Vector2(x-2,-6),Vector2(4,4)),Color("#c0ac7e"))
 			"debug_marker":
 				if target.id == "E06_DEBUG_VEYA":
 					prop("veya",at,27)

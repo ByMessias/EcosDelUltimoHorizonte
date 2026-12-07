@@ -1,0 +1,7 @@
+{
+  "tracks": {"refugio":"refugio.wav","barrio":"barrio.wav","asteria":"asteria.wav","combate":"combate.wav","epilogo":"epilogo.wav"},
+  "music_db": -17.0,
+  "effects_db": -11.0,
+  "crossfade_seconds": 1.2,
+  "footstep_interval": 0.32
+}

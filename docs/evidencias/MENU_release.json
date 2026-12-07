@@ -1,0 +1,23 @@
+{
+  "version": "0.5.1-menu",
+  "date": "2026-12-02",
+  "tests": 113,
+  "assertions": 1440,
+  "files": [
+    {
+      "path": "entregas/Ecos-Menu.exe",
+      "bytes": 120178424,
+      "sha256": "8cddc9b86b3bed3bff3751c185ea857de998dbd5477e4611479b4cfdc7867ce3"
+    },
+    {
+      "path": "entregas/Probar-Menu.cmd",
+      "bytes": 48,
+      "sha256": "927f2e76fa6f2b89e858c8aa2c56de4fff1cc59a59cc0ec1048efc890d53ccaf"
+    },
+    {
+      "path": "entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.5.1-Windows.zip",
+      "bytes": 48662526,
+      "sha256": "314648e5311eaef7d668e94f77f784492590f2e748567011d7a7ed8dc84d1b22"
+    }
+  ]
+}

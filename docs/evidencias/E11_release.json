@@ -1,0 +1,25 @@
+{
+  "version": "0.6.0-e11",
+  "date": "2026-12-06",
+  "tests": 124,
+  "assertions": 1523,
+  "base_commit": "3bfe23d",
+  "working_tree": "sin commit ni subida de esta entrega",
+  "artifacts": [
+    {
+      "path": "entregas\\Ecos-E11.exe",
+      "bytes": 120959448,
+      "sha256": "5e507041b0533f6b8e9dee35725929040a2baaca0cf69f5656ef896387fde240"
+    },
+    {
+      "path": "entregas\\Probar-E11.cmd",
+      "bytes": 49,
+      "sha256": "88431ca2b2f509c931194fa51d7e6dec78e85c0c5e1d7228a83816e7e1f80418"
+    },
+    {
+      "path": "entregas\\Compartir\\Ecos-del-Ultimo-Horizonte-0.6.0-Windows.zip",
+      "bytes": 49315508,
+      "sha256": "9f5ec385c8ef14a6d26e10b2c05be7c86d0ac0f0f5e027535d26a13df0626f70"
+    }
+  ]
+}

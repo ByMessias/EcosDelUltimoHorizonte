@@ -1,4 +1,5 @@
 extends Node2D
+signal activated
 var suppression_zones: Array[Rect2] = []
 
 @export var settings: EchoSettings = preload("res://resources/echo_settings.tres")
@@ -101,6 +102,7 @@ func activate(platform) -> bool:
 			personal_order.pop_front().clear()
 		personal_order.append(platform)
 	platform.activate(settings.duration)
+	activated.emit()
 	var art = player.get_node_or_null("Presentation")
 	if art != null:
 		art.pulse()

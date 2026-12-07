@@ -1,0 +1,1159 @@
+{
+	"actions": [
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe ORUN",
+			"x": 64.0,
+			"y": 144.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Usar ORUN",
+			"x": 148.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe LYRA",
+			"x": 148.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Usar LYRA",
+			"x": 229.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe S01_S02",
+			"x": 229.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S02",
+			"step": "Usar S01_S02",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S02",
+			"step": "Cruce físico S02",
+			"x": 358.0,
+			"y": 144.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S02",
+			"step": "Existe S02_ARCHIVE",
+			"x": 358.0,
+			"y": 144.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S02",
+			"step": "Usar S02_ARCHIVE",
+			"x": 388.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S02",
+			"step": "Existe S02_S03",
+			"x": 388.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S03",
+			"step": "Usar S02_S03",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S03",
+			"step": "Existe S03_S04",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S04",
+			"step": "Usar S03_S04",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S04",
+			"step": "Arena superada con ataques reales",
+			"x": 256.0,
+			"y": 143.9
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S04",
+			"step": "Existe S04_S03",
+			"x": 256.0,
+			"y": 143.9
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S03",
+			"step": "Usar S04_S03",
+			"x": 565.0,
+			"y": 144.0
+		},
+		{
+			"health": 80.0,
+			"ok": true,
+			"room": "S03",
+			"step": "Existe S03_S05",
+			"x": 310.0,
+			"y": 99.9
+		},
+		{
+			"health": 80.0,
+			"ok": true,
+			"room": "S05",
+			"step": "Usar S03_S05",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 80.0,
+			"ok": true,
+			"room": "S05",
+			"step": "Existe S05_RECORD",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S05",
+			"step": "Usar S05_RECORD",
+			"x": 328.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S05",
+			"step": "Existe S05_S03",
+			"x": 328.0,
+			"y": 143.9
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S03",
+			"step": "Usar S05_S03",
+			"x": 372.0,
+			"y": 100.0
+		},
+		{
+			"health": 100.0,
+			"ok": true,
+			"room": "S03",
+			"step": "Existe S03_S04",
+			"x": 372.0,
+			"y": 100.0
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S04",
+			"step": "Usar S03_S04",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S04",
+			"step": "Existe S04_S06",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Usar S04_S06",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 90.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Existe S06_CP",
+			"x": 40.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Usar S06_CP",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Existe S06_SHORTCUT",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Usar S06_SHORTCUT",
+			"x": 360.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe ORUN",
+			"x": 360.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Usar ORUN",
+			"x": 150.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe S01_S06",
+			"x": 150.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Usar S01_S06",
+			"x": 480.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Existe S06_S07",
+			"x": 480.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Usar S06_S07",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Existe VEYA",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Usar VEYA",
+			"x": 258.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Existe S07_CP",
+			"x": 258.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Usar S07_CP",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Existe S07_S08",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S08",
+			"step": "Usar S07_S08",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S08",
+			"step": "Cruce físico S08",
+			"x": 351.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S08",
+			"step": "Existe S08_S09",
+			"x": 351.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S09",
+			"step": "Usar S08_S09",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S09",
+			"step": "Cruce físico S09",
+			"x": 351.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S09",
+			"step": "Existe S09_ANCHOR",
+			"x": 351.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S09",
+			"step": "Usar S09_ANCHOR",
+			"x": 498.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S09",
+			"step": "Existe S09_S10",
+			"x": 498.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Usar S09_S10",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Cruce físico S10",
+			"x": 399.1,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Conexión Ancla para S10_BRIDGE_CONSOLE",
+			"x": 381.1,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Existe S10_BRIDGE_CONSOLE",
+			"x": 381.1,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Usar S10_BRIDGE_CONSOLE",
+			"x": 438.1,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Existe S10_S11",
+			"x": 438.1,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S11",
+			"step": "Usar S10_S11",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S11",
+			"step": "Cruce físico S11",
+			"x": 318.0,
+			"y": 143.9
+		},
+		{
+			"health": 120.0,
+			"ok": true,
+			"room": "S11",
+			"step": "Existe S11_TESTIMONY",
+			"x": 318.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S11",
+			"step": "Usar S11_TESTIMONY",
+			"x": 450.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S11",
+			"step": "Cruce físico S11 de regreso",
+			"x": 180.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S11",
+			"step": "Existe S11_S10",
+			"x": 180.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Usar S11_S10",
+			"x": 500.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S10",
+			"step": "Existe S10_S12",
+			"x": 500.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Usar S10_S12",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Existe S12_CP",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Usar S12_CP",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Conexión Ancla para S12_ANCHOR_PORT",
+			"x": 548.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Existe S12_ANCHOR_PORT",
+			"x": 548.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Usar S12_ANCHOR_PORT",
+			"x": 548.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Existe S12_TO_S06_OPEN",
+			"x": 548.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Usar S12_TO_S06_OPEN",
+			"x": 520.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Existe S06_SHORTCUT",
+			"x": 520.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Usar S06_SHORTCUT",
+			"x": 360.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe LYRA",
+			"x": 360.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Usar LYRA",
+			"x": 234.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S01",
+			"step": "Existe S01_S06",
+			"x": 234.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Usar S01_S06",
+			"x": 480.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Existe S06_S07",
+			"x": 480.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Usar S06_S07",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Existe VEYA",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Usar VEYA",
+			"x": 258.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S07",
+			"step": "Existe S07_S06",
+			"x": 258.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Usar S07_S06",
+			"x": 560.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S06",
+			"step": "Existe S12_TO_S06_RETURN",
+			"x": 560.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Usar S12_TO_S06_RETURN",
+			"x": 470.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Existe S12_S13",
+			"x": 470.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Usar S12_S13",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Existe S13_ORIGIN",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Usar S13_ORIGIN",
+			"x": 249.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Conexión Ancla para S13_DISCHARGE",
+			"x": 387.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Existe S13_DISCHARGE",
+			"x": 387.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Usar S13_DISCHARGE",
+			"x": 387.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S13",
+			"step": "Existe S13_S14",
+			"x": 387.0,
+			"y": 143.9
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S14",
+			"step": "Usar S13_S14",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S14",
+			"step": "Arena superada con ataques reales",
+			"x": 399.0,
+			"y": 143.9
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S14",
+			"step": "Existe S14_MARA_AFTER",
+			"x": 399.0,
+			"y": 143.9
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S14",
+			"step": "Usar S14_MARA_AFTER",
+			"x": 438.0,
+			"y": 143.9
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S14",
+			"step": "Existe S14_S15",
+			"x": 438.0,
+			"y": 143.9
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S15",
+			"step": "Usar S14_S15",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S15",
+			"step": "Existe S15_RECAP",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S15",
+			"step": "Usar S15_RECAP",
+			"x": 258.0,
+			"y": 143.9
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S15",
+			"step": "Existe S15_S16",
+			"x": 258.0,
+			"y": 143.9
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Usar S15_S16",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 116.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Existe S16_CP",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Usar S16_CP",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Existe S16_TO_S12_OPEN",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Usar S16_TO_S12_OPEN",
+			"x": 520.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S12",
+			"step": "Existe S16_TO_S12_RETURN",
+			"x": 520.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Usar S16_TO_S12_RETURN",
+			"x": 470.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Existe S16_CP",
+			"x": 470.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Usar S16_CP",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Existe S16_S17",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S17",
+			"step": "Usar S16_S17",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S18",
+			"step": "Arena superada con ataques reales",
+			"x": 260.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S18",
+			"step": "Elegir ARCHIVO",
+			"x": 260.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Regresar a S16 desde ARCHIVO",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Existe S16_S17",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S17",
+			"step": "Usar S16_S17",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S18",
+			"step": "Arena superada con ataques reales",
+			"x": 260.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S18",
+			"step": "Elegir OLVIDO",
+			"x": 260.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Regresar a S16 desde OLVIDO",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Existe S16_S17",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S17",
+			"step": "Usar S16_S17",
+			"x": 48.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S18",
+			"step": "Arena superada con ataques reales",
+			"x": 260.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S18",
+			"step": "Elegir TRANSFORMACION",
+			"x": 260.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Regresar a S16 desde TRANSFORMACION",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Cargar después de tres finales",
+			"x": 380.0,
+			"y": 144.0
+		},
+		{
+			"health": 140.0,
+			"ok": true,
+			"room": "S16",
+			"step": "Tres finales, mejoras y atajos conservados",
+			"x": 380.0,
+			"y": 144.0
+		}
+	],
+	"elapsed_ms": 57217,
+	"ok": true,
+	"physics_steps": 13499,
+	"physics_ticks_per_second": 240,
+	"progress": {
+		"bosses": [
+			"CENTINEL",
+			"MARA"
+		],
+		"checkpoint": "S16_CP",
+		"closure": {
+			"seen": [
+				"ARCHIVO",
+				"OLVIDO",
+				"TRANSFORMACION"
+			],
+			"selected": "",
+			"snapshot": {
+				"bosses": [
+					"CENTINEL",
+					"MARA"
+				],
+				"checkpoint": "S16_CP",
+				"items": [
+					"S02_FIRST_ARCHIVE",
+					"H1_RUPTURE",
+					"S05_ORUN_RECORD",
+					"S05_VITALITY",
+					"H3_ANCHOR",
+					"S11_TESTIMONY",
+					"S11_VITALITY"
+				],
+				"missions": {
+					"DESCARGA_PROBADA": true,
+					"LYRA_BRIDGE_FIXED": true,
+					"LYRA_BRIDGE_REPORTED": true,
+					"LYRA_LISTA": true,
+					"MARA_AUTORIZA": true,
+					"MARA_VIVA": true,
+					"N0_ORIGEN": true,
+					"ORUN_LISTO": true,
+					"S01_LYRA_MET": true,
+					"S01_ORUN_MET": true,
+					"S04_NODE": true,
+					"S09_NODE": true,
+					"S12_PORT_OPEN": true,
+					"S13_NODE": true,
+					"VEYA_LISTA": true,
+					"VEYA_MET": true,
+					"VEYA_TESTIMONY_RETURNED": true,
+					"VISITED_S01": true,
+					"VISITED_S02": true,
+					"VISITED_S03": true,
+					"VISITED_S04": true,
+					"VISITED_S05": true,
+					"VISITED_S06": true,
+					"VISITED_S07": true,
+					"VISITED_S08": true,
+					"VISITED_S09": true,
+					"VISITED_S10": true,
+					"VISITED_S11": true,
+					"VISITED_S12": true,
+					"VISITED_S13": true,
+					"VISITED_S14": true,
+					"VISITED_S15": true,
+					"VISITED_S16": true
+				},
+				"shortcuts": [
+					"S03_GATE_S05",
+					"S06_GATE_EXIT",
+					"S06_TO_S01",
+					"S12_TO_S06",
+					"S16_TO_S12"
+				]
+			},
+			"status": "playing"
+		},
+		"items": [
+			"S02_FIRST_ARCHIVE",
+			"H1_RUPTURE",
+			"S05_ORUN_RECORD",
+			"S05_VITALITY",
+			"H3_ANCHOR",
+			"S11_TESTIMONY",
+			"S11_VITALITY"
+		],
+		"missions": {
+			"DESCARGA_PROBADA": true,
+			"LYRA_BRIDGE_FIXED": true,
+			"LYRA_BRIDGE_REPORTED": true,
+			"LYRA_LISTA": true,
+			"MARA_AUTORIZA": true,
+			"MARA_VIVA": true,
+			"N0_ORIGEN": true,
+			"ORUN_LISTO": true,
+			"S01_LYRA_MET": true,
+			"S01_ORUN_MET": true,
+			"S04_NODE": true,
+			"S09_NODE": true,
+			"S12_PORT_OPEN": true,
+			"S13_NODE": true,
+			"VEYA_LISTA": true,
+			"VEYA_MET": true,
+			"VEYA_TESTIMONY_RETURNED": true,
+			"VISITED_S01": true,
+			"VISITED_S02": true,
+			"VISITED_S03": true,
+			"VISITED_S04": true,
+			"VISITED_S05": true,
+			"VISITED_S06": true,
+			"VISITED_S07": true,
+			"VISITED_S08": true,
+			"VISITED_S09": true,
+			"VISITED_S10": true,
+			"VISITED_S11": true,
+			"VISITED_S12": true,
+			"VISITED_S13": true,
+			"VISITED_S14": true,
+			"VISITED_S15": true,
+			"VISITED_S16": true
+		},
+		"shortcuts": [
+			"S03_GATE_S05",
+			"S06_GATE_EXIT",
+			"S06_TO_S01",
+			"S12_TO_S06",
+			"S16_TO_S12"
+		]
+	},
+	"save": "user://tests/alpha_route_373215/campaign.json",
+	"time_scale": 4
+}

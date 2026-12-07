@@ -1,6 +1,7 @@
 extends Node2D
 signal died
 signal hurt
+signal presentation_event(event: String)
 
 @export var settings: CombatSettings = preload("res://resources/combat_settings.tres")
 var health: float = 100.0
@@ -22,6 +23,7 @@ var hit_ids: Array[int] = []
 var rewarded: bool = false
 var controls_enabled: bool = true
 var actor: CharacterBody2D
+var incoming_damage_scale: float = 1.0
 
 func _ready() -> void:
 	actor = get_parent()
@@ -119,6 +121,7 @@ func release_attack() -> void:
 	visual_feedback("heavy_release" if charged else "release")
 
 func visual_feedback(event: String, at: Vector2 = Vector2.INF) -> void:
+	presentation_event.emit(event)
 	var art = actor.get_node_or_null("Presentation")
 	if art != null:
 		art.feedback(event, at)
@@ -150,7 +153,7 @@ func strike() -> void:
 func receive_damage(amount: float) -> bool:
 	if dead or amount <= 0.0 or invulnerability > 0.0 or actor.invulnerable_left > 0.0:
 		return false
-	health = maxf(0.0, health - amount)
+	health = maxf(0.0, health - amount * incoming_damage_scale)
 	invulnerability = settings.damage_grace
 	heal_left = 0.0
 	charging = false

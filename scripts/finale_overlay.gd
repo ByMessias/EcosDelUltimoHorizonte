@@ -63,7 +63,7 @@ func _ready() -> void:
 
 func button(text: String, action: Callable, enabled: bool = true) -> void:
 	var node := Button.new()
-	node.text=text
+	node.text=preload("res://scripts/ui/input_bindings.gd").hint(text)
 	node.add_theme_font_size_override("font_size",9)
 	node.size_flags_horizontal=Control.SIZE_EXPAND_FILL
 	node.disabled=not enabled
@@ -83,7 +83,7 @@ func show_panel(title: String, text: String, kind: String) -> void:
 	body.custom_minimum_size.x=245
 	heading.add_theme_font_size_override("font_size",11)
 	heading.text=title
-	body.text=text
+	body.text=preload("res://scripts/ui/input_bindings.gd").hint(text)
 	picture.hide()
 	panel.show()
 	panel.position=Vector2(6,5)
@@ -146,7 +146,7 @@ func close() -> void:
 
 func _unhandled_input(event: InputEvent) -> void:
 	if mode.is_empty() or event.is_echo(): return
-	if event.is_action_pressed("pause_echo") or event.is_action_pressed("interact") or event.is_action_pressed("journal"):
+	if event.is_action_pressed("pause_echo") or event.is_action_pressed("interact") or event.is_action_pressed("journal") or event.is_action_pressed("ui_cancel"):
 		if mode in ["message","journal"]: close()
 		elif mode=="confirm": decision()
 		get_viewport().set_input_as_handled()

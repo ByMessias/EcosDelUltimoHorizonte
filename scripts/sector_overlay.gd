@@ -21,6 +21,7 @@ func _ready() -> void:
 	prompt = label(Vector2(10, 152), 8)
 	prompt.size.x = 300
 	prompt.max_lines_visible = 2
+	prompt.add_theme_constant_override("line_spacing",0)
 	panel = ColorRect.new()
 	panel.position = Vector2(4, 36)
 	panel.size = Vector2(312, 140)
@@ -47,19 +48,23 @@ func label(at: Vector2, size: int) -> Label:
 
 func show_text(text: String) -> void:
 	sector.dialogue_open = true
-	dialogue.text = text + "\n\nF/Y o Esc/Menú: continuar"
+	dialogue.text = preload("res://scripts/ui/input_bindings.gd").hint(text + "\n\nF/Y o Esc/Menú: continuar") if sector.has_method("pause_game_menu") else text + "\n\nF/Y o Esc/Menú: continuar"
 	panel.show()
 	get_tree().paused = true
 
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_echo():
 		return
-	if sector.dialogue_open and (event.is_action_pressed("interact") or event.is_action_pressed("pause_echo")):
+	if sector.dialogue_open and (event.is_action_pressed("interact") or event.is_action_pressed("pause_echo") or event.is_action_pressed("ui_cancel")):
 		sector.dialogue_open = false
 		panel.hide()
 		get_tree().paused = false
 		get_viewport().set_input_as_handled()
-	elif event.is_action_pressed("pause_echo"):
+	elif event.is_action_pressed("pause_echo") or (event is InputEventKey and event.pressed and event.physical_keycode==KEY_ESCAPE):
+		if sector.has_method("pause_game_menu"):
+			sector.pause_game_menu()
+			get_viewport().set_input_as_handled()
+			return
 		get_tree().paused = not get_tree().paused
 		panel.visible = get_tree().paused
 		dialogue.text = "PAUSA\nEsc / Menú: continuar"
@@ -86,3 +91,7 @@ func _process(_delta: float) -> void:
 			anchor_hint.text = manager.anchor.reason
 		else:
 			anchor_hint.text = "Ancla: %s E/LT · G/↑ cambia modo" % ("pulsar" if sector.anchor_toggle_mode else "mantener")
+	if sector.has_method("pause_game_menu"):
+		var bindings=preload("res://scripts/ui/input_bindings.gd")
+		prompt.text=bindings.hint(prompt.text)
+		anchor_hint.text=bindings.hint(anchor_hint.text)

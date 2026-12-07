@@ -1,0 +1,34 @@
+{
+  "version": "0.7.0-alpha",
+  "date": "2026-12-06",
+  "base_commit": "3bfe23d",
+  "status": "pendiente_revision_humana",
+  "gut_tests": 126,
+  "gut_assertions": 1582,
+  "audit_tests": 6,
+  "format": "exe+pck, plantilla intacta",
+  "artifacts": [
+    {
+      "path": "entregas/Ecos-Alfa.exe",
+      "bytes": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    {
+      "path": "entregas/Ecos-Alfa.pck",
+      "bytes": 11693452,
+      "sha256": "eaaa98a20a272707f399e3f544f8c9c9ada80bbbfe03c1a0425af12781eb095c"
+    },
+    {
+      "path": "entregas/Probar-Alfa.cmd",
+      "bytes": 50,
+      "sha256": "067f96e05142f999c33d69ede4ae79ac61eb3fb9272c05e5d4985b2ca9931b12"
+    },
+    {
+      "path": "entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.7.0-Alfa-Windows.zip",
+      "bytes": 49348014,
+      "sha256": "be05d484bbaef6e405477b2e728c70c450e6ec34b1170f4e1b6c38af332c8e77"
+    }
+  ],
+  "zip_extracted_start": "MENU_EXPORT: PASS",
+  "template_sha256_matches_exe": true
+}

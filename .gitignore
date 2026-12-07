@@ -1,6 +1,11 @@
 .godot/
 .tools/
 entregas/
+__pycache__/
+*.py[cod]
+# Registros exploratorios; los informes conservan las ejecuciones finales.
+docs/evidencias/MENU_desarrollo.log
+docs/evidencias/MENU_pruebas.log
 *.local.json
 docs/referencia/.gdignore
 

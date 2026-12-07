@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3]
+[ext_resource type="Script" path="res://scripts/ui/title_screen.gd" id="1"]
+[node name="MenuReview" type="Node"]
+script = ExtResource("1")
+save_path = "user://tests/menu_preview/campaign.json"
+settings_path = "user://tests/menu_preview/menu.cfg"
+anchor_path = "user://tests/menu_preview/anchor.cfg"

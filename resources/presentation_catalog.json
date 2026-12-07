@@ -1,5 +1,5 @@
 {
-  "version": "arte-v02",
+  "version": "0.7.0-alpha",
   "world_resolution": [
     320,
     180
@@ -66,8 +66,8 @@
   "cast": {
     "orun": "integrado S01",
     "lyra": "integrado S01",
-    "veya": "figura estática junto a marcador de prueba S07, interacción E07 pendiente",
-    "mara": "figura estática junto a marcador de prueba S14, jefe E09 pendiente"
+    "veya": "Integrada S07: conversación, encargo y relato consentido; figura estática con movimiento sutil",
+    "mara": "Integrada S14: jefe real de dos fases, permanece viva al rendirse"
   },
   "enemies": {
     "acechador": {
@@ -91,7 +91,7 @@
       "status": "integrado E08: vínculo visible, alcance, interrupción y golpe cercano"
     }
   },
-  "future_visual_resources": {
+  "integrated_visual_resources": {
     "bosses": "scripts/presentation/boss_art.gd, fases y avisos controlables",
     "endings": {
       "ARCHIVO": "res://assets/game/ending_archivo.png",
@@ -100,10 +100,9 @@
     },
     "theme": "res://resources/game_theme.tres"
   },
-  "future_integration_work": [
-    "E09: conectar fase/aviso/sondas de Mara y núcleo Horizonte a patrones reales y revisar lectura",
-    "E10: revisar narrativa y texto de epílogos, seleccionar composición desde progreso",
-    "E11: aplicar tema al mapa, diario, opciones y menús funcionales",
-    "Revisión humana del acabado en movimiento y accesibilidad antes de aceptación final"
+  "remaining_review": [
+    "Lectura visual y mezcla por participantes externos E13",
+    "Mando físico y medición de rendimiento E14",
+    "Autoría individual y licencias del arte del equipo antes de distribución pública E15"
   ]
 }

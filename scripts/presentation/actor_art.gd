@@ -38,7 +38,8 @@ func _ready() -> void:
 
 func _unhandled_key_input(event: InputEvent) -> void:
 	if role == "nero" and event is InputEventKey and event.pressed and not event.echo and event.physical_keycode == KEY_F8:
-		motion.reduced_motion = not motion.reduced_motion
+		if actor.get_parent().has_method("toggle_reduced_motion"): actor.get_parent().toggle_reduced_motion()
+		else: motion.reduced_motion = not motion.reduced_motion
 		get_viewport().set_input_as_handled()
 
 func feedback(event: String, at: Vector2 = Vector2.INF) -> void:
