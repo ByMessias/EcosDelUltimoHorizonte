@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Ecos del Último Horizonte"
-config/version="0.7.0-alpha"
+config/version="0.7.1-qa"
 run/main_scene="res://scenes/title_screen.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 

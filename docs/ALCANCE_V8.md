@@ -105,3 +105,8 @@ Objetivo de audio: tres ambientes, tres bucles musicales y dos variaciones de co
 
 Las 18 salas y tres finales se pueden recorrer en la versión exportada; no hay errores críticos conocidos, pérdida de partidas o bloqueos de progreso; los controles y ajustes funcionan; arte y audio comprometidos están presentes; fuentes y licencias permiten reconstruir y distribuir; el equipo registra una revisión final conjunta. La duración y el rendimiento se informan como medidas, no como promesas del diseño.
 
+
+
+## Ajustes E13 solicitados por el usuario — 2026-12-06
+
+La campaña activa usa velocidad normal de 150 px/s en campaign_movement.tres; los valores iniciales anteriores permanecen como referencia histórica. Se añaden orientación visible e introducción de propósito, alcance vertical de interacción en los puertos de S12/S13 y dos obstáculos bajos en S08/S11. El encuentro de Mercado abre su salida; el de Testimonio habilita su recompensa; ambas resoluciones se conservan y admiten partidas anteriores. No se amplían las 18 salas ni los tres arquetipos. El usuario propone una mesa de mejoras y elige probar primero estos ajustes: la propuesta no está implementada y la exclusión de moneda/tiendas permanece hasta una decisión posterior de alcance.

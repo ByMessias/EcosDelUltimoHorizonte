@@ -1,21 +1,21 @@
 # Ecos del Último Horizonte
 
-Proyecto Godot 4.7.2 para tres personas, 20 horas semanales cada una y ocho semanas. Entrega actual: **0.7.0-alpha**, con el catálogo V8 cerrado para revisión: 18 salas, tres finales, presentación, audio e interfaz completos. E11 aceptada; E12 pendiente de revisión humana. Estado autorizado y etapas: [docs/ESTADO.md](docs/ESTADO.md).
+Proyecto Godot 4.7.2 para tres personas, 20 horas semanales por integrante. Entrega actual: **0.7.1-qa**, correcciones de E13 para revisión: acceso S12→S13, objetivos visibles, ritmo y encuentros. E12 aceptada como base; E13 en curso y E14 no iniciada. Estado: [docs/ESTADO.md](docs/ESTADO.md).
 
 ## Probar la entrega actual
 
-Descarga para jugar sin Godot: [Alfa 0.7.0 para Windows](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.7.0-alpha). Extraer el ZIP completo y conservar EXE y PCK juntos.
+Descarga para jugar sin Godot: [Pruebas 0.7.1 para Windows](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.7.1-qa). Extraer el ZIP completo y conservar EXE y PCK juntos.
 
 Esta actualización incorpora la alfa al repositorio público de GitHub por solicitud del usuario. El ZIP jugable se ofrece en Releases; las cachés y los ejecutables sueltos permanecen fuera del historial fuente. Las carpetas `.godot/`, `.tools/` y `entregas/` se generan localmente y no se suben. Para preparar otra máquina, consulta [docs/GITHUB.md](docs/GITHUB.md). Los accesos siguientes corresponden a las exportaciones locales.
 
-- `entregas/Ecos-Alfa.exe`: menú normal y campaña compatible, con música y opciones. Requiere `Ecos-Alfa.pck` en la misma carpeta.
-- `entregas/Probar-Alfa.cmd`: menú con partida y ajustes aislados nuevos.
-- `entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.7.0-Alfa-Windows.zip`: ejecutable y controles para compartir, sin instalar Godot.
+- `entregas/Ecos-Pruebas-E13.exe`: menú normal y campaña compatible, con música y opciones. Requiere `Ecos-Pruebas-E13.pck` en la misma carpeta.
+- `entregas/Probar-E13.cmd`: menú con partida y ajustes aislados nuevos.
+- `entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.7.1-Pruebas-Windows.zip`: ejecutable y controles para compartir, sin instalar Godot.
 - [docs/E09_E10_DISENO.md](docs/E09_E10_DISENO.md): recorrido, reglas, requisitos, costes y recuperación del guardado.
 - [docs/evidencias/E09_E10_INFORME.md](docs/evidencias/E09_E10_INFORME.md): pruebas, capturas y límites de la verificación.
-- `./tools/verify_alpha.ps1 -Export -Render -Walkthrough`: importa, prueba, captura y exporta con la versión registrada de Godot. Los ejecutables y visores anteriores se conservan como referencia.
+- `./tools/verify_e13.ps1 -Export -Render -Walkthrough`: importa, prueba, captura y exporta con la versión registrada de Godot. Los ejecutables y visores anteriores se conservan como referencia.
 
-Alfa actual: `entregas/Ecos-Alfa.exe` junto con `entregas/Ecos-Alfa.pck`. `entregas/Probar-Alfa.cmd` abre una partida aislada nueva. Para enviar el juego, usar `entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.7.0-Alfa-Windows.zip`. F5 abre `scenes/title_screen.tscn`; el diseño visual del menú se edita en `scenes/ui/game_menu.tscn`. Guía: [docs/MENU_INICIO.md](docs/MENU_INICIO.md). Verificación actual: `./tools/verify_alpha.ps1 -Export -Render -Walkthrough`.
+Candidata de pruebas actual: `entregas/Ecos-Pruebas-E13.exe` junto con `entregas/Ecos-Pruebas-E13.pck`. `entregas/Probar-E13.cmd` abre una partida aislada nueva. Para enviar el juego, usar `entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.7.1-Pruebas-Windows.zip`. F5 abre `scenes/title_screen.tscn`; el diseño visual del menú se edita en `scenes/ui/game_menu.tscn`. Guía: [docs/E13_PRUEBAS.md](docs/E13_PRUEBAS.md). Verificación actual: `./tools/verify_e13.ps1 -Export -Render -Walkthrough`.
 
 E/LT activa Eco; tras obtener H3, mantener conecta Ancla. G/arriba de cruceta alterna mantener/pulsación. F/Y interactúa. J/abajo de cruceta abre el diario y pausa. Tab/Vista abre el mapa y pausa. Controles → Reasignar cambia teclado/ratón y mando por separado. F8 alterna efectos reducidos con persistencia. Guardián bloquea el frente; H1 rompe la defensa. Devorador se interrumpe con golpes, esquiva o distancia. Mara y Horizonte muestran zonas antes de atacar; tras ganar se elige el final en un estado seguro.
 
@@ -43,4 +43,4 @@ E/LT activa Eco; tras obtener H3, mantener conecta Ancla. G/arriba de cruceta al
 - plantillas/TAREA.md y plantillas/BUG.md: fichas para trabajo y revisión.
 - tool_versions.example.json: datos a completar en E01, no configuración ejecutable.
 
-El proyecto contiene la campaña hasta E10, ANIM-V01 y E11 aceptada y E12 preparada como alfa, pendiente de revisión humana. Guía: [docs/E12_ALFA.md](docs/E12_ALFA.md). Quedan E13–E15; E13 no se ha iniciado. Las instrucciones de publicar o contratar servicios no están incluidas en los permisos de trabajo por defecto.
+El proyecto conserva V8 y la alfa E12 aceptada como base. E13 está en curso: las correcciones están verificadas y requieren retest del usuario y observaciones de jugadores. Banco resonante propuesto y pospuesto por el usuario; no se añade moneda ni tienda. Quedan cierre de E13 y E14–E15. Las instrucciones de publicar o contratar servicios no están incluidas en los permisos de trabajo por defecto.

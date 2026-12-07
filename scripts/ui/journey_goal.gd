@@ -1,4 +1,17 @@
 extends RefCounted
+static func short(data: Dictionary, guidance: Dictionary) -> String:
+	var goal: String="centinel"
+	if data.closure.status=="epilogue": goal="epilogue"
+	elif data.closure.status=="decision": goal="decision"
+	elif "MARA" in data.bosses: goal="horizon"
+	elif data.missions.get("DESCARGA_PROBADA",false): goal="mara"
+	elif "H3_ANCHOR" in data.items:
+		if not data.missions.get("S12_PORT_OPEN",false): goal="port"
+		elif not data.missions.get("N0_ORIGEN",false): goal="origin"
+		else: goal="trial"
+	elif "H1_RUPTURE" in data.items: goal="anchor"
+	return guidance.get(goal,"")
+
 static func text(data: Dictionary) -> String:
 	if data.closure.status=="epilogue": return "Final contemplado. Continuar restaura la antesala S16 para preparar otra decisión."
 	if data.closure.status=="decision": return "Las defensas están desactivadas. Decide en el cierre S18 o regresa para preparar los encargos."

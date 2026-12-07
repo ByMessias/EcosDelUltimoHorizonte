@@ -1,0 +1,61 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[INFO]:  using [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+
+
+res://tests/test_e13_player_feedback.gd
+* test_s12_port_can_be_used_while_standing_on_its_powered_echo
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_locked_s12_door_explains_missing_step_while_player_stays_near_it
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_interact_key_closes_npc_dialogue_without_reopening
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_market_door_requires_real_encounter_and_clearance_persists
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_testimony_reward_requires_encounter_and_legacy_item_remains_valid
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_objective_tracks_real_port_and_trial_progress_without_writing_save
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_opening_explains_first_goal_and_closes_with_interact
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+* test_s12_opens_with_normal_held_echo_input_after_platform_is_solid
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    --- Awaiting 30 physics frames  ---
+8/8 passed.
+
+
+
+
+==============================================
+= Run Summary
+==============================================
+
+Totals
+------
+Scripts               1
+Tests                 8
+Passing Tests         8
+Asserts              45
+Time              2.801s
+
+
+---- All tests passed! ----

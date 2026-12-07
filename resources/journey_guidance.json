@@ -1,0 +1,13 @@
+{
+  "opening_title": "Nero · La red está despertando",
+  "opening": "Eres Nero, un recolector de recuerdos. El Refugio depende de una red que vuelve a despertar: los caminos cambian y sus habitantes no saben qué conservará el núcleo.\n\nTu primer objetivo es llegar al Centinela, en S04. Custodia Ruptura, la mejora que abre la Compuerta hacia el Barrio. Habla con Orun y Lyra, cruza el Canal y busca la arena más allá del Taller.\n\nLos archivos, los encargos y las personas que encuentres te ayudarán a comprender la red y decidir su futuro. No todo se resuelve siguiendo hacia la derecha.\n\nEl objetivo aparece en pantalla. J/↓ abre el diario y Tab/Vista consulta el mapa.",
+  "centinel": "Objetivo · Consigue Ruptura: llega al Centinela en S04.",
+  "anchor": "Objetivo · Cruza la Compuerta y busca Ancla en el Regulador S09.",
+  "port": "Objetivo · S12: mantén E/LT en el Eco y usa el puerto para abrir Asteria.",
+  "origin": "Objetivo · Lee el archivo N-0 del Laboratorio S13.",
+  "trial": "Objetivo · S13: conecta Ancla y ensaya la descarga en el mecanismo.",
+  "mara": "Objetivo · Supera las defensas de Mara en S14.",
+  "horizon": "Objetivo · Descansa en S16 y llega al núcleo en S17. Revisa tus encargos.",
+  "decision": "Objetivo · Decide en el núcleo o vuelve a preparar los encargos.",
+  "epilogue": "Final contemplado · Puedes volver a S16 para preparar otra decisión."
+}

@@ -11,6 +11,7 @@ var capture_action: String = ""
 var capture_group: String = ""
 var capture_hint: Label
 var journey: HBoxContainer
+var launching_new_campaign: bool=false
 var mode: String = ""
 var intro_active: bool = false
 var intro_clock: float = 0
@@ -160,6 +161,7 @@ func resume() -> void:
 
 func continue_pressed() -> void:
 	play_confirm()
+	launching_new_campaign=false
 	if campaign!=null: resume(); return
 	if not service.prepare_continue(): message("Partida no disponible",service.error); return
 	launch_requested.emit()
@@ -180,6 +182,7 @@ func new_pressed() -> void:
 
 func confirm_new() -> void:
 	if not service.start_new(true): message("No se pudo iniciar",service.error); return
+	launching_new_campaign=true
 	play_confirm()
 	launch_requested.emit()
 
@@ -232,6 +235,7 @@ func key_name(action: String) -> String:
 func show_controls() -> void:
 	play_confirm()
 	begin_panel("Controles y cómo jugar","controls")
+	if not bindings.repair_notice.is_empty(): paragraph(bindings.repair_notice)
 	var grid := GridContainer.new()
 	grid.columns=3
 	grid.add_theme_constant_override("h_separation",12)
@@ -240,8 +244,8 @@ func show_controls() -> void:
 	var rows := [["ACCIÓN","TECLADO / RATÓN","MANDO"],["Moverse",key_name("move_left")+" / "+key_name("move_right"),"Palanca izquierda"],
 		["Saltar",key_name("jump"),"A"],["Esquivar",key_name("dodge"),"B"],["Atacar / cargar",key_name("attack"),"X / mantener X"],
 		["Interactuar",key_name("interact"),"Y"],["Curar",key_name("heal"),"RB"],["Eco / Ancla",key_name("echo")+" / mantener","LT / mantener LT"],
-		["Modo Ancla",key_name("anchor_mode"),"Cruceta arriba"],["Diario",key_name("journal"),"Cruceta abajo"],["Mapa",key_name("world_map"),"Vista"],["Pausa",key_name("pause_echo"),"Menú"]]
-	var pad_actions: Array=["","move_left","jump","dodge","attack","interact","heal","echo","anchor_mode","journal","world_map","pause_echo"]
+		["Modo Ancla",key_name("anchor_mode"),"Cruceta arriba"],["Diario",key_name("journal"),"Cruceta abajo"],["Mapa",key_name("world_map"),"Vista"],["Pausa",key_name("pause_echo"),"Menú"],["Cargar checkpoint",key_name("continue_game"),"—"]]
+	var pad_actions: Array=["","move_left","jump","dodge","attack","interact","heal","echo","anchor_mode","journal","world_map","pause_echo","continue_game"]
 	for i in range(1,rows.size()): rows[i][2]=preload("res://scripts/ui/input_bindings.gd").label(pad_actions[i],"pad")
 	for row in rows:
 		for i in range(3):
@@ -257,6 +261,7 @@ func show_controls() -> void:
 func show_bindings() -> void:
 	begin_panel("Reasignar controles","bindings")
 	capture_hint=paragraph("Elige una acción y después pulsa la nueva entrada. Esc cancela. Flechas, Enter y F8 se reservan para la interfaz. No se permiten duplicados entre acciones jugables.")
+	if not bindings.repair_notice.is_empty(): paragraph(bindings.repair_notice)
 	var grid:=GridContainer.new()
 	grid.columns=3
 	grid.add_theme_constant_override("h_separation",8)

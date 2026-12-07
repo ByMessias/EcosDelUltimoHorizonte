@@ -30,6 +30,17 @@ func close_text() -> void:
 func live_enemies() -> Array:
 	return game.room.enemies.filter(func(enemy): return is_instance_valid(enemy) and not enemy.is_queued_for_deletion() and enemy.collision_layer!=0)
 
+func safe_heal() -> void:
+	if paused or not live_enemies().is_empty(): return
+	while game.combat.health<=game.combat.settings.max_health-30 and game.combat.energy>=game.combat.settings.heal_cost:
+		game.player.step(1.0/60.0,0,false,false,false)
+		await physics_frame
+		if not game.combat.begin_heal(): return
+		for frame in range(ceili(game.combat.settings.heal_time*60)+3):
+			game.player.step(1.0/60.0,0,false,false,false)
+			steps+=1
+			await physics_frame
+
 func fight_step() -> void:
 	var combat=game.combat
 	if combat.charging and combat.charge_elapsed>=combat.settings.charge_time+.02: combat.release_attack()
@@ -38,6 +49,7 @@ func fight_step() -> void:
 		elif combat.recovery<=0: combat.begin_attack()
 
 func navigate(goal: Vector2, fighting: bool=false, limit: int=2400, hopping: bool=true) -> bool:
+	var stationary: int=0
 	var detour: bool=false
 	var detour_x: float=goal.x
 	for frame in range(limit):
@@ -61,7 +73,8 @@ func navigate(goal: Vector2, fighting: bool=false, limit: int=2400, hopping: boo
 			if enemy==null or absf(candidate.position.x-actor.position.x)<absf(enemy.position.x-actor.position.x): enemy=candidate
 		if enemy!=null and (fighting or absf(enemy.position.x-actor.position.x)<65):
 			var distance: float=enemy.position.x-actor.position.x
-			axis=signf(distance) if absf(distance)>24 else 0
+			axis=signf(distance) if absf(distance)>24 or absf(enemy.position.y-actor.position.y)>14 else 0
+			if actor.is_on_floor() and actor.position.y>enemy.position.y+14: jump=true
 			actor.facing=signf(distance) if distance!=0 else actor.facing
 			jump=false
 			if game.combat.heal_left>0: axis=0
@@ -72,7 +85,10 @@ func navigate(goal: Vector2, fighting: bool=false, limit: int=2400, hopping: boo
 			if child is StaticBody2D and child.has_method("receive_hit") and child.collision_layer!=0:
 				if absf(child.position.x-actor.position.x)<38 and absf(child.position.y-(actor.position.y-12))<65:
 					fight_step()
+		if stationary>=4 and actor.is_on_floor() and game.combat.heal_left<=0: jump=true
+		var previous_x: float=actor.position.x
 		actor.step(1.0/60.0,axis,jump,true,false)
+		stationary=stationary+1 if absf(axis)>0.1 and absf(actor.position.x-previous_x)<0.1 else 0
 		steps+=1
 		await physics_frame
 	return check(false,"Navegar a "+str(goal))
@@ -87,9 +103,13 @@ func point(id: String) -> Dictionary:
 
 func use(id: String) -> bool:
 	if failed: return false
+	await safe_heal()
 	var target:=point(id)
 	if not check(not target.is_empty(),"Existe "+id): return false
 	if not await navigate(Vector2(target.at[0],target.at[1]),false,2400,absf(float(target.at[0])-game.player.position.x)>80): return false
+	if str(target.get("requires","")).ends_with("ENCOUNTER_CLEARED") and not game.permitted(target.requires):
+		if not await navigate(Vector2(target.at[0],target.at[1]),true,7200): return false
+		if not await navigate(Vector2(target.at[0],target.at[1])): return false
 	var next: String=target.get("to","")
 	var accepted: bool=game.interact()
 	await physics_frame
@@ -118,6 +138,7 @@ func arena() -> bool:
 	if not await navigate(Vector2(440,144),true,7200): return false
 	await physics_frame
 	await physics_frame
+	await safe_heal()
 	return check(true,"Arena superada con ataques reales")
 
 func run() -> void:
@@ -133,10 +154,10 @@ func run() -> void:
 	await physics_frame
 	await itinerary()
 	game.game_menu.stop_audio(); game.campaign_audio._exit_tree()
-	var result: Dictionary={"ok":not failed,"actions":trace,"physics_steps":steps,"physics_ticks_per_second":240,"time_scale":4,"elapsed_ms":Time.get_ticks_msec()-started,"save":game.save_path,"progress":game.progress.data}
-	var file:=FileAccess.open("res://docs/evidencias/E12_recorrido.json",FileAccess.WRITE)
+	var result: Dictionary={"ok":not failed,"actions":trace,"physics_steps":steps,"movement_speed":game.player.settings.speed,"physics_ticks_per_second":240,"time_scale":4,"elapsed_ms":Time.get_ticks_msec()-started,"save":game.save_path,"progress":game.progress.data}
+	var file:=FileAccess.open("res://docs/evidencias/"+("E13" if "--e13-route" in OS.get_cmdline_user_args() else "E12")+"_recorrido.json",FileAccess.WRITE)
 	file.store_string(JSON.stringify(result,"\t")); file.close()
-	print("E12_WALKTHROUGH: ","PASS" if not failed else "FAIL")
+	print(("E13" if "--e13-route" in OS.get_cmdline_user_args() else "E12")+"_WALKTHROUGH: ","PASS" if not failed else "FAIL")
 	await create_timer(.15,true).timeout
 	quit(1 if failed else 0)
 

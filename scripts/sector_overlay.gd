@@ -6,6 +6,9 @@ var prompt: Label
 var panel: ColorRect
 var dialogue: Label
 var anchor_hint: Label
+var notice: String = ""
+var notice_left: float = 0
+var goal_hint: Label
 
 func _ready() -> void:
 	process_mode = Node.PROCESS_MODE_ALWAYS
@@ -18,6 +21,11 @@ func _ready() -> void:
 	anchor_hint.add_theme_color_override("font_outline_color",Color("#101b23"))
 	anchor_hint.add_theme_constant_override("outline_size",2)
 	anchor_hint.max_lines_visible = 1
+	goal_hint=label(Vector2(10,45),7)
+	goal_hint.size.x=300
+	goal_hint.add_theme_constant_override("line_spacing",0)
+	goal_hint.add_theme_color_override("font_color",Color("#e8d7ac"))
+	goal_hint.hide()
 	prompt = label(Vector2(10, 152), 8)
 	prompt.size.x = 300
 	prompt.max_lines_visible = 2
@@ -52,6 +60,14 @@ func show_text(text: String) -> void:
 	panel.show()
 	get_tree().paused = true
 
+func show_notice(text: String) -> void:
+	notice=text
+	notice_left=5.0
+
+func clear_notice() -> void:
+	notice=""
+	notice_left=0
+
 func _unhandled_input(event: InputEvent) -> void:
 	if event.is_echo():
 		return
@@ -71,6 +87,7 @@ func _unhandled_input(event: InputEvent) -> void:
 		get_viewport().set_input_as_handled()
 
 func _process(_delta: float) -> void:
+	if not get_tree().paused: notice_left=maxf(0,notice_left-_delta)
 	if not is_instance_valid(sector.room):
 		return
 	hud.text = "%s / %s" % [sector.current_room, sector.room.data.name]
@@ -80,6 +97,7 @@ func _process(_delta: float) -> void:
 		prompt.text = "Puente permanente · informa a Lyra en el Refugio."
 	elif target.get("kind","")=="anchor_port" and sector.progress.data.missions.get("S12_PORT_OPEN",false):
 		prompt.text = "Puerto abierto · Asteria a la derecha."
+	if notice_left>0: prompt.text=notice
 	if sector.room.data.get("gray",false):
 		hud.text += "   · CONTENIDO EN PRUEBA"
 	anchor_hint.visible = sector.has_method("has_h3") and sector.has_h3() and not sector.dialogue_open
@@ -95,3 +113,5 @@ func _process(_delta: float) -> void:
 		var bindings=preload("res://scripts/ui/input_bindings.gd")
 		prompt.text=bindings.hint(prompt.text)
 		anchor_hint.text=bindings.hint(anchor_hint.text)
+		goal_hint.text=bindings.hint(sector.journey_hint())
+		goal_hint.visible=not sector.dialogue_open

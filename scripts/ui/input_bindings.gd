@@ -1,9 +1,10 @@
 extends RefCounted
 ## Solo cambia acciones jugables. La navegación de interfaz conserva una salida segura.
-const ACTIONS := {"move_left":"Izquierda","move_right":"Derecha","jump":"Saltar","dodge":"Esquivar","attack":"Atacar","interact":"Interactuar","heal":"Curar","echo":"Eco / Ancla","anchor_mode":"Modo Ancla","journal":"Diario","world_map":"Mapa","pause_echo":"Pausa"}
+const ACTIONS := {"move_left":"Izquierda","move_right":"Derecha","jump":"Saltar","dodge":"Esquivar","attack":"Atacar","interact":"Interactuar","heal":"Curar","echo":"Eco / Ancla","anchor_mode":"Modo Ancla","journal":"Diario","world_map":"Mapa","pause_echo":"Pausa","continue_game":"Cargar checkpoint"}
 var path: String
 var error: String = ""
 var overrides: Dictionary = {}
+var repair_notice: String = ""
 
 func _init(filename: String) -> void:
 	path=filename
@@ -15,6 +16,26 @@ func _init(filename: String) -> void:
 				if value is Dictionary and decode(value)!=null and group_of(decode(value))==group and not encode(decode(value)).is_empty():
 					overrides[action+"/"+group]=value
 	apply()
+	repair_conflicts()
+
+func repair_conflicts() -> void:
+	# También protege perfiles guardados por versiones anteriores que no incluían C.
+	var repaired: bool=false
+	while true:
+		var conflict: String=""
+		for id in overrides:
+			var pair: PackedStringArray=str(id).split("/")
+			for action in ACTIONS:
+				if action==pair[0]: continue
+				for event in InputMap.action_get_events(action):
+					if group_of(event)==pair[1] and encode(event)==overrides[id]: conflict=id; break
+				if not conflict.is_empty(): break
+			if not conflict.is_empty(): break
+		if conflict.is_empty(): break
+		overrides.erase(conflict)
+		repaired=true
+		apply()
+	if repaired: repair_notice="Había asignaciones duplicadas. Se restauraron las acciones afectadas; revisa los controles antes de jugar."
 
 static func group_of(event: InputEvent) -> String:
 	return "pad" if event is InputEventJoypadButton or event is InputEventJoypadMotion else "key"
@@ -73,6 +94,7 @@ func persist(next: Dictionary) -> bool:
 	overrides=next
 	apply()
 	error=""
+	repair_notice=""
 	return true
 
 func rebind(action: String, event: InputEvent) -> bool:
@@ -108,7 +130,7 @@ static func label(action: String, group: String = "key") -> String:
 	return "—"
 
 static func hint(text: String) -> String:
-	for pair in [["A/D","move_left","move_right"],["Espacio/A","jump",""],["F/Y","interact",""],["E/LT","echo",""],["G/↑","anchor_mode",""],["J/↓","journal",""]]:
+	for pair in [["Tab/Vista","world_map",""],["A/D","move_left","move_right"],["Espacio/A","jump",""],["F/Y","interact",""],["E/LT","echo",""],["G/↑","anchor_mode",""],["J/↓","journal",""]]:
 		var replacement:=label(pair[1])+"/"+label(pair[1],"pad") if pair[2]=="" else label(pair[1])+"/"+label(pair[2])
 		text=text.replace(pair[0],replacement)
 	return text

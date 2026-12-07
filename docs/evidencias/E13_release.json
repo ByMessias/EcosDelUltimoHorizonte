@@ -1,0 +1,34 @@
+{
+  "version": "0.7.1-qa",
+  "base_commit": "e614179",
+  "status": "E13 en curso, retest humano pendiente",
+  "gut_tests": 141,
+  "gut_assertions": 1675,
+  "audit_tests": 6,
+  "walkthrough_ok": true,
+  "movement_speed": 150,
+  "route_checks": 128,
+  "artifacts": [
+    {
+      "path": "entregas/Ecos-Pruebas-E13.exe",
+      "bytes": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    {
+      "path": "entregas/Ecos-Pruebas-E13.pck",
+      "bytes": 11698028,
+      "sha256": "443e685077329b8c86b26f6c27285419bd030fb9d0e4aae4dc3491a7b8cf3e18"
+    },
+    {
+      "path": "entregas/Probar-E13.cmd",
+      "bytes": 57,
+      "sha256": "7ba92a57ab0c66d18663f9caa52660ab34f4d52b305eec3e5b3c0d5cd48280b5"
+    },
+    {
+      "path": "entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.7.1-Pruebas-Windows.zip",
+      "bytes": 49353583,
+      "sha256": "586f40e96258179716705500775600dfce3d080dadccd4a2267a0c70e56c1927"
+    }
+  ],
+  "zip_extracted_input_test": "E13_EXPORT: PASS"
+}

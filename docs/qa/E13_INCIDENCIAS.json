@@ -1,0 +1,41 @@
+{
+  "candidate": "0.7.1-qa",
+  "human_retest": "pendiente",
+  "issues": [
+    {
+      "id": "E13-01",
+      "source": "usuario",
+      "severity": "alta",
+      "summary": "Puerto de S12 fuera de alcance al estar sobre el Eco",
+      "status": "corregido; verificado por comportamiento y entrada mantenida; retest usuario pendiente"
+    },
+    {
+      "id": "E13-02",
+      "source": "usuario",
+      "severity": "media",
+      "summary": "Aviso de bloqueo oculto por etiqueta de puerta",
+      "status": "corregido; comprobado en HUD"
+    },
+    {
+      "id": "E13-03",
+      "source": "Codex",
+      "severity": "media",
+      "summary": "Conflicto entre C/salto y carga del checkpoint",
+      "status": "corregido; perfiles previos recuperados; eventos sintéticos comprobados"
+    },
+    {
+      "id": "E13-04",
+      "source": "Codex",
+      "severity": "media",
+      "summary": "Reapertura de mapa, diario o conversación con la misma pulsación",
+      "status": "corregido; comprobado en ejecutable"
+    }
+  ],
+  "balancing": [
+    "Movimiento 150 px/s",
+    "Mercado despejado abre salida",
+    "Testimonio requiere resolver encuentro",
+    "Dos obstáculos bajos añadidos"
+  ],
+  "deferred": "Banco resonante: propuesta únicamente, usuario prioriza probar esta versión."
+}

@@ -1,0 +1,75 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[INFO]:  using [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+
+
+res://tests/test_e13_regressions.gd
+* test_reload_checkpoint_binding_is_not_silently_shared_with_jump
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]:  C ya carga el checkpoint: debe rechazarse el conflicto
+      at line 32
+    [Failed]:  El salto anterior sigue operativo
+      at line 33
+* test_move_checkpoint_key_then_jump_with_c_without_loading
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]:  La carga existente puede reasignarse antes de liberar C
+      at line 38
+* test_remapped_map_and_pause_freeze_real_boss_and_resume
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]
+      at line 70
+    [Failed]:  [0.81666666666667] expected to be < than [0.81666666666667]:
+      at line 71
+* test_reload_uses_new_key_after_restart_and_keeps_unique_items
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]
+      at line 80
+0/4 passed.
+
+
+
+
+==============================================
+= Run Summary
+==============================================
+
+res://tests/test_e13_regressions.gd
+- test_reload_checkpoint_binding_is_not_silently_shared_with_jump
+    [Failed]:  C ya carga el checkpoint: debe rechazarse el conflicto
+          at line 32
+    [Failed]:  El salto anterior sigue operativo
+          at line 33
+- test_move_checkpoint_key_then_jump_with_c_without_loading
+    [Failed]:  La carga existente puede reasignarse antes de liberar C
+          at line 38
+- test_remapped_map_and_pause_freeze_real_boss_and_resume
+    [Failed]:
+          at line 70
+    [Failed]:  [0.81666666666667] expected to be < than [0.81666666666667]:
+          at line 71
+- test_reload_uses_new_key_after_restart_and_keeps_unique_items
+    [Failed]:
+          at line 80
+
+Totals
+------
+Scripts               1
+Tests                 4
+Passing Tests      none
+Failing Tests         4
+Asserts            7/13
+Time              1.392s
+
+
+---- 4 failing tests ----

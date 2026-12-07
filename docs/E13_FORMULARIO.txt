@@ -1,0 +1,35 @@
+ECOS DEL ULTIMO HORIZONTE — PRUEBA E13
+
+Alias (sin nombre real si prefieres):
+Version exacta:
+Teclado/raton o mando (modelo si lo sabes):
+Partida nueva / continuacion:
+Equipo y resolucion, si los conoces:
+Tiempo aproximado jugado (no es obligatorio completar en una sesion):
+
+ANTES DE RECIBIR AYUDA
+1. Que creias que debias hacer al empezar?
+2. Hacia donde fuiste primero y por que?
+3. En que momento no supiste como continuar?
+
+AL JUGAR
+4. Como se siente la velocidad normal? Cita una sala o un salto.
+5. Que encuentro te resulto facil, justo o frustrante? Que paso?
+6. Pudiste entrar desde S12 a S13? Estabas en el suelo o sobre el Eco?
+7. El objetivo, mapa y diario ayudaron? Algo estorbaba o no se leia?
+8. El sonido permitia distinguir acciones y avisos?
+9. Al cerrar y continuar, se conservo lo que esperabas?
+
+SI HUBO UN FALLO
+Sala / accion:
+Pasos para repetirlo:
+Resultado esperado:
+Resultado observado:
+Se repite siempre o solo una vez?
+Puedes continuar jugando o quedaste bloqueado?
+
+PRIORIDAD
+Que cambiarias primero y por que?
+
+No incluir credenciales, rutas con datos privados ni archivos personales.
+Las propuestas de funciones nuevas se registran aparte de los errores.

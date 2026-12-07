@@ -110,7 +110,7 @@ offset_right = 619.0
 offset_bottom = 357.0
 theme_override_colors/font_color = Color(0.58, 0.71, 0.71, 1)
 theme_override_font_sizes/font_size = 10
-text = "Ratón o ↑/↓ · Enter / A: aceptar · Esc / B: volver                    v0.7.0 · ALFA"
+text = "Ratón o ↑/↓ · Enter / A: aceptar · Esc / B: volver                    v0.7.1 · PRUEBAS"
 
 [node name="Panel" type="PanelContainer" parent="Root"]
 visible = false

@@ -1,0 +1,78 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+---  GUT  ---
+[INFO]:  using [C:/Users/ByMessias/Downloads/EcosDelUltimoHorizonte/.tools/test-profile/Godot/app_userdata/Ecos del Último Horizonte] for temporary output.
+Godot version:  4.7.2
+GUT version:  9.7.1
+
+
+res://tests/test_e13_player_feedback.gd
+* test_s12_port_can_be_used_while_standing_on_its_powered_echo
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]:  [""] expected to equal ["anchor_port"]:  El puerto sigue al alcance al estar sobre el Eco
+      at line 24
+    [Failed]
+      at line 25
+    [Failed]
+      at line 26
+    [Failed]
+      at line 28
+    [Failed]:  ["S12"] expected to equal ["S13"]:
+      at line 30
+* test_locked_s12_door_explains_missing_step_while_player_stays_near_it
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]:  La etiqueta de puerta no debe ocultar el motivo
+      at line 36
+* test_interact_key_closes_npc_dialogue_without_reopening
+SECTOR_READY: 18 salas · E09 + E10 · El destino del Horizonte
+E07_READY: S07-S12 y H3 reales; jefes futuros siguen en depuración
+E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional
+    [Failed]:  ["message"] expected to equal [""]:
+      at line 49
+    [Failed]
+      at line 50
+0/3 passed.
+
+
+
+
+==============================================
+= Run Summary
+==============================================
+
+res://tests/test_e13_player_feedback.gd
+- test_s12_port_can_be_used_while_standing_on_its_powered_echo
+    [Failed]:  [""] expected to equal ["anchor_port"]:  El puerto sigue al alcance al estar sobre el Eco
+          at line 24
+    [Failed]:
+          at line 25
+    [Failed]:
+          at line 26
+    [Failed]:
+          at line 28
+    [Failed]:  ["S12"] expected to equal ["S13"]:
+          at line 30
+- test_locked_s12_door_explains_missing_step_while_player_stays_near_it
+    [Failed]:  La etiqueta de puerta no debe ocultar el motivo
+          at line 36
+- test_interact_key_closes_npc_dialogue_without_reopening
+    [Failed]:  ["message"] expected to equal [""]:
+          at line 49
+    [Failed]:
+          at line 50
+
+Totals
+------
+Scripts               1
+Tests                 3
+Passing Tests      none
+Failing Tests         3
+Asserts            6/14
+Time              1.265s
+
+
+---- 3 failing tests ----

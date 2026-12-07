@@ -1,0 +1,40 @@
+{
+  "version": "0.7.1-qa",
+  "stage": "E13 en curso",
+  "reports_received": [
+    {
+      "id": "P01",
+      "source": "comentario del usuario en el chat",
+      "external_independence": "no acreditada",
+      "version_played": "no indicada; contexto alfa 0.7.0",
+      "feedback": [
+        "S12 hacia S13 no funciona",
+        "falta orientacion y proposito inicial",
+        "se evitan enemigos saltando",
+        "faltan obstaculos y dificultad",
+        "velocidad normal excesiva",
+        "propuesta de mejoras y recursos"
+      ],
+      "retest": "pendiente"
+    }
+  ],
+  "additional_sessions": [
+    {
+      "id": "P02",
+      "status": "pendiente, sin participante confirmado"
+    },
+    {
+      "id": "P03",
+      "status": "pendiente, sin participante confirmado"
+    },
+    {
+      "id": "P04",
+      "status": "pendiente, sin participante confirmado"
+    },
+    {
+      "id": "P05",
+      "status": "pendiente, sin participante confirmado"
+    }
+  ],
+  "bench_decision": "El usuario elige probar primero los ajustes actuales; banco no implementado."
+}

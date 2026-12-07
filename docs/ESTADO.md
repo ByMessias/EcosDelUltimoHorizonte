@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 aceptada como base por el usuario. Entrega actual 0.7.0-alpha: E12 preparada, catálogo auditado y alfa pendiente de revisión humana. E13 no iniciada.
+E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. Entrega actual 0.7.1-qa: correcciones de E13 verificadas técnicamente y pendientes de retest humano. E13 en curso; E14 no iniciada.
 
 ARTE-V02 fue aceptada para continuar por el usuario el 2026-10-25. Indicó que hay detalles visuales que pueden corregirse a futuro, sin enumerarlos; no se inventa una lista de fallos concretos. Ver INCIDENCIAS_VISUALES.md. ARTE-V01 queda como referencia histórica sustituida.
 
@@ -34,8 +34,8 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 | E09 Mara Horizonte y ruta final | 5 | Implementada; revisión de resultado pendiente | Encargo conjunto autorizado, 2026-11-25 | [Diseño conjunto](E09_E10_DISENO.md) e [informe](evidencias/E09_E10_INFORME.md) |
 | E10 Encargos y Transformación | 5 | Implementada; revisión de resultado pendiente | Encargo conjunto autorizado, 2026-11-25 | [Diseño conjunto](E09_E10_DISENO.md) e [informe](evidencias/E09_E10_INFORME.md) |
 | E11 Interfaz sonido y accesibilidad | 6 | Aceptada por el usuario como base | Usuario, 2026-12-06: todo parece estar bien, continuar | [Guía E11](E11_INTERFAZ_AUDIO.md) e [informe](evidencias/E11_INFORME.md) |
-| E12 Alfa y congelación de contenido | 6 | Preparada; pendiente de revisión humana | Encargo del usuario, 2026-12-06 | [Alfa](E12_ALFA.md) e [informe](evidencias/E12_INFORME.md) |
-| E13 Pruebas externas y corrección | 7 | Pendiente | Sin revisión | Sin ejecución |
+| E12 Alfa y congelación de contenido | 6 | Aceptada como base para E13 | Usuario, 2026-12-06, al pedir la siguiente etapa | [Alfa](E12_ALFA.md) e [informe](evidencias/E12_INFORME.md) |
+| E13 Pruebas externas y corrección | 7 | En curso: comentarios recibidos, correcciones verificadas; retest pendiente | Usuario reporta S12→S13 y mejoras de orientación/ritmo, 2026-12-06 | [Pruebas](E13_PRUEBAS.md) e [informe](evidencias/E13_INFORME.md) |
 | E14 Candidato final reproducible | 8 | Pendiente | Sin revisión | Sin ejecución |
 | E15 Paquete y entrega | 8 | Pendiente | Sin revisión | Sin ejecución |
 
@@ -44,13 +44,15 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 tool_versions.json: completado con versiones comprobadas en E01.
 Godot estándar 4.7.2: importación, ejecución y exportación comprobadas.
 MCP Godot existente: conservado y comprobado con creación, ejecución, error y recuperación.
-Git local main con remoto origin configurado. Base 3bfe23d; la entrega E12 conserva cambios locales previos y no realiza commit, push ni publicación.
+Git local main con remoto origin público por instrucción expresa del usuario. Alfa 0.7.0 publicada en e614179. Las correcciones E13 se preparan para la misma descarga pública; los binarios se adjuntan a Releases y no al historial fuente.
 
 ## Última entrega
 
-Entrega actual: 0.7.0-alpha. Catálogo V8 de 18 salas auditado, terminales finales diferenciados, pistas ajustadas al HUD y salida segura de diálogos tras reasignación. 126/126 pruebas GUT y 1.582 aserciones; 6/6 pruebas de auditoría. Recorrido físico automatizado completo con mejoras, encargos, tres finales y carga posterior. 18 capturas de salas y tres epílogos; arranque directo, menú, E11 y finales comprobados en Windows. El EXE incrustado fue bloqueado por Control de aplicaciones; se usa exportación estándar EXE + PCK, con plantilla intacta y sin modificar seguridad del sistema. Ejecutable entregas/Ecos-Alfa.exe junto a Ecos-Alfa.pck; Probar-Alfa.cmd aislado y ZIP 0.7.0-Alfa. Sello SHA256 del catálogo, créditos de contenido y licencias del motor registrados. Pendientes de revisión humana: E12, observación visual VIS-001, partida humana, mando físico, mezcla y equipos alternativos. E13 no iniciada. Sin commit ni publicación de esta entrega; versiones anteriores preservadas.
+Entrega actual: 0.7.1-qa. Se corrige el alcance del puerto al estar sobre el Eco de S12 y se muestran los motivos de bloqueo. Nueva presentación del propósito y objetivo visible por progreso, velocidad activa 150 px/s, dos encuentros con resolución persistente y obstáculos bajos en Mercado/Testimonio. Se corrigen conflictos con C, perfiles de controles duplicados y reapertura de mapa/diario/conversaciones. Comprobaciones técnicas, recorrido y ejecutable en docs/evidencias/E13_INFORME.md. ZIP de pruebas, instrucciones y formulario preparados. El usuario elige probar estos ajustes antes de incorporar el banco de mejoras propuesto. E13 pendiente de retest de S12→S13 y valoración humana de orientación, velocidad y dificultad; no se inventan participantes externos ni prueba física de mando. E14 no iniciada. La alfa anterior se conserva.
 
 ## Decisiones y recortes
+
+2026-12-06 — Usuario: «Perfecto la siguiente etapa», después de la entrega y publicación de E12. Se acepta E12 operativamente para continuar e inicia E13. Reporta fallo al entrar S12→S13, poca orientación/propósito, enemigos evitables, pocos obstáculos y velocidad normal excesiva; propone una mesa de mejoras. Se reproduce el puerto desde encima del Eco y se corrige sin omitir Ancla. Se ajustan orientación, velocidad y dos encuentros dentro de las 18 salas. Se entrega una propuesta concreta de banco y el usuario elige «Probar primero los ajustes actuales de E13». No se implementan moneda, recursos nuevos ni banco. El resultado técnico queda para retest; no se aprueba E13 ni avanza E14 automáticamente.
 
 2026-12-06 — Usuario: «Vale todo parece estar bien, sigue con la siguiente etapa», tras E11. Se registra aceptación operativa de E11 y se autoriza E12. Se auditan salas, recursos, recompensas, textos y finales; se corrigen terminales genéricos, pistas y Esc tras reasignar pausa. No se añaden funciones ni recortes. Catálogo sellado para revisión; el cierre se acepta solo por una persona. Cambio de empaquetado autorizado dentro de la exportación: EXE + PCK estándar después de bloqueo de Windows al EXE incrustado; el formato separado pasó los smoke directos, sin desactivar controles. Se preservan cambios previos y entregas anteriores. E12 pendiente de revisión humana; E13 no iniciada.
 

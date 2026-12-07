@@ -48,6 +48,10 @@ def validate_rooms(rooms):
                     errors.append(room_id + ': el catálogo alfa usa terminales alimentados para sus recorridos.')
         gate_ids = {entry['id'] for entry in room['gates']}
         for point in room['points']:
+            if 'interaction_reach' in point:
+                reach = point['interaction_reach']
+                if not isinstance(reach, list) or len(reach) != 2 or not all(isinstance(v, (int, float)) and 0 < v <= 64 for v in reach):
+                    errors.append(room_id + ': alcance de interacción inválido.')
             if point['kind'] not in KINDS:
                 errors.append(room_id + ': interacción no implementada: ' + point['kind'])
             if point['kind'] == 'checkpoint': checkpoints.add(point['id'])
@@ -89,7 +93,11 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--freeze', action='store_true', help='Registrar una nueva base para revisión humana, sin aprobarla.')
     parser.add_argument('--check', action='store_true', help='Comprobar cambios respecto al sello registrado.')
+    parser.add_argument('--stage', choices=['E12', 'E13'], default='E12', help='Conservar la base E12 y verificar por separado sus correcciones E13.')
     args = parser.parse_args()
+    lock_path = ROOT / f'docs/evidencias/{args.stage}_contenido_bloqueado.json'
+    report_path = ROOT / f'docs/evidencias/{args.stage}_auditoria.json'
+    version = re.search(r'config/version="([^"]+)"', (ROOT / 'project.godot').read_text(encoding='utf-8-sig')).group(1)
     rooms = read_json(ROOT / 'resources/final_campaign.json')
     errors = validate_rooms(rooms)
     for room_id in rooms:
@@ -115,16 +123,16 @@ def main():
                 errors.append(str(path.relative_to(ROOT)) + ': recurso ausente: ' + reference)
     files = inventory()
     if args.check:
-        if not LOCK.is_file(): errors.append('No existe sello de contenido para comprobar.')
+        if not lock_path.is_file(): errors.append('No existe sello de contenido para comprobar.')
         else:
-            frozen = read_json(LOCK)['sha256']
+            frozen = read_json(lock_path)['sha256']
             changes = sorted(set(frozen) ^ set(files) | {k for k in set(frozen) & set(files) if frozen[k] != files[k]})
             errors.extend('Cambio respecto al catálogo: ' + p for p in changes)
-    report = {'version': '0.7.0-alpha', 'ok': not errors, 'errors': errors, 'rooms': [{'id': identity, 'name': room['name'], 'points': len(room['points']), 'echoes': len(room['echoes']), 'enemies': len(room['enemies'])} for identity, room in rooms.items()], 'audio': audio, 'inventoried_files': len(files), 'limits': ['La conectividad estática no prueba la dificultad ni la transitabilidad física.', 'El recorrido físico y las pruebas de finales se registran por separado.', 'Las escenas históricas permanecen como referencias fuera de la ruta normal.']}
-    REPORT.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    report = {'version': version, 'ok': not errors, 'errors': errors, 'rooms': [{'id': identity, 'name': room['name'], 'points': len(room['points']), 'echoes': len(room['echoes']), 'enemies': len(room['enemies'])} for identity, room in rooms.items()], 'audio': audio, 'inventoried_files': len(files), 'limits': ['La conectividad estática no prueba la dificultad ni la transitabilidad física.', 'El recorrido físico y las pruebas de finales se registran por separado.', 'Las escenas históricas permanecen como referencias fuera de la ruta normal.']}
+    report_path.write_text(json.dumps(report, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
     if args.freeze and not errors:
-        LOCK.write_text(json.dumps({'version': report['version'], 'status': 'pendiente_revision_humana', 'policy': 'Tras aceptación E12: solo correcciones y ajustes de V8; cambios requieren nueva evidencia.', 'sha256': files}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
-    print('E12_CONTENT_AUDIT:', 'PASS' if not errors else 'FAIL', f'· {len(rooms)} salas · {len(files)} archivos · {len(audio)} WAV')
+        lock_path.write_text(json.dumps({'version': report['version'], 'status': 'pruebas_externas_pendientes' if args.stage == 'E13' else 'pendiente_revision_humana', 'policy': 'Tras aceptación E12: solo correcciones y ajustes de V8; cambios requieren nueva evidencia.', 'sha256': files}, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
+    print(args.stage+'_CONTENT_AUDIT:', 'PASS' if not errors else 'FAIL', f'· {len(rooms)} salas · {len(files)} archivos · {len(audio)} WAV')
     for error in errors: print('ERROR:', error)
     return 1 if errors else 0
 

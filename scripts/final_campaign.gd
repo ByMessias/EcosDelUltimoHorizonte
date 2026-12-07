@@ -6,18 +6,23 @@ var retry_room: String = ""
 var boss
 var game_menu
 var campaign_audio
+@export var opening_requested: bool=false
+var guidance: Dictionary={}
 @export var ui_settings_path: String = ""
 
 func _ready() -> void:
+	poll_world_actions=false
+	guidance=JSON.parse_string(FileAccess.get_file_as_string("res://resources/journey_guidance.json"))
 	room_data_path="res://resources/final_campaign.json"
 	version_label="E09 + E10 · El destino del Horizonte"
 	progress_factory=preload("res://scripts/finale_progress.gd")
 	var args := OS.get_cmdline_user_args()
-	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args:
+	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args or "--e13-smoke" in args:
 		save_path="user://tests/final_review_%s/campaign.json" % Time.get_ticks_usec()
 		options_path=save_path.get_base_dir().path_join("anchor_options.cfg")
 	await super._ready()
 	if "--art-gallery" in args or "--animation-review" in args: return
+	player.settings=preload("res://resources/campaign_movement.tres").duplicate()
 	finale_ui=preload("res://scripts/finale_overlay.gd").new()
 	finale_ui.sector=self
 	add_child(finale_ui)
@@ -35,12 +40,15 @@ func _ready() -> void:
 	if not progress.blocked:
 		if progress.data.closure.status=="epilogue": finale_ui.epilogue(progress.data.closure.selected)
 		elif progress.data.closure.status=="decision": finale_ui.decision()
+		elif opening_requested: show_opening()
 	print("E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional")
 	if "--final-smoke" in args: await export_check_final()
 	if "--e11-smoke" in args: await preload("res://scripts/ui/e11_smoke.gd").run(self)
+	if "--e13-smoke" in args: preload("res://scripts/ui/e13_smoke.gd").run.call_deferred(self)
 
 func change_room(id: String, at: Vector2) -> void:
 	super.change_room(id,at)
+	if is_instance_valid(overlay): overlay.clear_notice()
 	if rooms.has(id) and not progress.blocked and not progress.data.missions.get("VISITED_"+id,false):
 		var candidate: Dictionary=progress.data.duplicate(true)
 		candidate.missions["VISITED_"+id]=true
@@ -58,6 +66,8 @@ func change_room(id: String, at: Vector2) -> void:
 	message=room.data.hint+" · J/↓: diario"
 
 func permitted(requirement: String) -> bool:
+	if requirement=="S08_ENCOUNTER_CLEARED" and has_h3(): return true
+	if requirement=="S11_ENCOUNTER_CLEARED" and "S11_TESTIMONY" in progress.data.items: return true
 	if requirement.begins_with("E06_DEBUG_"): return false
 	if requirement=="FINAL_READY": return "MARA" in progress.data.bosses and progress.data.missions.get("DESCARGA_PROBADA",false)
 	return super.permitted(requirement)
@@ -68,6 +78,12 @@ func pause_game_menu() -> void:
 func toggle_reduced_motion() -> void:
 	if game_menu!=null:
 		game_menu.change_option("reduced_motion",not preload("res://resources/motion_settings.tres").reduced_motion)
+
+func journey_hint() -> String:
+	return preload("res://scripts/ui/journey_goal.gd").short(progress.data,guidance)
+
+func show_opening() -> void:
+	finale_ui.message(guidance.opening_title,guidance.opening)
 
 func boss_victory(id: String) -> bool:
 	if not progress.win_boss(id): return save_error()
@@ -134,10 +150,12 @@ func interact() -> bool:
 	if dialogue_open or (finale_ui!=null and not finale_ui.mode.is_empty()): return false
 	var target := nearest_point()
 	if target.is_empty() or combat.dead or progress.blocked: return false
+	overlay.clear_notice()
 	var candidate: Dictionary = progress.data.duplicate(true)
 	if target.has("requires") and not permitted(target.requires):
-		var names := {"DESCARGA_PROBADA":"el ensayo de descarga en el laboratorio S13", "MARA_AUTORIZA":"la autorización de Mara en S14", "FINAL_READY":"el ensayo de S13 y la autorización de Mara", "DEFENSAS_DESACTIVADAS":"desactivar las defensas de Horizonte", "S12_PORT_OPEN":"abrir el puerto de S12 con Ancla", "H1":"obtener Ruptura H1"}
+		var names := {"S08_ENCOUNTER_CLEARED":"despejar el Mercado", "S11_ENCOUNTER_CLEARED":"resolver el encuentro del Testimonio", "DESCARGA_PROBADA":"el ensayo de descarga en el laboratorio S13", "MARA_AUTORIZA":"la autorización de Mara en S14", "FINAL_READY":"el ensayo de S13 y la autorización de Mara", "DEFENSAS_DESACTIVADAS":"desactivar las defensas de Horizonte", "S12_PORT_OPEN":"abrir el puerto de S12 con Ancla", "H1":"obtener Ruptura H1"}
 		message="Falta "+str(names.get(target.requires,"completar el paso anterior"))+". Consulta J/↓."
+		overlay.show_notice(message)
 		return false
 	match target.kind:
 		"origin":
@@ -148,9 +166,11 @@ func interact() -> bool:
 		"discharge":
 			if not candidate.missions.get("N0_ORIGEN",false):
 				message="Lee primero el archivo N-0 del laboratorio."
+				overlay.show_notice(message)
 				return false
 			if not has_h3() or not connected():
 				message="Conecta Ancla al Eco alimentado junto al puerto y pulsa F/Y para ensayar."
+				overlay.show_notice(message)
 				return false
 			candidate.missions["DESCARGA_PROBADA"]=true
 			candidate.missions["S13_NODE"]=true
@@ -202,14 +222,37 @@ func interact() -> bool:
 		if not progress.commit(candidate): return save_error()
 		finale_ui.message(str(target.id).capitalize(),text)
 		return true
-	return super.interact()
+	var accepted: bool=super.interact()
+	if not accepted and not message.is_empty(): overlay.show_notice(message)
+	return accepted
+
+func _unhandled_input(event: InputEvent) -> void:
+	# Una entrada consumida al cerrar un panel no debe reabrirlo en el tick físico.
+	if event.is_echo() or game_menu==null or finale_ui==null or dialogue_open or not finale_ui.mode.is_empty(): return
+	if event.is_action_pressed("world_map"):
+		game_menu.show_pause()
+		game_menu.show_map()
+		get_viewport().set_input_as_handled()
+	elif event.is_action_pressed("journal"):
+		finale_ui.journal()
+		get_viewport().set_input_as_handled()
+	elif event.is_action_pressed("interact"):
+		interact()
+		get_viewport().set_input_as_handled()
+	elif event.is_action_pressed("continue_game") and not respawning:
+		continue_game.call_deferred()
+		get_viewport().set_input_as_handled()
 
 func _physics_process(delta: float) -> void:
 	super._physics_process(delta)
-	if Input.is_action_just_pressed("world_map") and game_menu!=null and not dialogue_open and finale_ui.mode.is_empty():
-		game_menu.show_pause()
-		game_menu.show_map()
-	if Input.is_action_just_pressed("journal") and finale_ui!=null and not dialogue_open: finale_ui.journal()
+	if progress==null or progress.blocked or not is_instance_valid(room): return
+	var flag: String=room.data.get("clear_flag","")
+	if flag.is_empty() or progress.data.missions.get(flag,false): return
+	for enemy in room.enemies:
+		if is_instance_valid(enemy) and not enemy.is_queued_for_deletion() and enemy.collision_layer!=0: return
+	var candidate: Dictionary=progress.data.duplicate(true)
+	candidate.missions[flag]=true
+	if progress.commit(candidate): overlay.show_notice("Encuentro resuelto · el acceso queda abierto al regresar.")
 
 func prepare_review_content(all_tasks: bool = false) -> void:
 	var candidate: Dictionary = progress.data.duplicate(true)

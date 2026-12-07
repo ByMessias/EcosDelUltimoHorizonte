@@ -19,6 +19,7 @@ var dialogue_open: bool = false
 var transitioning: bool = false
 var respawning: bool = false
 var message: String = ""
+var poll_world_actions: bool = true
 
 func _ready() -> void:
 	rooms = JSON.parse_string(FileAccess.get_file_as_string(room_data_path))
@@ -127,6 +128,10 @@ func nearest_point() -> Dictionary:
 	for target in room.data.points:
 		var at := Vector2(target.at[0], target.at[1])
 		var candidate: float = player.position.distance_to(at)
+		if target.has("interaction_reach"):
+			var reach: Array=target.interaction_reach
+			var offset: Vector2=(player.position-at).abs()
+			candidate=maxf(offset.x/float(reach[0]),offset.y/float(reach[1]))*28.0
 		if candidate < distance:
 			distance = candidate
 			result = target
@@ -252,9 +257,9 @@ func _physics_process(_delta: float) -> void:
 		combat.receive_damage(10)
 		if not combat.dead:
 			player.reset_to(Vector2(room.data.spawn[0], room.data.spawn[1]))
-	if Input.is_action_just_pressed("interact"):
+	if poll_world_actions and Input.is_action_just_pressed("interact"):
 		interact()
-	if Input.is_action_just_pressed("continue_game"):
+	if poll_world_actions and Input.is_action_just_pressed("continue_game"):
 		continue_game.call_deferred()
 	room.queue_redraw()
 
