@@ -1,12 +1,15 @@
 extends SceneTree
 var title
 var game
-func _initialize() -> void: call_deferred("capture")
+var evidence_stage: String="E13"
+func _initialize() -> void:
+	if "--e14-capture" in OS.get_cmdline_user_args(): evidence_stage="E14"
+	call_deferred("capture")
 func snapshot(id: String) -> void:
 	await process_frame
 	await process_frame
 	await RenderingServer.frame_post_draw
-	if root.get_texture().get_image().save_png("res://docs/evidencias/E13_"+id+".png")!=OK: push_error("Captura fallida"); quit(1)
+	if root.get_texture().get_image().save_png("res://docs/evidencias/"+evidence_stage+"_"+id+".png")!=OK: push_error("Captura fallida"); quit(1)
 func press(code: int, down: bool=true) -> void:
 	Input.parse_input_event(load("res://scripts/ui/e13_smoke.gd").key(code,down))
 func capture() -> void:
@@ -69,5 +72,5 @@ func capture() -> void:
 	if paused: push_error("El diario se reabrió al cerrarlo"); quit(1); return
 	game.game_menu.stop_audio(); game.campaign_audio._exit_tree()
 	await create_timer(.2,true).timeout
-	print("E13_CAPTURE: PASS · nueve vistas, puerto desde el Eco y cierre real de mapa/diario")
+	print(evidence_stage+"_CAPTURE: PASS · nueve vistas, puerto desde el Eco y cierre real de mapa/diario")
 	quit()

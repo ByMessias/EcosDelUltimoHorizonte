@@ -93,7 +93,7 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument('--freeze', action='store_true', help='Registrar una nueva base para revisión humana, sin aprobarla.')
     parser.add_argument('--check', action='store_true', help='Comprobar cambios respecto al sello registrado.')
-    parser.add_argument('--stage', choices=['E12', 'E13'], default='E12', help='Conservar la base E12 y verificar por separado sus correcciones E13.')
+    parser.add_argument('--stage', choices=['E12', 'E13', 'E14'], default='E12', help='Conservar los sellos anteriores y verificar la etapa indicada.')
     args = parser.parse_args()
     lock_path = ROOT / f'docs/evidencias/{args.stage}_contenido_bloqueado.json'
     report_path = ROOT / f'docs/evidencias/{args.stage}_auditoria.json'

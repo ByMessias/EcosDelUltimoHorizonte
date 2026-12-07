@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. Entrega actual 0.7.1-qa: correcciones de E13 verificadas técnicamente y pendientes de retest humano. E13 en curso; E14 no iniciada.
+E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 aceptada operativamente por el usuario para continuar. Candidato 0.8.0-rc1 de E14 en validación; E15 no iniciada. No se inventan pruebas humanas adicionales.
 
 ARTE-V02 fue aceptada para continuar por el usuario el 2026-10-25. Indicó que hay detalles visuales que pueden corregirse a futuro, sin enumerarlos; no se inventa una lista de fallos concretos. Ver INCIDENCIAS_VISUALES.md. ARTE-V01 queda como referencia histórica sustituida.
 
@@ -35,8 +35,8 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 | E10 Encargos y Transformación | 5 | Implementada; revisión de resultado pendiente | Encargo conjunto autorizado, 2026-11-25 | [Diseño conjunto](E09_E10_DISENO.md) e [informe](evidencias/E09_E10_INFORME.md) |
 | E11 Interfaz sonido y accesibilidad | 6 | Aceptada por el usuario como base | Usuario, 2026-12-06: todo parece estar bien, continuar | [Guía E11](E11_INTERFAZ_AUDIO.md) e [informe](evidencias/E11_INFORME.md) |
 | E12 Alfa y congelación de contenido | 6 | Aceptada como base para E13 | Usuario, 2026-12-06, al pedir la siguiente etapa | [Alfa](E12_ALFA.md) e [informe](evidencias/E12_INFORME.md) |
-| E13 Pruebas externas y corrección | 7 | En curso: comentarios recibidos, correcciones verificadas; retest pendiente | Usuario reporta S12→S13 y mejoras de orientación/ritmo, 2026-12-06 | [Pruebas](E13_PRUEBAS.md) e [informe](evidencias/E13_INFORME.md) |
-| E14 Candidato final reproducible | 8 | Pendiente | Sin revisión | Sin ejecución |
+| E13 Pruebas externas y corrección | 7 | Aceptada como base para E14 | Usuario, 2026-12-06, solicita siguiente etapa; sin inventar retest detallado | [Pruebas](E13_PRUEBAS.md) e [informe](evidencias/E13_INFORME.md) |
+| E14 Candidato final reproducible | 8 | En validación; revisión humana pendiente | Usuario autoriza continuar, 2026-12-06 | [Plan del candidato](E14_CANDIDATO.md); resultados por registrar |
 | E15 Paquete y entrega | 8 | Pendiente | Sin revisión | Sin ejecución |
 
 ## Entorno
@@ -94,3 +94,6 @@ Entrega anterior: E01 revisión 1; consultar docs/evidencias/E01_INFORME.md y to
 2026-12-06 — Usuario: «actualiza los cambio en github». Autoriza subir la actualización local E11/E12 al remoto origin existente. Se restaura la visibilidad privada solicitada originalmente; se conservan fuera cachés, perfiles, credenciales y entregas generadas. Se prepara un commit de la alfa y se verifica la subida contra main, sin forzar historial ni publicar una Release. Esta sincronización no aprueba E12 ni inicia E13. El hash final se consulta en el historial de GitHub.
 
 2026-12-06 — Corrección expresa del usuario: «déjalo público porque se lo pasé a mi amiga para que pudiera descargarlo desde ahí». Sustituye la preferencia anterior de privacidad. Se deja público el repositorio y se prepara una Release preliminar v0.7.0-alpha con el ZIP Windows ya probado, para jugar sin Godot. Las fuentes se actualizan en main; los binarios se adjuntan a la Release, sin incluirlos en Git. Esta distribución de pruebas no implica aprobar E12 ni avanzar E13.
+
+
+2026-12-06 — Usuario: «Continua con la siguiente etapa», después de 0.7.1. Aceptación operativa de E13 y autorización de E14. Confirma «Por ahora, solo este equipo»: segundo ordenador y mando físico no disponibles. Se prepara 0.8.0-rc1 desde un commit exacto, copia sin caché y plantillas fijadas; se miden escenas gráficas reales. El banco sigue pospuesto. No se inicia E15 ni se inventan resultados de otros dispositivos.

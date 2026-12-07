@@ -17,7 +17,7 @@ func _ready() -> void:
 	version_label="E09 + E10 · El destino del Horizonte"
 	progress_factory=preload("res://scripts/finale_progress.gd")
 	var args := OS.get_cmdline_user_args()
-	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args or "--e13-smoke" in args:
+	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args or "--e13-smoke" in args or "--e14-perf" in args:
 		save_path="user://tests/final_review_%s/campaign.json" % Time.get_ticks_usec()
 		options_path=save_path.get_base_dir().path_join("anchor_options.cfg")
 	await super._ready()
@@ -45,6 +45,7 @@ func _ready() -> void:
 	if "--final-smoke" in args: await export_check_final()
 	if "--e11-smoke" in args: await preload("res://scripts/ui/e11_smoke.gd").run(self)
 	if "--e13-smoke" in args: preload("res://scripts/ui/e13_smoke.gd").run.call_deferred(self)
+	if "--e14-perf" in args: preload("res://scripts/qa/performance_probe.gd").run.call_deferred(self)
 
 func change_room(id: String, at: Vector2) -> void:
 	super.change_room(id,at)

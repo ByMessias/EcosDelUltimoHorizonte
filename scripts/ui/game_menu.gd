@@ -27,6 +27,7 @@ var entrance: AudioStreamPlayer
 
 func _ready() -> void:
 	process_mode=Node.PROCESS_MODE_ALWAYS
+	$Root/Footer.text="Ratón o ↑/↓ · Enter/A: aceptar · Esc/B: volver    ·    "+str(ProjectSettings.get_setting("application/config/version"))
 	preferences=preload("res://scripts/ui/menu_preferences.gd").new(settings_path,anchor_path)
 	service=preload("res://scripts/ui/menu_campaign.gd").new(save_path)
 	preferences.apply(campaign.combat if campaign!=null else null)

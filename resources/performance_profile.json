@@ -1,0 +1,10 @@
+{
+  "warmup_seconds": 1.0,
+  "sample_seconds": 3.0,
+  "scenarios": ["S01", "S03", "S08", "S11", "S14", "S17"],
+  "configurations": [
+    {"name":"960_uncapped", "width":960, "height":540, "max_fps":0, "reduced_motion":false},
+    {"name":"1920_uncapped", "width":1920, "height":1080, "max_fps":0, "reduced_motion":false},
+    {"name":"960_60_reduced", "width":960, "height":540, "max_fps":60, "reduced_motion":true}
+  ]
+}

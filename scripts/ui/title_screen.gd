@@ -8,7 +8,7 @@ var launches: int = 0
 func _ready() -> void:
 	var args := OS.get_cmdline_user_args()
 	for arg in args:
-		if arg in ["--final-review","--ending-review","--final-smoke","--e11-smoke","--e13-smoke","--art-gallery","--animation-review"]:
+		if arg in ["--final-review","--ending-review","--final-smoke","--e11-smoke","--e13-smoke","--e14-perf","--art-gallery","--animation-review"]:
 			get_tree().call_deferred("change_scene_to_file","res://scenes/e09_e10_campaign.tscn")
 			return
 	if "--menu-review" in args or "--menu-smoke" in args:

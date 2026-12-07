@@ -155,9 +155,9 @@ func run() -> void:
 	await itinerary()
 	game.game_menu.stop_audio(); game.campaign_audio._exit_tree()
 	var result: Dictionary={"ok":not failed,"actions":trace,"physics_steps":steps,"movement_speed":game.player.settings.speed,"physics_ticks_per_second":240,"time_scale":4,"elapsed_ms":Time.get_ticks_msec()-started,"save":game.save_path,"progress":game.progress.data}
-	var file:=FileAccess.open("res://docs/evidencias/"+("E13" if "--e13-route" in OS.get_cmdline_user_args() else "E12")+"_recorrido.json",FileAccess.WRITE)
+	var file:=FileAccess.open("res://docs/evidencias/"+("E14" if "--e14-route" in OS.get_cmdline_user_args() else ("E13" if "--e13-route" in OS.get_cmdline_user_args() else "E12"))+"_recorrido.json",FileAccess.WRITE)
 	file.store_string(JSON.stringify(result,"\t")); file.close()
-	print(("E13" if "--e13-route" in OS.get_cmdline_user_args() else "E12")+"_WALKTHROUGH: ","PASS" if not failed else "FAIL")
+	print(("E14" if "--e14-route" in OS.get_cmdline_user_args() else ("E13" if "--e13-route" in OS.get_cmdline_user_args() else "E12"))+"_WALKTHROUGH: ","PASS" if not failed else "FAIL")
 	await create_timer(.15,true).timeout
 	quit(1 if failed else 0)
 
