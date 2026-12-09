@@ -150,6 +150,7 @@ Eso no demuestra ausencia total de errores ni aceptación humana final.
         old_readme = archive.read('Ecos-del-Ultimo-Horizonte/LEEME.txt').decode('utf-8')
         build = json.loads(archive.read('Ecos-del-Ultimo-Horizonte/BUILDINFO.json'))
     old_readme = old_readme.replace('Candidato E14 para revisión. E15 no iniciada.', 'Paquete E15 para revisión final del equipo. Juego RC1 sin cambios.').replace('FORMULARIO.txt','REVISION_EQUIPO.txt')
+    old_readme = old_readme.replace('Los nombres y permisos del arte','Las funciones individuales y permisos del arte')
     write(game/'LEEME.txt', old_readme)
     write(game/'Probar-sin-cambiar-partida.cmd','@echo off\n"%~dp0Ecos-del-Ultimo-Horizonte.exe" -- --menu-review')
     build.update({'packaging_commit':current,'status':'E15 preparado, revisión humana pendiente; RC1 sin cambios'})
