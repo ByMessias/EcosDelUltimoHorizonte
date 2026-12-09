@@ -1,6 +1,6 @@
 # Créditos de contenido · Alfa V8
 
-Desarrollo, diseño y arte base: equipo de Ecos del Último Horizonte. Los nombres individuales se incorporarán cuando el equipo los confirme; no se atribuye autoría a personas no identificadas.
+Equipo de Ecos del Último Horizonte: Madelin Paulino, Jesús Taveras y Oliver Nuñez. Nombres confirmados por el usuario el 2026-12-08. Las funciones individuales y la autoría de cada recurso no se han especificado; no se asignan automáticamente por orden de aparición.
 
 Integración, adaptación, herramientas y comprobaciones asistidas: Codex. El equipo conserva la responsabilidad de revisión y aceptación.
 
@@ -14,4 +14,4 @@ Música y efectos: síntesis original del proyecto, sin muestras externas. Proce
 
 Narrativa de la alfa: adaptación V8 del diseño del equipo; no se inventan doblaje, actores de voz ni créditos musicales externos.
 
-Pendiente para la distribución pública de E15: confirmar nombres, autoría y permisos de los recursos aportados por el equipo y completar los créditos individuales. Esta lista identifica las fuentes conocidas de la alfa y no constituye una aprobación de publicación.
+Pendiente para la distribución final de E15: completar funciones individuales, autoría y permisos de los recursos aportados por el equipo. Esta lista identifica las fuentes conocidas y no constituye una aprobación de publicación. Los nombres se incorporan a la documentación y a CREDITOS.txt del paquete E15. Se conserva el ejecutable RC1 exacto; su pantalla de créditos no se modifica en esta entrega de empaquetado.

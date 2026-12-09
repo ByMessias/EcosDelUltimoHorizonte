@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 aceptada operativamente por el usuario para continuar. Candidato 0.8.0-rc1 de E14 preparado técnicamente y pendiente de revisión humana; E15 no iniciada. No se inventan pruebas humanas adicionales.
+E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 y E14 aceptadas operativamente por el usuario para continuar. E15 en preparación sobre 0.8.0-rc1 sin cambios del juego. No se inventan pruebas humanas adicionales ni las tres revisiones finales del equipo.
 
 ARTE-V02 fue aceptada para continuar por el usuario el 2026-10-25. Indicó que hay detalles visuales que pueden corregirse a futuro, sin enumerarlos; no se inventa una lista de fallos concretos. Ver INCIDENCIAS_VISUALES.md. ARTE-V01 queda como referencia histórica sustituida.
 
@@ -11,6 +11,7 @@ E09/E10 completan el último sector con Mara y Horizonte de dos fases, revelaci�
 A integración técnica: pendiente de asignar nombre.
 B diseño y narrativa: pendiente de asignar nombre.
 C arte sonido y revisión: pendiente de asignar nombre.
+Integrantes confirmados el 2026-12-08: Madelin Paulino, Jesús Taveras y Oliver Nuñez. La asignación A/B/C no se ha especificado.
 Disponibilidad confirmada: 20 horas por persona y semana.
 Inicio efectivo y fecha de entrega: pendientes de fijar por el equipo.
 Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
@@ -36,8 +37,8 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 | E11 Interfaz sonido y accesibilidad | 6 | Aceptada por el usuario como base | Usuario, 2026-12-06: todo parece estar bien, continuar | [Guía E11](E11_INTERFAZ_AUDIO.md) e [informe](evidencias/E11_INFORME.md) |
 | E12 Alfa y congelación de contenido | 6 | Aceptada como base para E13 | Usuario, 2026-12-06, al pedir la siguiente etapa | [Alfa](E12_ALFA.md) e [informe](evidencias/E12_INFORME.md) |
 | E13 Pruebas externas y corrección | 7 | Aceptada como base para E14 | Usuario, 2026-12-06, solicita siguiente etapa; sin inventar retest detallado | [Pruebas](E13_PRUEBAS.md) e [informe](evidencias/E13_INFORME.md) |
-| E14 Candidato final reproducible | 8 | Preparado; revisión humana pendiente | Usuario autoriza continuar, 2026-12-06 | [Plan](E14_CANDIDATO.md) e [informe](evidencias/E14_INFORME.md) |
-| E15 Paquete y entrega | 8 | Pendiente | Sin revisión | Sin ejecución |
+| E14 Candidato final reproducible | 8 | Aceptado como base para E15 | Usuario, 2026-12-08, solicita continuar; sin inventar prueba física | [Plan](E14_CANDIDATO.md) e [informe](evidencias/E14_INFORME.md) |
+| E15 Paquete y entrega | 8 | En preparación; revisión del equipo pendiente | Usuario autoriza continuar, 2026-12-08 | [Guía](E15_ENTREGA.md) y [revisión](evidencias/E15_REVISION_EQUIPO.txt) |
 
 ## Entorno
 
@@ -51,6 +52,8 @@ Git local main con remoto origin público por instrucción expresa del usuario. 
 Entrega actual: 0.8.0-rc1, fuente exacta bce047153eee57c1efa512d64af2bb13dcb1cfbd. Reconstrucción desde archivo Git limpio y versiones fijadas; mismas mecánicas de 0.7.1. Importación/exportación, 141/141 pruebas, 1.675 aserciones, seis pruebas de auditoría, recorrido automático de 128 comprobaciones y tres finales, nueve capturas y cuatro comprobaciones del ejecutable correctos. Dieciocho mediciones gráficas en este equipo: modo limitado con media de 60 FPS; ningún fotograma >33,333 ms en las muestras. Pico residente de proceso 296,88 MiB. Resultados y límites en docs/evidencias/E14_INFORME.md. ZIP con EXE/PCK, instrucciones, formulario y fuente/hashes en BUILDINFO.json. Versiones anteriores conservadas. Banco pospuesto por decisión del usuario. E14 pendiente de revisión humana; otro equipo y mando físico no disponibles, valoración de orientación/dificultad y mezcla pendiente. E15 no iniciada.
 
 ## Decisiones y recortes
+
+2026-12-08 — Usuario: «Continua con la siguiente etapa». Aceptación operativa del RC1 para iniciar E15, sin atribuir nuevas pruebas humanas. Confirma integrantes Madelin Paulino, Jesús Taveras y Oliver Nuñez; funciones, autoría y permisos de cada recurso no especificados. Se empaquetan el RC1 exacto, fuentes del commit validado, documentación y copia de reversión. Se prepara borrador de distribución sin publicarlo ni declarar versión final. Tres revisiones del equipo, mando y segundo ordenador siguen pendientes. Los nombres van en los créditos externos; no se modifica el ejecutable validado para cambiar su pantalla de créditos.
 
 2026-12-06 — Usuario: «Perfecto la siguiente etapa», después de la entrega y publicación de E12. Se acepta E12 operativamente para continuar e inicia E13. Reporta fallo al entrar S12→S13, poca orientación/propósito, enemigos evitables, pocos obstáculos y velocidad normal excesiva; propone una mesa de mejoras. Se reproduce el puerto desde encima del Eco y se corrige sin omitir Ancla. Se ajustan orientación, velocidad y dos encuentros dentro de las 18 salas. Se entrega una propuesta concreta de banco y el usuario elige «Probar primero los ajustes actuales de E13». No se implementan moneda, recursos nuevos ni banco. El resultado técnico queda para retest; no se aprueba E13 ni avanza E14 automáticamente.
 

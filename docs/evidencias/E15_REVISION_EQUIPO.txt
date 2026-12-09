@@ -1,0 +1,28 @@
+REVISIÓN FINAL E15 — 0.8.0-rc1
+Fuente del juego: bce047153eee57c1efa512d64af2bb13dcb1cfbd
+Nombres confirmados por el usuario el 2026-12-08. Funciones por asignar.
+No hay firmas ni aprobaciones registradas por Codex.
+
+Madelin Paulino
+Fecha / equipo / versión / área revisada:
+Resultado (pendiente, requiere corrección, aceptado): PENDIENTE
+Observaciones:
+
+Jesús Taveras
+Fecha / equipo / versión / área revisada:
+Resultado (pendiente, requiere corrección, aceptado): PENDIENTE
+Observaciones:
+
+Oliver Nuñez
+Fecha / equipo / versión / área revisada:
+Resultado (pendiente, requiere corrección, aceptado): PENDIENTE
+Observaciones:
+
+Áreas a cubrir entre los tres:
+A — Extraer juego, arrancar sin editor, guardar/cargar y verificar fuentes.
+B — Propósito, ruta completa, S12→S13, progreso y tres finales.
+C — Lectura de señales, presentación, sonido, créditos y procedencia del arte.
+Asignación de A/B/C: pendiente; el orden de nombres no asigna funciones.
+Mando físico y otro ordenador: no disponibles, pendientes; no marcar PASS.
+Autoría y permisos de recursos aportados: pendientes de documentar.
+Decisión del responsable sobre distribución definitiva:
