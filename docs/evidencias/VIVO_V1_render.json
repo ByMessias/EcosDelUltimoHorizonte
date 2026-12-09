@@ -1,0 +1,11 @@
+{
+	"intro_started": true,
+	"notes": "Escenas y saldos preparados, enemigos inmovilizados para capturas; no recorrido humano ni prueba de dificultad.",
+	"shop_balance": 40,
+	"shop_level": 1,
+	"spanish_voice_count": 2,
+	"voice_names": [
+		"Microsoft Sabina",
+		"Microsoft Raul"
+	]
+}

@@ -1,0 +1,27 @@
+{
+  "version": "0.9.0-vivo",
+  "source_commit": "e202c1e0d10e69596ce5fb8ec723ca55ffa7c360",
+  "godot": "4.7.2",
+  "gut": "9.7.1",
+  "status": "pendiente_revision_humana",
+  "runtime_files": 209,
+  "files": {
+    "Ecos-Vivo.exe": {
+      "bytes": 109268480,
+      "sha256": "d34d36f3be1a6c49c56525ae86469b92e4f417ddf0b43cf00dd80c385c4b0562"
+    },
+    "Ecos-Vivo.pck": {
+      "bytes": 19724248,
+      "sha256": "9bf15f878f3b75628b51a518d8566ef72dc131ab7bbc76afb78b64e6fefac17d"
+    }
+  },
+  "archive": {
+    "path": "entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.9.0-Vivo-Windows.zip",
+    "bytes": 57316880,
+    "sha256": "f46462dd437a33af423c1a0d30f25ec0d101875e42950ff75f11a6e8f6965662"
+  },
+  "extracted_game": ".tools/living_package_e202c1e0d10e/extraido/Ecos-del-Ultimo-Horizonte",
+  "published": false,
+  "zip_native": "PASS",
+  "zip_graphical": "PASS"
+}

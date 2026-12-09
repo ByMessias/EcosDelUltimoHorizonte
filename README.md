@@ -1,25 +1,22 @@
 # Ecos del Último Horizonte
 
-Proyecto Godot 4.7.2. **0.9.0-vivo**, integración de las aportaciones del equipo: prólogo, conversaciones progresivas, fragmentos y taller, voces del sistema, puertas, animación y parallax. HUD y diálogos reducidos por petición del usuario. [Guía](docs/VIVO_V1_INTEGRACION.md). En validación para revisión humana; E15/RC1 se conservan como entregas anteriores.
+Proyecto Godot 4.7.2. **0.9.0-vivo**, integración de las aportaciones del equipo: prólogo, conversaciones progresivas, fragmentos y taller, voces del sistema, puertas, animación y parallax. HUD y diálogos reducidos por petición del usuario. [Guía](docs/VIVO_V1_INTEGRACION.md). Preparada para revisión humana; E15/RC1 se conservan como entregas anteriores.
 
 ## Probar la entrega actual
 
-Entrega local actual: `entregas/Ecos-Vivo.exe` junto con `Ecos-Vivo.pck`. `entregas/Probar-Vivo.cmd` abre una campaña de prueba nueva aislada en cada arranque. Para comprobar Continuar entre sesiones, usar el EXE normal con una partida de prueba. El ZIP de 0.9.0-vivo se prepara en entregas/Compartir. No se publica automáticamente.
+- `entregas/Ecos-Vivo.exe` con `Ecos-Vivo.pck`: versión local 0.9.0-vivo, compatible con la campaña anterior.
+- `entregas/Probar-Vivo.cmd`: perfil nuevo aislado en cada arranque, útil para ver el prólogo sin reemplazar la campaña normal.
+- [ZIP Windows local](entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.9.0-Vivo-Windows.zip): extraer toda la carpeta y conservar EXE/PCK juntos.
+- [Guía de integración](docs/VIVO_V1_INTEGRACION.md), [informe técnico](docs/evidencias/VIVO_V1_INFORME.md), [hashes](docs/evidencias/VIVO_V1_release.json) y [ficha de revisión](docs/evidencias/VIVO_V1_REVISION.txt).
+- `./tools/verify_living.ps1 -Export -Render -Walkthrough`: importa, prueba, recorre, captura y exporta la versión actual con herramientas fijadas.
 
-Descarga pública anterior, RC1: [Candidato 0.8.0-rc1 para Windows](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.8.0-rc1). Extraer el ZIP completo y conservar EXE y PCK juntos.
+F5 en Godot abre el menú. Nueva partida confirma antes de sustituir una campaña y conserva copia anterior. El prólogo se reproduce por campaña nueva; se puede omitir. Continuar conserva su estado. El lanzador aislado empieza de cero cada vez: para comprobar guardado entre sesiones se usa el EXE normal con una partida de prueba y copia previa de datos.
 
-Esta actualización incorpora la alfa al repositorio público de GitHub por solicitud del usuario. El ZIP jugable se ofrece en Releases; las cachés y los ejecutables sueltos permanecen fuera del historial fuente. Las carpetas `.godot/`, `.tools/` y `entregas/` se generan localmente y no se suben. Para preparar otra máquina, consulta [docs/GITHUB.md](docs/GITHUB.md). Los accesos siguientes corresponden a las exportaciones locales.
+F/Y o Enter/A completa y avanza conversaciones; Esc cierra. Durante una conversación con Orun, Taller o Tab/Vista abre las mejoras opcionales. Fragmentos y compras son persistentes; no se duplican al repetir enemigos. Voces del sistema en español opcionales, con volumen propio y subtítulos. HUD reducido, puertas legibles y fondos con profundidad; efectos reducidos en Opciones/F8.
 
-- `entregas/Ecos-RC1.exe`: menú normal y campaña compatible, con música y opciones. Requiere `Ecos-RC1.pck` en la misma carpeta.
-- `entregas/Probar-RC1.cmd`: menú con partida y ajustes aislados nuevos.
-- `entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.8.0-RC1-Windows.zip`: ejecutable y controles para compartir, sin instalar Godot.
-- [docs/E09_E10_DISENO.md](docs/E09_E10_DISENO.md): recorrido, reglas, requisitos, costes y recuperación del guardado.
-- [docs/evidencias/E09_E10_INFORME.md](docs/evidencias/E09_E10_INFORME.md): pruebas, capturas y límites de la verificación.
-- `./tools/verify_e14.ps1 -Export -Render -Walkthrough`: importa, prueba, captura y exporta con la versión registrada de Godot. Los ejecutables y visores anteriores se conservan como referencia.
+A/D: mover; Espacio: saltar; Mayús: esquivar; clic: atacar/cargar; E/LT: Eco/Ancla; F/Y: interactuar; Q/RB: curar; G/↑: modo Ancla; Tab/Vista: mapa; J/↓: diario; C: cargar checkpoint. Controles reasignables desde el menú. Los requisitos de progreso se mantienen; las compras no son obligatorias.
 
-Candidata de pruebas actual: `entregas/Ecos-RC1.exe` junto con `entregas/Ecos-RC1.pck`. `entregas/Probar-RC1.cmd` abre una partida aislada nueva. Para enviar el juego, usar `entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.8.0-RC1-Windows.zip`. F5 abre `scenes/title_screen.tscn`; el diseño visual del menú se edita en `scenes/ui/game_menu.tscn`. Guía: [docs/E14_CANDIDATO.md](docs/E14_CANDIDATO.md). Verificación actual: `./tools/verify_e14.ps1 -Export -Render -Walkthrough`.
-
-E/LT activa Eco; tras obtener H3, mantener conecta Ancla. G/arriba de cruceta alterna mantener/pulsación. F/Y interactúa. J/abajo de cruceta abre el diario y pausa. Tab/Vista abre el mapa y pausa. Controles → Reasignar cambia teclado/ratón y mando por separado. F8 alterna efectos reducidos con persistencia. Guardián bloquea el frente; H1 rompe la defensa. Devorador se interrumpe con golpes, esquiva o distancia. Mara y Horizonte muestran zonas antes de atacar; tras ganar se elige el final en un estado seguro.
+Descarga pública anterior: [RC1 0.8.0](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.8.0-rc1). La integración 0.9.0 se entrega localmente; no se crea una publicación externa automáticamente. E15 y sus paquetes anteriores se conservan. Fuentes actuales en el repositorio de trabajo; cachés, perfiles y binarios permanecen fuera del historial Git. [Configuración y reconstrucción](docs/GITHUB.md).
 
 ## Uso inicial del paquete (referencia histórica)
 

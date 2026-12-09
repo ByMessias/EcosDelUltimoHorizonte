@@ -1,0 +1,241 @@
+{
+  "version": "0.9.0-vivo",
+  "ok": true,
+  "errors": [],
+  "rooms": [
+    {
+      "id": "S01",
+      "name": "Refugio",
+      "points": 5,
+      "echoes": 0,
+      "enemies": 0
+    },
+    {
+      "id": "S02",
+      "name": "Canal",
+      "points": 3,
+      "echoes": 2,
+      "enemies": 0
+    },
+    {
+      "id": "S03",
+      "name": "Taller abandonado",
+      "points": 3,
+      "echoes": 0,
+      "enemies": 2
+    },
+    {
+      "id": "S04",
+      "name": "Centinela",
+      "points": 2,
+      "echoes": 1,
+      "enemies": 0
+    },
+    {
+      "id": "S05",
+      "name": "Registro cerrado",
+      "points": 2,
+      "echoes": 0,
+      "enemies": 1
+    },
+    {
+      "id": "S06",
+      "name": "Compuerta",
+      "points": 5,
+      "echoes": 0,
+      "enemies": 0
+    },
+    {
+      "id": "S07",
+      "name": "Barrio de Veya",
+      "points": 4,
+      "echoes": 0,
+      "enemies": 0
+    },
+    {
+      "id": "S08",
+      "name": "Mercado",
+      "points": 2,
+      "echoes": 1,
+      "enemies": 1
+    },
+    {
+      "id": "S09",
+      "name": "Regulador",
+      "points": 3,
+      "echoes": 1,
+      "enemies": 1
+    },
+    {
+      "id": "S10",
+      "name": "Puente",
+      "points": 4,
+      "echoes": 3,
+      "enemies": 1
+    },
+    {
+      "id": "S11",
+      "name": "Testimonio",
+      "points": 2,
+      "echoes": 1,
+      "enemies": 2
+    },
+    {
+      "id": "S12",
+      "name": "Estación",
+      "points": 6,
+      "echoes": 1,
+      "enemies": 0
+    },
+    {
+      "id": "S13",
+      "name": "Laboratorio",
+      "points": 4,
+      "echoes": 1,
+      "enemies": 0
+    },
+    {
+      "id": "S14",
+      "name": "Mara",
+      "points": 3,
+      "echoes": 1,
+      "enemies": 0
+    },
+    {
+      "id": "S15",
+      "name": "Archivo final",
+      "points": 3,
+      "echoes": 0,
+      "enemies": 0
+    },
+    {
+      "id": "S16",
+      "name": "Antesala",
+      "points": 4,
+      "echoes": 0,
+      "enemies": 0
+    },
+    {
+      "id": "S17",
+      "name": "Horizonte",
+      "points": 2,
+      "echoes": 2,
+      "enemies": 0
+    },
+    {
+      "id": "S18",
+      "name": "Cierre",
+      "points": 3,
+      "echoes": 0,
+      "enemies": 0
+    }
+  ],
+  "audio": [
+    {
+      "path": "assets/audio/asteria.wav",
+      "seconds": 16.0,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/ataque.wav",
+      "seconds": 0.16,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/aviso.wav",
+      "seconds": 0.3,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/barrio.wav",
+      "seconds": 16.0,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/combate.wav",
+      "seconds": 16.0,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/curacion.wav",
+      "seconds": 0.6499773242630386,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/eco.wav",
+      "seconds": 0.6999546485260771,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/epilogo.wav",
+      "seconds": 16.0,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/esquiva.wav",
+      "seconds": 0.24,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/herida.wav",
+      "seconds": 0.26,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/impacto.wav",
+      "seconds": 0.18,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/living/prologo.wav",
+      "seconds": 9.0,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/paso.wav",
+      "seconds": 0.07496598639455783,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/refugio.wav",
+      "seconds": 16.0,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/salto.wav",
+      "seconds": 0.18,
+      "channels": 1
+    },
+    {
+      "path": "assets/audio/victoria.wav",
+      "seconds": 1.1,
+      "channels": 1
+    },
+    {
+      "path": "assets/ui/despertar_intro.wav",
+      "seconds": 2.799954648526077,
+      "channels": 2
+    },
+    {
+      "path": "assets/ui/horizonte_menu.wav",
+      "seconds": 32.0,
+      "channels": 2
+    },
+    {
+      "path": "assets/ui/menu_confirm.wav",
+      "seconds": 0.10997732426303855,
+      "channels": 2
+    },
+    {
+      "path": "assets/ui/menu_focus.wav",
+      "seconds": 0.04498866213151927,
+      "channels": 2
+    }
+  ],
+  "inventoried_files": 209,
+  "limits": [
+    "La conectividad estática no prueba la dificultad ni la transitabilidad física.",
+    "El recorrido físico y las pruebas de finales se registran por separado.",
+    "Las escenas históricas permanecen como referencias fuera de la ruta normal."
+  ]
+}

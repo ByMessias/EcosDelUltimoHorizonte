@@ -1,15 +1,15 @@
 # Proyecto fuente en GitHub
 
-Destino autorizado: repositorio público `ByMessias/EcosDelUltimoHorizonte`. Versión del juego: 0.8.0-rc1, con E14 aceptada como base y E15 preparada para revisión final del equipo. Se suben escenas, scripts, recursos gráficos y sonoros, datos, GUT con su licencia, pruebas, herramientas y documentación de diseño/verificación.
+Destino autorizado: repositorio público `ByMessias/EcosDelUltimoHorizonte`. Versión local del juego: 0.9.0-vivo, integración posterior a E15 para revisión humana. La Release pública conservada es 0.8.0-rc1. Se suben escenas, scripts, recursos gráficos y sonoros, datos, GUT con su licencia, pruebas, herramientas y documentación de diseño/verificación.
 
 ## Abrir el proyecto en otra máquina
 
 1. Clonar el repositorio público. Para jugar sin editar, usar el ZIP de la Release v0.8.0-rc1. La etiqueta fija la fuente del ejecutable; main puede incluir informes posteriores sin cambios del juego.
 2. Instalar la versión de Godot estándar registrada en `tool_versions.json`: 4.7.2, GDScript y Compatibility. No actualizar motor o addons durante el ciclo sin registrar la decisión.
 3. Importar `project.godot` desde el gestor de proyectos y esperar la importación de los recursos. F6 ejecuta la escena abierta; F5 abre el menú `scenes/title_screen.tscn`, que inicia la campaña actual.
-4. Para verificar con PowerShell, confirmar que `godot_executable` en `tool_versions.json` coincide con la ruta instalada y ejecutar `./tools/verify_e14.ps1`. Python estándar se usa para la auditoría; no requiere paquetes adicionales. Las pruebas escriben en un perfil aislado; no usan las partidas normales del jugador.
+4. Para verificar con PowerShell, confirmar que `godot_executable` en `tool_versions.json` coincide con la ruta instalada y ejecutar `./tools/verify_living.ps1`. Python estándar se usa para la auditoría; no requiere paquetes adicionales. Las pruebas escriben en un perfil aislado; no usan las partidas normales del jugador.
 5. Para exportar Windows, preparar las plantillas de la misma versión siguiendo `docs/HERRAMIENTAS_Y_CONFIGURACION.md`. El preset actual espera `.tools/templates/windows_debug_x86_64.exe` y `windows_release_x86_64.exe`; `tools/prepare-templates.ps1` extrae esas plantillas desde el archivo oficial y comprueba su SHA512.
-6. Ejecutar `./tools/verify_e14.ps1 -Export -Render -Walkthrough` para probar, capturar y generar `entregas/Ecos-RC1.exe` y `entregas/Ecos-RC1.pck`. Ambos archivos deben conservarse juntos. El catálogo se comprueba mediante `tools/audit_alpha.py --check --stage E14`; no se regenera el sello para ocultar diferencias.
+6. Ejecutar `./tools/verify_living.ps1 -Export -Render -Walkthrough` para probar, capturar y generar `entregas/Ecos-Vivo.exe` y `entregas/Ecos-Vivo.pck`. Ambos archivos deben conservarse juntos. El catálogo se comprueba mediante `tools/audit_alpha.py --check --stage VIVO_V1`; no se regenera el sello para ocultar diferencias.
 
 Para reconstruir el candidato exacto, usar el commit de BUILDINFO.json: `bce047153eee57c1efa512d64af2bb13dcb1cfbd`. `python tools/prepare_clean_candidate.py SHA` prepara una carpeta nueva desde Git; rechaza sobrescribir otra. Copia únicamente las plantillas fijadas y registra los hashes. Ejecutar la verificación desde esa copia; no reutilizar cachés o entregas anteriores. Guía y resultados: [E14_CANDIDATO.md](E14_CANDIDATO.md) y [evidencias/E14_INFORME.md](evidencias/E14_INFORME.md).
 
@@ -41,3 +41,7 @@ Actualización E13: candidata 0.7.1-qa para repetir los problemas reportados. De
 ## Entrega E15 local · 2026-12-08
 
 Se conservan la Release pública RC1 y su etiqueta exacta. E15 prepara localmente el juego con créditos externos actualizados, fuentes, reversión y borrador de distribución; no crea otra Release ni página externa automáticamente. Archivo de rutas y hashes: [evidencias/E15_paquete.json](evidencias/E15_paquete.json). Los nombres confirmados son Madelin Paulino, Jesús Taveras y Oliver Nuñez; las tres revisiones humanas y procedencia de recursos siguen pendientes.
+
+## Integración local VIVO-V1 · 2026-12-09
+
+Fuente exacta del ejecutable 0.9.0-vivo: e202c1e0d10e69596ce5fb8ec723ca55ffa7c360. Prólogo, economía opcional, voces, parallax y HUD minimalista integrados por encargo. Los informes se registran después sin cambiar el juego. ZIP local, no publicado automáticamente; detalle en [VIVO_V1_INTEGRACION.md](VIVO_V1_INTEGRACION.md) e [informe](evidencias/VIVO_V1_INFORME.md). Para reproducir RC1, usar su etiqueta y sus instrucciones históricas; los comandos actuales de esta página verifican VIVO-V1.

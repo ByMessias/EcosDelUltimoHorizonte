@@ -1,6 +1,6 @@
 # Estado del proyecto
 
-E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 y E14 aceptadas operativamente por el usuario para continuar. E15 conservada como base histórica. Integración VIVO-V1 autorizada el 2026-12-09, versión 0.9.0-vivo en validación y pendiente de revisión humana. No se inventan pruebas humanas adicionales ni las tres revisiones finales del equipo.
+E00 a E08 y ANIM-V01 aceptadas como base para continuar. ARTE-V02 conserva pulido visual diferido. E09/E10 implementadas; E11 y E12 aceptadas como base para continuar. E13 y E14 aceptadas operativamente por el usuario para continuar. E15 conservada como base histórica. Integración VIVO-V1 autorizada el 2026-12-09, versión 0.9.0-vivo preparada y pendiente de revisión humana. No se inventan pruebas humanas adicionales ni las tres revisiones finales del equipo.
 
 ARTE-V02 fue aceptada para continuar por el usuario el 2026-10-25. Indicó que hay detalles visuales que pueden corregirse a futuro, sin enumerarlos; no se inventa una lista de fallos concretos. Ver INCIDENCIAS_VISUALES.md. ARTE-V01 queda como referencia histórica sustituida.
 
@@ -39,7 +39,7 @@ Alcance V8 de 18 salas: aceptado por el usuario al encargar E01.
 | E13 Pruebas externas y corrección | 7 | Aceptada como base para E14 | Usuario, 2026-12-06, solicita siguiente etapa; sin inventar retest detallado | [Pruebas](E13_PRUEBAS.md) e [informe](evidencias/E13_INFORME.md) |
 | E14 Candidato final reproducible | 8 | Aceptado como base para E15 | Usuario, 2026-12-08, solicita continuar; sin inventar prueba física | [Plan](E14_CANDIDATO.md) e [informe](evidencias/E14_INFORME.md) |
 | E15 Paquete y entrega | 8 | Preparada; tres revisiones humanas pendientes | Usuario autoriza continuar, 2026-12-08; no se atribuyen firmas | [Informe](evidencias/E15_INFORME.md), [guía](E15_ENTREGA.md) y [revisión](evidencias/E15_REVISION_EQUIPO.txt) |
-| VIVO-V1 Aportaciones del equipo e interfaz minimalista | Ampliación | En validación; revisión humana pendiente | Usuario, 2026-12-09, encargo y ajuste de interfaz | [Diseño](VIVO_V1_INTEGRACION.md) |
+| VIVO-V1 Aportaciones del equipo e interfaz minimalista | Ampliación | Preparada; revisión humana pendiente | Usuario, 2026-12-09, encargo y ajuste de interfaz | [Diseño](VIVO_V1_INTEGRACION.md) e [informe](evidencias/VIVO_V1_INFORME.md) |
 
 ## Entorno
 
@@ -50,7 +50,7 @@ Git local main con remoto origin público por instrucción expresa del usuario. 
 
 ## Última entrega
 
-Entrega actual: paquete E15 de 0.8.0-rc1, juego sin cambios desde bce047153eee57c1efa512d64af2bb13dcb1cfbd. Carpeta definitiva y hashes en docs/evidencias/E15_paquete.json. Juego Windows (~49,4 MB), fuente exacta (~105 MB), reversión 0.7.1 y entrega completa (~203,9 MB). CRC, hashes y 1.117 archivos de fuente contra Git correctos; arranque de menú, entradas, finales y menú gráfico desde el paquete extraído correctos. Nombres confirmados incorporados a créditos externos; menú RC1 conservado. Instrucciones de reconstrucción/reversión, revisión del equipo y borrador de distribución incluidos. No se publica una nueva versión automáticamente. E14 aceptada operativamente para continuar; E15 pendiente de las tres revisiones humanas y decisión final de distribución. Mando físico, otro equipo, valoraciones de dificultad/mezcla y permisos del arte pendientes. Banco pospuesto. Detalles en docs/evidencias/E15_INFORME.md.
+Entrega actual local: 0.9.0-vivo, fuente e202c1e0d10e69596ce5fb8ec723ca55ffa7c360. Prólogo/despertar por campaña con omisión y recuperación, diálogos progresivos y compactos, HUD minimalista, fragmentos únicos y taller opcional, presentación de enemigos/puertas, voces españolas del sistema y cuatro capas de parallax por familia. 154/154 pruebas, 1.783 aserciones, seis de auditoría, recorrido físico completo y tres finales, cinco comprobaciones nativas y ZIP extraído nativo/gráfico correctos. Dieciocho casos de rendimiento del ejecutable final; modo limitado con media de 60 FPS en este equipo. Detalle y límites en docs/evidencias/VIVO_V1_INFORME.md. ZIP local y hashes en VIVO_V1_release.json. Versiones anteriores conservadas; no se publica una nueva Release automáticamente. Revisión humana de interfaz/voz/ritmo/dificultad, mando y segundo equipo pendientes.
 
 ## Decisiones y recortes
 
