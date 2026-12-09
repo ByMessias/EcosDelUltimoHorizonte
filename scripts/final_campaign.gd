@@ -8,6 +8,8 @@ var game_menu
 var campaign_audio
 @export var opening_requested: bool=false
 var guidance: Dictionary={}
+var opening_sequence
+var fragment_nodes: Dictionary={}
 @export var ui_settings_path: String = ""
 
 func _ready() -> void:
@@ -17,7 +19,7 @@ func _ready() -> void:
 	version_label="E09 + E10 · El destino del Horizonte"
 	progress_factory=preload("res://scripts/finale_progress.gd")
 	var args := OS.get_cmdline_user_args()
-	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args or "--e13-smoke" in args or "--e14-perf" in args:
+	if finale_review or "--final-review" in args or "--final-smoke" in args or "--ending-review" in args or "--e11-smoke" in args or "--e13-smoke" in args or "--e14-perf" in args or "--living-smoke" in args:
 		save_path="user://tests/final_review_%s/campaign.json" % Time.get_ticks_usec()
 		options_path=save_path.get_base_dir().path_join("anchor_options.cfg")
 	await super._ready()
@@ -40,15 +42,22 @@ func _ready() -> void:
 	if not progress.blocked:
 		if progress.data.closure.status=="epilogue": finale_ui.epilogue(progress.data.closure.selected)
 		elif progress.data.closure.status=="decision": finale_ui.decision()
-		elif opening_requested: show_opening()
+		elif opening_requested or progress.data.missions.get("INTRO_PENDING",false): start_prologue.call_deferred()
 	print("E09_E10_READY: 18 salas, Mara/Horizonte reales, tres finales y recuperación transaccional")
 	if "--final-smoke" in args: await export_check_final()
 	if "--e11-smoke" in args: await preload("res://scripts/ui/e11_smoke.gd").run(self)
 	if "--e13-smoke" in args: preload("res://scripts/ui/e13_smoke.gd").run.call_deferred(self)
+	if "--living-smoke" in args: preload("res://scripts/living/export_smoke.gd").run.call_deferred(self)
 	if "--e14-perf" in args: preload("res://scripts/qa/performance_probe.gd").run.call_deferred(self)
 
 func change_room(id: String, at: Vector2) -> void:
 	super.change_room(id,at)
+	fragment_nodes.clear()
+	if not progress.blocked:
+		var sources: Dictionary=preload("res://scripts/living/economy.gd").catalog().sources
+		for source in sources:
+			if sources[source].room==id and sources[source].kind=="cache":
+				spawn_fragment(Vector2(sources[source].at[0],sources[source].at[1]),source)
 	if is_instance_valid(overlay): overlay.clear_notice()
 	if rooms.has(id) and not progress.blocked and not progress.data.missions.get("VISITED_"+id,false):
 		var candidate: Dictionary=progress.data.duplicate(true)
@@ -84,7 +93,34 @@ func journey_hint() -> String:
 	return preload("res://scripts/ui/journey_goal.gd").short(progress.data,guidance)
 
 func show_opening() -> void:
-	finale_ui.message(guidance.opening_title,guidance.opening)
+	finale_ui.compact_message("Primer objetivo",guidance.get("opening_short","Llega al Centinela en S04. J: diario y encargos."))
+
+func start_prologue() -> void:
+	if progress.data.missions.get("INTRO_DONE",false): return
+	opening_sequence=preload("res://scripts/living/opening_sequence.gd").new()
+	opening_sequence.sector=self; add_child(opening_sequence)
+	opening_sequence.finished.connect(show_opening)
+	if not opening_sequence.start(): overlay.show_notice("No se pudo guardar el inicio. La partida anterior se conserva.")
+
+func apply_upgrades() -> void:
+	super.apply_upgrades()
+	var economy=preload("res://scripts/living/economy.gd")
+	combat.settings.max_health+=10*economy.level(progress.data,"plate")
+	combat.settings.max_energy=100+15*economy.level(progress.data,"core")
+	var edge: int=economy.level(progress.data,"edge")
+	combat.settings.first_damage=10+2*edge; combat.settings.second_damage=15+2*edge
+	combat.settings.charged_damage=25+3*edge
+
+func enemy_fragment(at: Vector2, id: String) -> void:
+	spawn_fragment.call_deferred(at+Vector2(0,-12),id)
+
+func spawn_fragment(at: Vector2, id: String) -> void:
+	if fragment_nodes.has(id) or progress.data.missions.get("FRAGMENT_"+id,false): return
+	if not preload("res://scripts/living/economy.gd").catalog().sources.has(id): return
+	if preload("res://scripts/living/economy.gd").catalog().sources[id].room!=current_room: return
+	var drop=preload("res://scripts/living/fragment_pickup.gd").new()
+	drop.campaign=self; drop.source_id=id; drop.position=at
+	room.add_child(drop); fragment_nodes[id]=drop
 
 func boss_victory(id: String) -> bool:
 	if not progress.win_boss(id): return save_error()
@@ -185,7 +221,7 @@ func interact() -> bool:
 			if "MARA" not in candidate.bosses:
 				message="Mara mantiene el campo de supresión. Observa las zonas anunciadas."
 				return false
-			finale_ui.message("Mara · La autorización","Mara baja su instrumento y sigue viva. Su continuidad resonante depende de la red; su temor a otro desastre era real.\n\n«He visto un nodo crecer fuera de control. Ahora has demostrado que puedes detener mis defensas sin destruirme. El cierre te reconocerá. Decide conociendo lo que perderemos.»\n\nPuedes regresar por el Archivo final y los atajos para preparar otra solución.")
+			finale_ui.conversation("Mara",[{"speaker":"Mara","text":"Mara baja su instrumento y sigue viva. Su continuidad resonante depende de la red; su temor a otro desastre era real.\n\n«He visto un nodo crecer fuera de control. Ahora has demostrado que puedes detener mis defensas sin destruirme. El cierre te reconocerá. Decide conociendo lo que perderemos.»\n\nPuedes regresar por el Archivo final y los atajos para preparar otra solución."}])
 			return true
 		"closure":
 			if progress.data.closure.status!="decision": return false
@@ -198,6 +234,7 @@ func interact() -> bool:
 		if "HORIZONTE" not in candidate.bosses: return false
 		return progress.rest("S18_CP")
 	if target.kind=="talk" and target.id in ["ORUN","LYRA","VEYA"]:
+		var first_meeting: bool=not progress.data.missions.get("S01_"+str(target.id)+"_MET",false) if target.id!="VEYA" else not progress.data.missions.get("VEYA_MET",false)
 		var text := ""
 		match target.id:
 			"ORUN":
@@ -221,7 +258,11 @@ func interact() -> bool:
 					text="El testimonio confirma que morí antes de esta manifestación. Lo que he aprendido desde entonces también importa. Elijo grabar mi relato y autorizo exportarlo sin mantener mi ancla.\n\nEsta grabación ordinaria no será una copia consciente ni una resurrección. Si extingues la red me despediré de verdad. Gracias por dejarme elegir qué puedo llevar."
 				else: text="Busca el testimonio de S11. Mi voz pertenece a una mujer que murió, pero esta manifestación puede aprender y decidir qué relato dejar."
 		if not progress.commit(candidate): return save_error()
-		finale_ui.message(str(target.id).capitalize(),text)
+		var story: Dictionary=JSON.parse_string(FileAccess.get_file_as_string("res://resources/living/story.json"))
+		var key: String=str(target.id)+"_first"
+		var use_first: bool=first_meeting and story.conversations.has(key) and not (target.id=="ORUN" and "S05_ORUN_RECORD" in candidate.items)
+		var lines: Array=story.conversations[key] if use_first else [{"speaker":str(target.id).capitalize(),"text":text}]
+		finale_ui.conversation(str(target.id).capitalize(),lines)
 		return true
 	var accepted: bool=super.interact()
 	if not accepted and not message.is_empty(): overlay.show_notice(message)

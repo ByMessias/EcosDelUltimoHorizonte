@@ -1,5 +1,5 @@
 extends RefCounted
-const DEFAULTS := {"master":0.8,"music":0.65,"sfx":0.8,"fullscreen":false,"reduced_motion":false,"reduced_flashes":false,"assist":false}
+const DEFAULTS := {"master":0.8,"music":0.65,"sfx":0.8,"voice":true,"voice_volume":0.8,"fullscreen":false,"reduced_motion":false,"reduced_flashes":false,"assist":false}
 var path: String
 var anchor_path: String
 var values: Dictionary = DEFAULTS.duplicate()
@@ -12,7 +12,7 @@ func _init(filename: String = "user://menu_settings.cfg", anchor_filename: Strin
 	if config.load(path)==OK:
 		for key in DEFAULTS:
 			var value = config.get_value("preferences",key,DEFAULTS[key])
-			if key in ["master","music","sfx"]:
+			if key in ["master","music","sfx","voice_volume"]:
 				if value is float or value is int: values[key]=clampf(float(value),0,1)
 			elif value is bool: values[key]=value
 
@@ -26,7 +26,7 @@ func save_config(config: ConfigFile, filename: String) -> bool:
 func change(key: String, value: Variant) -> bool:
 	if not DEFAULTS.has(key): return false
 	var next := values.duplicate()
-	if key in ["master","music","sfx"]: next[key]=clampf(float(value),0,1)
+	if key in ["master","music","sfx","voice_volume"]: next[key]=clampf(float(value),0,1)
 	else: next[key]=bool(value)
 	var config := ConfigFile.new()
 	for field in next: config.set_value("preferences",field,next[field])
@@ -35,6 +35,7 @@ func change(key: String, value: Variant) -> bool:
 		return false
 	values=next
 	error=""
+	if key in ["voice","voice_volume","master"]: preload("res://scripts/living/voice.gd").stop()
 	apply()
 	return true
 

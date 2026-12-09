@@ -1,5 +1,7 @@
 # Propuesta de progresión · Banco resonante
 
+Estado histórico: esta propuesta de E13 queda sustituida por el encargo VIVO-V1 del 2026-12-09. El usuario solicita ahora fragmentos y compras. La implementación autorizada se define en VIVO_V1_INTEGRACION.md: no se presentan los cuatro componentes de esta propuesta como funciones entregadas.
+
 Origen: comentario del usuario durante E13 sobre orientación, velocidad, dificultad, encuentros evitables y progreso mediante mejoras. Esta propuesta es una recomendación de diseño de Codex; no forma parte de la alfa V8 ni se presenta como implementada o aprobada.
 
 ## Experiencia propuesta

@@ -359,6 +359,9 @@ func show_options() -> void:
 	slider("Volumen general","master")
 	slider("Música","music")
 	slider("Efectos","sfx")
+	slider("Voces","voice_volume")
+	checkbox("Voces sintéticas en español",preferences.values.voice,func(value: bool): change_option("voice",value))
+	paragraph("Voz del sistema disponible." if not preload("res://scripts/living/voice.gd").voices().is_empty() else "Sin voz española instalada: los subtítulos siguen disponibles.")
 	checkbox("Pantalla completa",preferences.values.fullscreen,func(value: bool): change_option("fullscreen",value))
 	checkbox("Movimiento reducido",preload("res://resources/motion_settings.tres").reduced_motion,func(value: bool): change_option("reduced_motion",value))
 	checkbox("Destellos de impacto reducidos",preferences.values.reduced_flashes,func(value: bool): change_option("reduced_flashes",value))
@@ -372,7 +375,7 @@ func show_options() -> void:
 func show_credits() -> void:
 	play_confirm()
 	begin_panel("Créditos","credits")
-	paragraph("ECOS DEL ÚLTIMO HORIZONTE\n\nDesarrollo, diseño y arte base: equipo de Ecos.\nIntegración y herramientas de apoyo: Codex.\nMotor: Godot Engine (MIT).\nPruebas de desarrollo: GUT (MIT).\n\nMúsica ambiental y efectos del menú y la campaña: síntesis original creada para este proyecto.\n\nGracias por jugar esta versión de pruebas. Los nombres individuales del equipo se incorporarán cuando estén confirmados.")
+	paragraph("ECOS DEL ÚLTIMO HORIZONTE\n\nEquipo: Madelin Paulino, Jesús Taveras y Oliver Nuñez.\nIntegración y herramientas de apoyo: Codex.\nMotor: Godot Engine (MIT).\nPruebas de desarrollo: GUT (MIT).\n\nMúsica y efectos: síntesis original del proyecto. Voces opcionales: síntesis del sistema, sin actores ni imitación de personas.\n\nFunciones individuales y procedencia del arte por completar con el equipo.")
 	button("Volver",back_to_main)
 
 func message(title: String, text: String) -> void:

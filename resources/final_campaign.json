@@ -188,14 +188,22 @@
 			]
 		],
 		"enemies": [
-			[
-				210,
-				144
-			],
-			[
-				480,
-				144
-			]
+			{
+				"kind": "acechador",
+				"at": [
+					210,
+					144
+				],
+				"id": "S03_ENEMY_01"
+			},
+			{
+				"kind": "acechador",
+				"at": [
+					480,
+					144
+				],
+				"id": "S03_ENEMY_02"
+			}
 		],
 		"echoes": [],
 		"gates": [
@@ -339,10 +347,14 @@
 			]
 		],
 		"enemies": [
-			[
-				220,
-				144
-			]
+			{
+				"kind": "acechador",
+				"at": [
+					220,
+					144
+				],
+				"id": "S05_ENEMY_01"
+			}
 		],
 		"echoes": [],
 		"gates": [],

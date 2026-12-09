@@ -53,9 +53,14 @@ func test_interact_key_closes_npc_dialogue_without_reopening() -> void:
 	await wait_physics_frames(2)
 	Input.parse_input_event(helper.key(KEY_F,false))
 	assert_eq(game.finale_ui.mode,"message")
-	Input.parse_input_event(helper.key(KEY_F))
+	# La primera pulsación completa la frase; las siguientes avanzan la conversación.
+	for press in range(12):
+		if game.finale_ui.mode.is_empty(): break
+		Input.parse_input_event(helper.key(KEY_F))
+		await wait_physics_frames(2)
+		Input.parse_input_event(helper.key(KEY_F,false))
+		await wait_physics_frames(1)
 	await wait_physics_frames(3)
-	Input.parse_input_event(helper.key(KEY_F,false))
 	assert_eq(game.finale_ui.mode,"")
 	assert_false(get_tree().paused)
 

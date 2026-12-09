@@ -2,8 +2,11 @@ extends GutTest
 const BINDINGS=preload("res://scripts/ui/input_bindings.gd")
 var game
 var folder: String
+var previous_accumulation: bool
 
 func before_each() -> void:
+	previous_accumulation=Input.use_accumulated_input
+	Input.use_accumulated_input=false
 	folder="user://tests/e13_%s_%s" % [Time.get_ticks_usec(),randi()]
 	game=preload("res://scenes/e09_e10_campaign.tscn").instantiate()
 	game.save_path=folder.path_join("campaign.json")
@@ -19,6 +22,7 @@ func after_each() -> void:
 	for code in [KEY_C,KEY_H,KEY_M,KEY_P,KEY_SPACE,KEY_J]: send_key(code,false)
 	BINDINGS.new(folder.path_join("reset.bindings"))
 	await wait_physics_frames(2)
+	Input.use_accumulated_input=previous_accumulation
 
 func key(code: int, pressed: bool=true) -> InputEventKey:
 	var event:=InputEventKey.new()

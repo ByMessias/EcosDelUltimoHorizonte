@@ -1,0 +1,124 @@
+{
+  "sources": {
+    "S03_ENEMY_01": {
+      "room": "S03",
+      "amount": 2,
+      "kind": "enemy"
+    },
+    "S03_ENEMY_02": {
+      "room": "S03",
+      "amount": 2,
+      "kind": "enemy"
+    },
+    "S05_ENEMY_01": {
+      "room": "S05",
+      "amount": 2,
+      "kind": "enemy"
+    },
+    "S08_GUARDIAN_01": {
+      "room": "S08",
+      "amount": 3,
+      "kind": "enemy"
+    },
+    "S09_DEVORADOR_01": {
+      "room": "S09",
+      "amount": 3,
+      "kind": "enemy"
+    },
+    "S10_DEVORADOR_01": {
+      "room": "S10",
+      "amount": 3,
+      "kind": "enemy"
+    },
+    "S11_GUARDIAN_01": {
+      "room": "S11",
+      "amount": 3,
+      "kind": "enemy"
+    },
+    "S11_DEVORADOR_01": {
+      "room": "S11",
+      "amount": 3,
+      "kind": "enemy"
+    },
+    "S02_CACHE": {
+      "room": "S02",
+      "amount": 4,
+      "kind": "cache",
+      "at": [
+        440,
+        116
+      ]
+    },
+    "S05_CACHE": {
+      "room": "S05",
+      "amount": 4,
+      "kind": "cache",
+      "at": [
+        170,
+        130
+      ]
+    },
+    "S07_CACHE": {
+      "room": "S07",
+      "amount": 4,
+      "kind": "cache",
+      "at": [
+        250,
+        130
+      ]
+    },
+    "S10_CACHE": {
+      "room": "S10",
+      "amount": 4,
+      "kind": "cache",
+      "at": [
+        300,
+        130
+      ]
+    },
+    "S13_CACHE": {
+      "room": "S13",
+      "amount": 4,
+      "kind": "cache",
+      "at": [
+        170,
+        130
+      ]
+    },
+    "S15_CACHE": {
+      "room": "S15",
+      "amount": 4,
+      "kind": "cache",
+      "at": [
+        280,
+        130
+      ]
+    }
+  },
+  "upgrades": {
+    "core": {
+      "name": "Núcleo resonante",
+      "description": "+15 Resonancia máxima por nivel",
+      "costs": [
+        5,
+        9
+      ]
+    },
+    "plate": {
+      "name": "Coraza de viaje",
+      "description": "+10 vida máxima por nivel",
+      "costs": [
+        5,
+        9
+      ]
+    },
+    "edge": {
+      "name": "Filo resonante",
+      "description": "+2 golpe y +3 cargado por nivel",
+      "costs": [
+        5,
+        9
+      ]
+    }
+  }
+}

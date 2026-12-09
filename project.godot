@@ -11,9 +11,13 @@ config_version=5
 [application]
 
 config/name="Ecos del Último Horizonte"
-config/version="0.8.0-rc1"
+config/version="0.9.0-vivo"
 run/main_scene="res://scenes/title_screen.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
+
+[audio]
+
+general/text_to_speech=true
 
 [display]
 

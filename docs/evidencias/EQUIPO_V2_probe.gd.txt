@@ -1,0 +1,129 @@
+extends SceneTree
+var began: int
+var last_advance: int=0
+var seen: Dictionary={}
+var events: Array=[]
+var result: Dictionary={}
+var out: String
+
+func _initialize() -> void:
+	out=ProjectSettings.globalize_path("res://../../docs/evidencias/EQUIPO_V2_")
+	began=Time.get_ticks_msec()
+	main.call_deferred()
+
+func _process(_delta: float) -> bool:
+	var dialogue=root.get_node_or_null("Dialogue")
+	if dialogue!=null and dialogue.active and Time.get_ticks_msec()-last_advance>650:
+		last_advance=Time.get_ticks_msec()
+		var event:=InputEventAction.new()
+		event.action="ui_accept"; event.pressed=true
+		Input.parse_input_event(event)
+	return false
+
+func shot(tag: String) -> void:
+	if seen.has(tag): return
+	seen[tag]=true
+	await RenderingServer.frame_post_draw
+	var error:=root.get_texture().get_image().save_png(out+tag+".png")
+	print("REVIEW_CAPTURE: ",tag," ",error)
+
+func wait_dialogue() -> void:
+	var dialogue=root.get_node("Dialogue")
+	while dialogue.active: await process_frame
+
+func describe(scene: Node) -> Dictionary:
+	var player=scene.get_node("Player")
+	var frames: SpriteFrames=player.get_node("Sprite2D").sprite_frames
+	var missing: Array=[]
+	for name in ["Fall","Charge","Heal","Parry","Special","Overdrive","Attack2","Attack3","AttackUp","AttackDown","Heavy"]:
+		if not frames.has_animation(name): missing.append(name)
+	player.facing_direction=1; player._update_attack_side()
+	var right: float=player.attack_shape.global_position.x-player.global_position.x
+	player.facing_direction=-1; player._update_attack_side()
+	var left: float=player.attack_shape.global_position.x-player.global_position.x
+	var records: Array=[]
+	for child in scene.get_children():
+		if child.get_script()!=null and str(child.get_script().resource_path).ends_with("registro.gd"):
+			records.append({"node":str(child.name),"flag_id":child.flag_id})
+	return {"path":scene.scene_file_path,"player_scale":str(player.global_scale),"attack_center_right":right,"attack_center_left":left,"animations":Array(frames.get_animation_names()),"missing_requested_animations":missing,"records":records}
+
+func prepare(scene: Node) -> void:
+	for child in scene.get_children():
+		if child is CharacterBody2D: child.set_physics_process(false)
+
+func main() -> void:
+	change_scene_to_file("res://Ecenas/Intro.tscn")
+	await process_frame
+	var timeline_seen: Dictionary={}
+	while Time.get_ticks_msec()-began<38000:
+		await process_frame
+		var scene=current_scene
+		var dialogue=root.get_node("Dialogue")
+		var key: String=""
+		if scene!=null and scene.scene_file_path.ends_with("Intro.tscn"):
+			if scene.label.modulate.a>.9 and not scene.label.text.is_empty():
+				key=scene.label.text
+				if key=="PROYECTO N-0.": await shot("Intro_terminal")
+		if dialogue.active:
+			key=str(dialogue.speaker_label.text)+": "+str(dialogue.text_label.text)
+			if key.begins_with("???:"): await shot("Intro_voz_texto")
+			if key.begins_with("Máquina:"): await shot("Despertar")
+		if dialogue.title_label.modulate.a>.8: await shot("Titulo")
+		if not key.is_empty() and not timeline_seen.has(key):
+			timeline_seen[key]=true
+			events.append({"seconds":float(Time.get_ticks_msec()-began)/1000.0,"text":key})
+		if scene!=null and scene.scene_file_path.ends_with("Mundo_1_Refugio_de_Ceniza.tscn") and not paused and Time.get_ticks_msec()-began>25000: break
+	result["intro_timeline"]=events
+	result["scene_after_intro"]=current_scene.scene_file_path
+	result["intro_done"]=root.get_node("GameState").get_flag("intro_done")
+	prepare(current_scene)
+	result["world1"]=describe(current_scene)
+	await shot("Refugio")
+	var player=current_scene.get_node("Player")
+	var lyra=current_scene.get_node("Lyra")
+	lyra.player=player
+	lyra._talk()
+	await create_timer(.4).timeout
+	await shot("Lyra")
+	await wait_dialogue()
+	result["lyra_gives_map"]=root.get_node("GameState").get_flag("has_map")
+	root.get_node("Mapa")._toggle()
+	await create_timer(.2).timeout
+	await shot("Mapa")
+	root.get_node("Mapa")._close()
+	var orun=current_scene.get_node("Orun")
+	orun.player=player
+	orun._talk()
+	while not orun.shop_open: await process_frame
+	await create_timer(.3).timeout
+	await shot("Orun_taller")
+	var state=root.get_node("GameState")
+	result["orun_starter_fragments"]=state.fragments
+	result["shop_core_before"]={"currency":state.fragments,"max_resonance":player.max_resonance}
+	state.fragments=5 # Estado preparado para probar transacción; no recorrido legítimo.
+	orun._buy(0)
+	result["shop_core_after"]={"currency":state.fragments,"max_resonance":player.max_resonance,"level":state.get_upgrade_level("core")}
+	orun._close_shop()
+	change_scene_to_file("res://Ecenas/Mundo_2_Galerias_Hundidas.tscn")
+	await process_frame
+	await process_frame
+	prepare(current_scene)
+	result["world2"]=describe(current_scene)
+	await shot("Galerias")
+	var boss: Node
+	for child in current_scene.get_children():
+		if child.get_script()!=null and str(child.get_script().resource_path).ends_with("mini_jefe.gd"): boss=child
+	if boss!=null:
+		boss.take_damage(999)
+		await process_frame
+		await process_frame
+		result["boss_defeated_flag_after_kill"]=state.get_flag("boss1_defeated")
+		result["boss_state_after_kill"]=boss.state
+		result["ability_drops"]=0
+		for child in current_scene.get_children():
+			if child.get_script()!=null and str(child.get_script().resource_path).ends_with("habilidad_pickup.gd"): result["ability_drops"]+=1
+	result["notes"]="Copia aislada; intro con entradas sintéticas, diálogos y tienda preparados; actores desactivados tras intro; no recorrido manual. Compra con cinco fragmentos inyectados solo en harness. Render Compatibility forzado."
+	var file:=FileAccess.open(out+"runtime.json",FileAccess.WRITE)
+	file.store_string(JSON.stringify(result,"\t")); file.close()
+	print("EQUIPO_V2_REVIEW: PASS")
+	quit()

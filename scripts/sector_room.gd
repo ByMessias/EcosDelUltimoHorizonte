@@ -62,6 +62,8 @@ func _ready() -> void:
 			enemy = preload("res://scripts/stalker.gd").new()
 			enemy.position = point(values)
 		enemy.player = sector.player
+		if sector.has_method("enemy_fragment") and values is Dictionary and values.has("id"):
+			enemy.defeated.connect(sector.enemy_fragment.bind(values.id))
 		add_child(enemy)
 		enemies.append(enemy)
 	if room_id == "S04" and not sector.centinel_defeated():

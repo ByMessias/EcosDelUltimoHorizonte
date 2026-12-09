@@ -45,6 +45,7 @@ func start_new(confirmed: bool = false) -> bool:
 				return false
 	var fresh: Dictionary=STORE.initial()
 	fresh.checkpoint="S01_CP"
+	fresh.missions["INTRO_PENDING"]=true
 	fresh.closure=PROGRESS.empty_closure()
 	var store=STORE.new(path)
 	if not store.write_validated(path+".new.tmp",fresh) or not store.write_validated(path+".new.bak.tmp",fresh):

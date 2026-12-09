@@ -1,0 +1,121 @@
+{
+  "ability_drops": 1,
+  "boss_defeated_flag_after_kill": false,
+  "boss_state_after_kill": 4,
+  "intro_done": true,
+  "intro_timeline": [
+    {
+      "seconds": 9.165,
+      "text": "PROYECTO N-0."
+    },
+    {
+      "seconds": 11.83,
+      "text": "MEMORIA: VACÍA."
+    },
+    {
+      "seconds": 14.29,
+      "text": "???: Eso tendrá que bastar."
+    },
+    {
+      "seconds": 17.72,
+      "text": "Siglos después."
+    },
+    {
+      "seconds": 22.793,
+      "text": "Máquina: RECUERDA."
+    },
+    {
+      "seconds": 23.1,
+      "text": "Nero: No puedo."
+    }
+  ],
+  "lyra_gives_map": true,
+  "notes": "Copia aislada; intro con entradas sintéticas, diálogos y tienda preparados; actores desactivados tras intro; no recorrido manual. Compra con cinco fragmentos inyectados solo en harness. Render Compatibility forzado.",
+  "orun_starter_fragments": 3,
+  "scene_after_intro": "res://Ecenas/Mundo_1_Refugio_de_Ceniza.tscn",
+  "shop_core_after": {
+    "currency": 0,
+    "level": 1,
+    "max_resonance": 125
+  },
+  "shop_core_before": {
+    "currency": 3,
+    "max_resonance": 100
+  },
+  "world1": {
+    "animations": [
+      "Attack",
+      "Crouch",
+      "Damage",
+      "Dash",
+      "Die",
+      "Idle",
+      "Jump",
+      "Run",
+      "Walk"
+    ],
+    "attack_center_left": -94.1787414550781,
+    "attack_center_right": 94.1787414550781,
+    "missing_requested_animations": [
+      "Fall",
+      "Charge",
+      "Heal",
+      "Parry",
+      "Special",
+      "Overdrive",
+      "Attack2",
+      "Attack3",
+      "AttackUp",
+      "AttackDown",
+      "Heavy"
+    ],
+    "path": "res://Ecenas/Mundo_1_Refugio_de_Ceniza.tscn",
+    "player_scale": "(0.55, 0.55)",
+    "records": [
+      {
+        "flag_id": "orun_registro_1",
+        "node": "orun_registro_1"
+      },
+      {
+        "flag_id": "orun_registro_1",
+        "node": "orun_registro_2"
+      }
+    ]
+  },
+  "world2": {
+    "animations": [
+      "Attack",
+      "Crouch",
+      "Damage",
+      "Dash",
+      "Die",
+      "Idle",
+      "Jump",
+      "Run",
+      "Walk"
+    ],
+    "attack_center_left": -94.1787414550781,
+    "attack_center_right": 94.1787414550781,
+    "missing_requested_animations": [
+      "Fall",
+      "Charge",
+      "Heal",
+      "Parry",
+      "Special",
+      "Overdrive",
+      "Attack2",
+      "Attack3",
+      "AttackUp",
+      "AttackDown",
+      "Heavy"
+    ],
+    "path": "res://Ecenas/Mundo_2_Galerias_Hundidas.tscn",
+    "player_scale": "(0.55, 0.55)",
+    "records": [
+      {
+        "flag_id": "orun_registro_1",
+        "node": "orun_registro_3"
+      }
+    ]
+  }
+}

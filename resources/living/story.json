@@ -1,0 +1,69 @@
+{
+  "prologue": [
+    {
+      "speaker": "Terminal",
+      "text": "PROYECTO N-0.\nMEMORIA: VACÍA.",
+      "hold": 4
+    },
+    {
+      "speaker": "???",
+      "text": "Eso tendrá que bastar."
+    },
+    {
+      "speaker": "",
+      "text": "Siglos después.",
+      "hold": 2
+    },
+    {
+      "speaker": "Máquina",
+      "text": "RECUERDA."
+    },
+    {
+      "speaker": "Nero",
+      "text": "No puedo."
+    },
+    {
+      "speaker": "",
+      "text": "ECOS DEL ÚLTIMO HORIZONTE",
+      "hold": 3
+    },
+    {
+      "speaker": "Nero",
+      "text": "Dos años después de aquel despertar, vivo de recoger los recuerdos de estas ruinas. Hoy la red vuelve a encenderse."
+    }
+  ],
+  "conversations": {
+    "ORUN_first": [
+      {
+        "speaker": "Orun",
+        "text": "Ese brazo vuelve a brillar. La red se está despertando contigo."
+      },
+      {
+        "speaker": "Nero",
+        "text": "¿Sabes por qué no recuerdo lo que vino antes?"
+      },
+      {
+        "speaker": "Orun",
+        "text": "Trae el registro sellado de S05. El Centinela de S04 custodia Ruptura: empieza por él."
+      },
+      {
+        "speaker": "Orun",
+        "text": "Recolecta fragmentos al explorar y combatir. En mi taller puedes reforzar el equipo; no necesitas comprar nada para llegar al núcleo."
+      }
+    ],
+    "LYRA_first": [
+      {
+        "speaker": "Lyra",
+        "text": "¿Has visto la luz del Canal? Los caminos que dibujé ayer ya no se comportan igual."
+      },
+      {
+        "speaker": "Nero",
+        "text": "Entonces dime por dónde empezar."
+      },
+      {
+        "speaker": "Lyra",
+        "text": "Cruza el Canal y el Taller. El Centinela espera en S04. Tienes el mapa disponible; yo iré comprobando el trazado."
+      }
+    ]
+  }
+}

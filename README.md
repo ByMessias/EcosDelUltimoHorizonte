@@ -1,10 +1,12 @@
 # Ecos del Último Horizonte
 
-Proyecto Godot 4.7.2. Juego **0.8.0-rc1**, E14 aceptada como base. **E15 preparada para revisión final del equipo**: juego, fuentes exactas, reversión, instrucciones y borrador de distribución. No cambia las mecánicas ni publica una versión final. [Guía E15](docs/E15_ENTREGA.md), [informe](docs/evidencias/E15_INFORME.md) y [rutas/hashes de entrega local](docs/evidencias/E15_paquete.json).
+Proyecto Godot 4.7.2. **0.9.0-vivo**, integración de las aportaciones del equipo: prólogo, conversaciones progresivas, fragmentos y taller, voces del sistema, puertas, animación y parallax. HUD y diálogos reducidos por petición del usuario. [Guía](docs/VIVO_V1_INTEGRACION.md). En validación para revisión humana; E15/RC1 se conservan como entregas anteriores.
 
 ## Probar la entrega actual
 
-Descarga para jugar sin Godot: [Candidato 0.8.0-rc1 para Windows](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.8.0-rc1). Extraer el ZIP completo y conservar EXE y PCK juntos.
+Entrega local actual: `entregas/Ecos-Vivo.exe` junto con `Ecos-Vivo.pck`. `entregas/Probar-Vivo.cmd` abre una campaña de prueba nueva aislada en cada arranque. Para comprobar Continuar entre sesiones, usar el EXE normal con una partida de prueba. El ZIP de 0.9.0-vivo se prepara en entregas/Compartir. No se publica automáticamente.
+
+Descarga pública anterior, RC1: [Candidato 0.8.0-rc1 para Windows](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.8.0-rc1). Extraer el ZIP completo y conservar EXE y PCK juntos.
 
 Esta actualización incorpora la alfa al repositorio público de GitHub por solicitud del usuario. El ZIP jugable se ofrece en Releases; las cachés y los ejecutables sueltos permanecen fuera del historial fuente. Las carpetas `.godot/`, `.tools/` y `entregas/` se generan localmente y no se suben. Para preparar otra máquina, consulta [docs/GITHUB.md](docs/GITHUB.md). Los accesos siguientes corresponden a las exportaciones locales.
 
@@ -43,4 +45,4 @@ E/LT activa Eco; tras obtener H3, mantener conecta Ancla. G/arriba de cruceta al
 - plantillas/TAREA.md y plantillas/BUG.md: fichas para trabajo y revisión.
 - tool_versions.example.json: datos a completar en E01, no configuración ejecutable.
 
-El proyecto conserva V8 y la alfa E12 aceptada como base. E13 aceptada como base para continuar; E14 valida el candidato en el equipo disponible. Banco resonante propuesto y pospuesto por el usuario; no se añade moneda ni tienda. Quedan las tres revisiones humanas de E15 y la decisión de distribución definitiva. No se inventan pruebas físicas de mando ni otro ordenador. Las instrucciones de publicar o contratar servicios no están incluidas en los permisos de trabajo por defecto.
+El proyecto conserva V8 y la alfa E12 aceptada como base. E13 aceptada como base para continuar; E14 valida el candidato en el equipo disponible. VIVO-V1 sustituye el aplazamiento del banco: incorpora fragmentos y tres mejoras opcionales, dos niveles cada una. Quedan las tres revisiones humanas de E15 y la decisión de distribución definitiva. No se inventan pruebas físicas de mando ni otro ordenador. Las instrucciones de publicar o contratar servicios no están incluidas en los permisos de trabajo por defecto.

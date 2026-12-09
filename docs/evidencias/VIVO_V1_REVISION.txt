@@ -1,0 +1,20 @@
+VIVO-V1 — 0.9.0-vivo — REVISIÓN HUMANA PENDIENTE
+Equipo: Madelin Paulino, Jesús Taveras y Oliver Nuñez.
+Persona / fecha / dispositivo:
+
+1. Nueva campaña: prólogo, despertar, omisión y objetivo inicial.
+2. Salir durante el prólogo y Continuar; terminarlo y Continuar sin repetir.
+3. Conversación: completar texto, avanzar, cerrar y volver; taller con Tab/Vista.
+4. Voces: timbre, pronunciación, volumen y desactivación; subtítulos siempre.
+5. Fragmentos: recoger de exploración y enemigos, cargar sin duplicar.
+6. Taller de Orun: costes, saldo, niveles, muerte y carga.
+7. Enemigos: anticipación, ataque y recuperación; efectos reducidos.
+8. Puertas: destino y bloqueo claros; S12→S13 continúa operativo.
+9. Fondo: profundidad al avanzar y comodidad con movimiento reducido.
+10. Interfaz minimalista: barras pequeñas, avisos contextuales, diálogo legible.
+11. Campaña y finales, con y sin compras.
+
+Incidencia: versión / sala / pasos / esperado / observado / frecuencia:
+Resultado: pendiente / requiere cambios / aceptado:
+Mando físico y otro equipo: pendientes si no están disponibles.
+No hay aceptación final registrada por Codex.

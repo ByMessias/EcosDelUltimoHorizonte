@@ -6,6 +6,8 @@ Revisión documental E00 del 2026-10-24: propuesta conservada, sin aprobación h
 
 ## Producto
 
+Ampliación autorizada 2026-12-09 (VIVO-V1): el usuario solicita incorporar prólogo/despertar, conversaciones progresivas, fragmentos para mejoras, voces opcionales, presentación de enemigos/puertas y parallax. Sustituye la decisión anterior de posponer el banco únicamente en lo descrito en [VIVO_V1_INTEGRACION.md](VIVO_V1_INTEGRACION.md): tres mejoras opcionales, dos niveles, sin puertas o finales de pago. Las exclusiones de movimientos/regiones se mantienen. Los apartados originales siguientes son la base histórica; las cantidades y reglas ampliadas se consultan en esa guía y sus recursos de datos.
+
 Juego individual para Windows de 64 bits, de 18 salas y 3 sectores. Duración objetivo de primera partida: 60 a 90 minutos, ajustable tras observar jugadores. Teclado y mando, una campaña guardada, idioma español. Objetivo de presentación: pixel art sencillo y consistente, sin pretender reproducir en sprites de 32 píxeles toda la textura de las ilustraciones conceptuales.
 
 Motor candidato Godot 4.7.2 estándar, GDScript y Compatibility. E01 debe fijar versiones definitivas después de comprobar la cadena de herramientas. Diseño base 320 × 180 con escalado entero y controles legibles; los menús pueden utilizar una capa de mayor resolución si la lectura lo exige y se documenta.

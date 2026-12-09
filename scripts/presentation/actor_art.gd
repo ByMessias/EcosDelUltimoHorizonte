@@ -190,6 +190,18 @@ func pose() -> Dictionary:
 			tilt = -0.07 * maxf(0, 1 - elapsed / 0.13) * strength
 		"recover":
 			tilt = 0.035 * maxf(0, 1 - elapsed * 4) * strength
+	if role in ["acechador","guardian","devorador"] and animation in ["telegraph","attack","recover"]:
+		var phase: float=enemy_phase()
+		if role=="acechador":
+			stretch*=Vector2(1.08,0.87) if animation=="telegraph" else Vector2(1.10,0.94)
+			stretch=Vector2.ONE.lerp(stretch,strength)
+			tilt=(-.12*phase if animation=="telegraph" else .15*(1-phase))*strength
+		elif role=="guardian":
+			offset.x=actor.facing*(-2*phase if animation=="telegraph" else 3*sin(phase*PI))*strength
+			tilt=(-.08 if animation=="telegraph" else .10*sin(phase*PI))*strength
+		else:
+			offset.y=-sin(phase*PI)*1.5*strength
+			stretch=Vector2(1,1+sin(clock*10)*.025*strength) if animation=="attack" else stretch
 	if landing_left > 0 and animation not in ["dash", "attack", "attack2", "hurt", "die"]:
 		stretch *= Vector2(1 + landing_left * 0.32 * strength, 1 - landing_left * 0.42 * strength)
 	return {"offset": offset, "stretch": stretch, "tilt": tilt}
@@ -225,7 +237,21 @@ func frame_info() -> Vector2i:
 		"heal", "pulse":
 			row_name = "idle"
 			frame = 0
+	if role in ["acechador","guardian","devorador"]:
+		var phase: float=enemy_phase()
+		if animation=="telegraph": frame=mini(2,int(phase*3))
+		elif animation=="attack": frame=clampi(2+int(phase*4),2,5)
+		elif animation=="recover": frame=clampi(6+int(phase*2),6,7)
 	return Vector2i(frame,int(definition.rows.get(row_name,0)))
+
+func enemy_phase() -> float:
+	if role=="acechador":
+		if animation=="telegraph": return clampf(1-actor.time_left/actor.settings.telegraph,0,1)
+		if animation=="recover": return clampf(1-actor.time_left/actor.settings.recovery,0,1)
+		return clampf(elapsed/.4,0,1)
+	if animation=="telegraph": return clampf(1-actor.remaining/actor.settings.windup,0,1)
+	if animation=="attack": return clampf(1-actor.remaining/actor.attack_duration(),0,1)
+	return clampf(elapsed/.45,0,1)
 
 func _draw() -> void:
 	if texture == null:

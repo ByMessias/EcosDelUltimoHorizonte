@@ -1,0 +1,15 @@
+extends SceneTree
+func _initialize() -> void: run.call_deferred()
+func run() -> void:
+	root.get_node("GameState").set_flag("intro_done")
+	change_scene_to_file("res://Ecenas/Mundo_1_Refugio_de_Ceniza.tscn")
+	await process_frame
+	await process_frame
+	var event:=InputEventKey.new()
+	event.physical_keycode=KEY_Q
+	event.pressed=true
+	var data: Dictionary={"q_dash":InputMap.event_is_action(event,"dash"),"q_echo":InputMap.event_is_action(event,"echo"),"echo_platform_collision":current_scene.get_node("EcoPlataforma").collision!=null,"echo_door_collision":current_scene.get_node("EcoPuerta").collision!=null,"echo_door_inverted":current_scene.get_node("EcoPuerta").inverted}
+	var file:=FileAccess.open("res://../../docs/evidencias/EQUIPO_V2_bindings.json",FileAccess.WRITE)
+	file.store_string(JSON.stringify(data,"\t")); file.close()
+	print("BINDINGS_REVIEW: ",data)
+	quit()

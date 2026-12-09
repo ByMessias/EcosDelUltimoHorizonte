@@ -4,6 +4,8 @@ Equipo de Ecos del Último Horizonte: Madelin Paulino, Jesús Taveras y Oliver N
 
 Integración, adaptación, herramientas y comprobaciones asistidas: Codex. El equipo conserva la responsabilidad de revisión y aceptación.
 
+VIVO-V1 (2026-12-09): prólogo y presentación adaptados del trabajo del equipo, narrativa conectada con V8 y nuevas herramientas de economía/presentación. Capas originales: resources/living/parallax_manifest.json. Señal de cápsula: síntesis original, assets/audio/living/PROCEDENCIA.md. Voces: TTS del sistema, sin doblaje humano ni redistribución de voces. Los nombres confirmados también figuran en la pantalla de créditos de 0.9.0-vivo.
+
 Motor: Godot Engine 4.7.2, licencia MIT. Las licencias y avisos de terceros se extrajeron del ejecutable del motor fijado y se conservan íntegros en [LICENCIAS_GODOT.json](LICENCIAS_GODOT.json). No se modificó la versión del motor.
 
 Pruebas de desarrollo: GUT 9.7.1, MIT; texto del addon en `addons/gut/LICENSE.md`. No se necesita GUT para ejecutar el juego exportado.

@@ -24,15 +24,16 @@ func test_room_hints_fit_inside_hud_and_do_not_repeat_diary() -> void:
 		assert_lte(prompt.get_line_count(),2,"Pista completa en dos líneas: "+id)
 		assert_lte(prompt.text.to_lower().count("diario"),1,"Una sola ayuda del diario: "+id)
 
-func test_escape_closes_both_dialogue_systems_after_pause_is_rebound() -> void:
+func test_escape_closes_compact_dialogue_and_archives_after_pause_is_rebound() -> void:
 	var key:=InputEventKey.new(); key.physical_keycode=KEY_P; key.pressed=true
 	assert_true(game.game_menu.bindings.rebind("pause_echo",key))
 	var escape:=InputEventKey.new(); escape.physical_keycode=KEY_ESCAPE; escape.keycode=KEY_ESCAPE; escape.pressed=true
 	game.overlay.show_text("Ancla obtenida. Texto de prueba.")
-	game.overlay._unhandled_input(escape)
+	assert_true(game.finale_ui.compact_box.visible)
+	game.finale_ui._input(escape)
 	assert_false(game.dialogue_open)
 	assert_false(get_tree().paused)
 	game.finale_ui.message("Archivo N-0","Texto de prueba.")
-	game.finale_ui._unhandled_input(escape)
+	game.finale_ui._input(escape)
 	assert_eq(game.finale_ui.mode,"")
 	assert_false(get_tree().paused)

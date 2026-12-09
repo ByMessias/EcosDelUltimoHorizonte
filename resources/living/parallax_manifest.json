@@ -1,0 +1,66 @@
+{
+  "source": "ecos-prueba-1/Assets/World/Fondos_Parallax_8_Mundos/capas",
+  "method": "copias byte a byte; sin regeneración ni recorte",
+  "layers": [
+    {
+      "source": "Mundo_01_Refugio_de_Ceniza/01_Cielo_Base.png",
+      "file": "assets/game/parallax/refugio_0.png",
+      "sha256": "a179feb63e36a5d1de584a48df9777e4615c697c96f3fef25a09536456aea45f"
+    },
+    {
+      "source": "Mundo_01_Refugio_de_Ceniza/02_Capa_Lejana.png",
+      "file": "assets/game/parallax/refugio_1.png",
+      "sha256": "e239ec3cfe6851083bef220ecffb69b21dcd1a548d4d2baad28799bea50691c3"
+    },
+    {
+      "source": "Mundo_01_Refugio_de_Ceniza/03_Capa_Media.png",
+      "file": "assets/game/parallax/refugio_2.png",
+      "sha256": "99f9b6ceb9cb3800321543e3894865de5767b0efb82ebeb9a2de812693664291"
+    },
+    {
+      "source": "Mundo_01_Refugio_de_Ceniza/04_Capa_Cercana.png",
+      "file": "assets/game/parallax/refugio_3.png",
+      "sha256": "20fcf6f88cbeed286584b7d153bd1a4ed8c121320075c9e873beabe205280d86"
+    },
+    {
+      "source": "Mundo_02_Galerias_Hundidas/01_Atmosfera_Subterranea.png",
+      "file": "assets/game/parallax/galerias_0.png",
+      "sha256": "ecc810e60de9bf0a5e098af245abf905589b9644d26d0124f49fc074063aeb12"
+    },
+    {
+      "source": "Mundo_02_Galerias_Hundidas/02_Capa_Lejana.png",
+      "file": "assets/game/parallax/galerias_1.png",
+      "sha256": "718dd50500f7e428f5acd433be290ff09756f41cc395574c5177185a4d9c15aa"
+    },
+    {
+      "source": "Mundo_02_Galerias_Hundidas/03_Capa_Media.png",
+      "file": "assets/game/parallax/galerias_2.png",
+      "sha256": "e1115c81669f4857d54e002ab91af89599f458fe0aafdf56d89c1dbaf73dd19a"
+    },
+    {
+      "source": "Mundo_02_Galerias_Hundidas/04_Capa_Cercana.png",
+      "file": "assets/game/parallax/galerias_3.png",
+      "sha256": "70381be3abd389ae37cf49e63c784cb45bb97d98dcb1aae983d467559bc8df3e"
+    },
+    {
+      "source": "Mundo_07_Ciudad_Original/01_Cielo_Base.png",
+      "file": "assets/game/parallax/asteria_0.png",
+      "sha256": "c56eeae608e7319c57686f1b606e359ebbb475e4689875fd991b42bb57596d7d"
+    },
+    {
+      "source": "Mundo_07_Ciudad_Original/02_Capa_Lejana.png",
+      "file": "assets/game/parallax/asteria_1.png",
+      "sha256": "76add3dbdd5944d25084c45bffc8ea6b2e219e9fabf9aa10704f1c5f415d3284"
+    },
+    {
+      "source": "Mundo_07_Ciudad_Original/03_Capa_Media.png",
+      "file": "assets/game/parallax/asteria_2.png",
+      "sha256": "bae46e2cbfdf1794fbfe3fbb07be5fa17db2ae8f7168ba1255f290261347a3cf"
+    },
+    {
+      "source": "Mundo_07_Ciudad_Original/04_Capa_Cercana.png",
+      "file": "assets/game/parallax/asteria_3.png",
+      "sha256": "59cc1050fd5e7147b9eb14993f537cb77792b7931fc3cef5d9255a451553b493"
+    }
+  ]
+}

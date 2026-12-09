@@ -7,6 +7,7 @@ var tiles: Texture2D
 var textures: Dictionary = {}
 var clock: float = 0.0
 var motion = preload("res://resources/motion_settings.tres")
+var parallax=preload("res://scripts/living/parallax_backdrop.gd").new()
 
 func _ready() -> void:
 	name = "RoomArt"
@@ -14,6 +15,7 @@ func _ready() -> void:
 	var number := int(room.room_id.substr(1))
 	family = "refugio" if number<=6 else ("galerias" if number<=12 else "asteria")
 	background = load("res://assets/game/%s_background.png" % family)
+	parallax.configure(family)
 	tiles = load("res://assets/game/%s_tiles.png" % family)
 	for id in ["caseta","capsula_abierta","escombros","columna","barril","banco_de_trabajo","puerta_cerrada","arco","tuberia","cajas","mecanismo_presente","puerta_presente","orun","lyra","veya","mara"]:
 		textures[id] = load("res://assets/game/%s.png" % id)
@@ -42,8 +44,7 @@ func _draw() -> void:
 	draw_rect(Rect2(0,-120,data.width,400),Color("#16212a"))
 	var camera = room.sector.player.get_node("Camera2D")
 	var cx: float = camera.get_screen_center_position().x
-	var drift := clampf((float(data.width)/2-cx)*0.12,-100,100)
-	draw_texture_rect(background,Rect2(cx-320+drift,-140,640,360),false,Color(0.38,0.52,0.60) if family=="asteria" else Color(0.68,0.72,0.77))
+	parallax.draw(self,cx,float(data.width)/2,motion.reduced_motion)
 	# Arquitectura de profundidad: piezas sin colisión con contraste reducido.
 	for x in range(100,int(data.width)-30,160):
 		prop("columna",Vector2(x,144),86,Color(0.45,0.53,0.57,0.65))
@@ -107,11 +108,28 @@ func _draw() -> void:
 					prop("mecanismo_presente",at,24,Color(0.8,0.65,0.85))
 				draw_string(ThemeDB.fallback_font,at+Vector2(-17,-29),"PRUEBA",HORIZONTAL_ALIGNMENT_LEFT,-1,7,Color("#edc9ef"))
 			_:
-				prop("puerta_presente" if family!="refugio" else "puerta_cerrada",at,34)
-				draw_rect(Rect2(at+Vector2(-2,-29),Vector2(4,2)),Color("#c6c7b4"))
+				if target.kind in ["door","map_shortcut_return","shortcut_return"]:
+					draw_door(target,at)
+				else:
+					prop("puerta_presente" if family!="refugio" else "puerta_cerrada",at,34)
+					draw_rect(Rect2(at+Vector2(-2,-29),Vector2(4,2)),Color("#c6c7b4"))
 		# El nombre del NPC y la dirección se muestran solo cerca del actor.
-		if room.sector.nearest_point().get("id","")==target.id:
+		if room.sector.nearest_point().get("id","")==target.id and target.kind not in ["door","map_shortcut_return","shortcut_return"]:
 			draw_string(ThemeDB.fallback_font,at+Vector2(-14,-39),target.get("world_label",target.label),HORIZONTAL_ALIGNMENT_LEFT,-1,7,Color("#e2ded0"))
+
+func draw_door(target: Dictionary, at: Vector2) -> void:
+	var unlocked: bool=not target.has("requires") or room.sector.permitted(target.requires)
+	if target.has("link_id"): unlocked=target.link_id in room.sector.progress.data.shortcuts
+	var color:=Color("#8ae0ce") if unlocked else Color("#d6a071")
+	prop("arco",at,49,Color(.8,.85,.9))
+	prop("puerta_presente" if unlocked else "puerta_cerrada",at,37)
+	var near: bool=room.sector.player.position.distance_to(at)<42
+	var glow: float=.35 if motion.reduced_motion else .32+.1*sin(clock*2)
+	draw_rect(Rect2(at+Vector2(-9,-33),Vector2(18,32)),Color(color.r,color.g,color.b,glow if near else .12))
+	draw_line(at+Vector2(-10,-1),at+Vector2(10,-1),color,2)
+	if near:
+		var name: String=room.sector.rooms.get(target.get("to",""),{}).get("name",target.label)
+		draw_string(ThemeDB.fallback_font,at+Vector2(-23,-52),name,HORIZONTAL_ALIGNMENT_LEFT,-1,7,color)
 
 func terrain(box: Rect2) -> void:
 	draw_rect(box,Color("#302a27"))

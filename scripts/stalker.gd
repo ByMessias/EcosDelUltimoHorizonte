@@ -1,4 +1,5 @@
 extends CharacterBody2D
+signal defeated(at: Vector2)
 
 enum State { IDLE, TELEGRAPH, LEAP, RECOVER, DEAD }
 @export var settings: StalkerSettings = preload("res://resources/stalker_settings.tres")
@@ -81,6 +82,7 @@ func receive_hit(amount: float, interrupt: bool) -> bool:
 	if health <= 0:
 		state = State.DEAD
 		collision_layer = 0
+		defeated.emit(global_position)
 		if has_node("Presentation"):
 			$Presentation.spawn_death()
 		queue_free()

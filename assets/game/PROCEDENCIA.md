@@ -1,5 +1,7 @@
 # Procedencia — recursos de presentación V02
 
+Actualización VIVO-V1, 2026-12-09: doce capas de parallax originales del mismo paquete del equipo, copiadas byte a byte. Origen relativo, destino y SHA256 en resources/living/parallax_manifest.json. Se usan las familias Refugio, Galerías y Ciudad Original (para Asteria); no equivalen a nuevas regiones. Se conservan sus alturas originales y una escala de anchura común. No se regeneran imágenes ni se modifican los originales. El registro histórico se conserva a continuación.
+
 Fecha: 2026-10-25. Versiones normalizadas derivadas del paquete del equipo ecos-prueba-1. No se alteraron las fuentes de esa carpeta. El manifiesto resources/team_art_manifest.json registra 25 entradas de origen y sus SHA-256. Autoría/licencia de los recursos entregados por el equipo: pendiente de documentar por sus autores antes de distribución pública.
 
 La normalización y el empaquetado se realizan con tools/build_team_art.gd y Godot 4.7.2: extracción de celdas, ajuste de escala y pivote de pies, recorte transparente, creación de atlas y reducción de fondos. No se trasladan scripts de movimiento ni combate del prototipo. No es una regeneración creativa de los fotogramas.

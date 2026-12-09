@@ -1,4 +1,5 @@
 extends CharacterBody2D
+signal defeated(at: Vector2)
 ## Movimiento seguro, visibilidad y daño comunes; el arquetipo elige el ataque.
 enum State { APPROACH, TELEGRAPH, ATTACK, RECOVER, DEAD }
 @export var settings: Resource
@@ -124,6 +125,7 @@ func receive_hit(amount: float, interrupt: bool) -> bool:
 		state = State.DEAD
 		collision_layer = 0
 		$Presentation.spawn_death()
+		defeated.emit(global_position)
 		queue_free()
 	elif interrupt:
 		recover()

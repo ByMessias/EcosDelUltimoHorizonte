@@ -1,0 +1,7 @@
+{
+  "echo_door_collision": false,
+  "echo_door_inverted": false,
+  "echo_platform_collision": true,
+  "q_dash": true,
+  "q_echo": false
+}

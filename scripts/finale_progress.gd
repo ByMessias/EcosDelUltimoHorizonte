@@ -65,6 +65,7 @@ func choose(id: String) -> bool:
 func return_to_s16() -> bool:
 	if data.closure.snapshot.is_empty(): return false
 	var candidate: Dictionary = data.closure.snapshot.duplicate(true)
+	preload("res://scripts/living/economy.gd").preserve(data,candidate)
 	candidate.closure=empty_closure()
 	candidate.closure.seen=data.closure.seen.duplicate()
 	candidate.closure.snapshot=data.closure.snapshot.duplicate(true)

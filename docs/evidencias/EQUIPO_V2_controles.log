@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ERROR: EcoObjeto necesita un CollisionShape2D como hijo.
+   at: push_error (core/variant/variant_utility.cpp:1023)
+   GDScript backtrace (most recent call first):
+       [0] _ready (res://Scripts/eco_objeto.gd:26)
+BINDINGS_REVIEW: { "q_dash": true, "q_echo": false, "echo_platform_collision": true, "echo_door_collision": false, "echo_door_inverted": false }
