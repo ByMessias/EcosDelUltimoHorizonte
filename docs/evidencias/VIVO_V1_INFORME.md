@@ -1,6 +1,6 @@
 # VIVO-V1 · Integración y HUD minimalista
 
-2026-12-09. Versión 0.9.0-vivo preparada para revisión humana. Fuente exacta del ejecutable: `e202c1e0d10e69596ce5fb8ec723ca55ffa7c360`. Las evidencias se registran en un commit posterior sin cambiar el juego. No se publica una Release nueva ni se aprueba E15 en nombre de los tres integrantes.
+2026-12-09. Versión 0.9.0-vivo preparada para revisión humana. Fuente exacta del ejecutable: `e202c1e0d10e69596ce5fb8ec723ca55ffa7c360`. Las evidencias se registran en un commit posterior sin cambiar el juego. Al cerrar la implementación no se publicó una Release nueva ni se aprobó E15 en nombre de los tres integrantes. La publicación autorizada posterior se registra al final.
 
 ## Resultado y alcance
 
@@ -63,3 +63,7 @@ Ejecutable: entregas/Ecos-Vivo.exe con Ecos-Vivo.pck. ZIP: entregas/Compartir/Ec
 4. Mirar barras, objetivo y avisos en movimiento; alternar F8/opciones de efectos reducidos. Escuchar voces, cambiar volumen y desactivarlas. Comparar anticipación/ataque y lectura de las puertas.
 
 No se identificaron críticas o altas en los casos finales ejecutados. Pendientes reales: valoración humana de tamaño/contraste, ritmo y voz sintética, equilibrio de mejoras, detalles visuales previos por concretar, mando físico y segundo ordenador no disponibles, permisos/funciones individuales del arte del equipo. La sonda confirma síntesis activa, no calidad actoral ni escucha humana certificada. Usar VIVO_V1_REVISION.txt. No se declara revisión final del equipo ni juego terminado automáticamente.
+
+## Publicación posterior autorizada
+
+2026-12-09: el usuario solicita subir los cambios a GitHub. Código, documentación y evidencias subidos a main; ZIP probado adjunto a la Release preliminar v0.9.0-vivo. La etiqueta fija la fuente e202c1e; el digest del adjunto coincide con VIVO_V1_release.json. Detalle público en VIVO_V1_GITHUB.json. No cambia el juego ni la revisión humana pendiente.

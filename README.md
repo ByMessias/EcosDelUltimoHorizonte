@@ -4,6 +4,8 @@ Proyecto Godot 4.7.2. **0.9.0-vivo**, integración de las aportaciones del equip
 
 ## Probar la entrega actual
 
+[**Descargar 0.9.0-vivo para Windows, sin Godot**](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/download/v0.9.0-vivo/Ecos-del-Ultimo-Horizonte-0.9.0-Vivo-Windows.zip). Extraer toda la carpeta y conservar EXE/PCK juntos.
+
 - `entregas/Ecos-Vivo.exe` con `Ecos-Vivo.pck`: versión local 0.9.0-vivo, compatible con la campaña anterior.
 - `entregas/Probar-Vivo.cmd`: perfil nuevo aislado en cada arranque, útil para ver el prólogo sin reemplazar la campaña normal.
 - [ZIP Windows local](entregas/Compartir/Ecos-del-Ultimo-Horizonte-0.9.0-Vivo-Windows.zip): extraer toda la carpeta y conservar EXE/PCK juntos.
@@ -16,7 +18,7 @@ F/Y o Enter/A completa y avanza conversaciones; Esc cierra. Durante una conversa
 
 A/D: mover; Espacio: saltar; Mayús: esquivar; clic: atacar/cargar; E/LT: Eco/Ancla; F/Y: interactuar; Q/RB: curar; G/↑: modo Ancla; Tab/Vista: mapa; J/↓: diario; C: cargar checkpoint. Controles reasignables desde el menú. Los requisitos de progreso se mantienen; las compras no son obligatorias.
 
-Descarga pública anterior: [RC1 0.8.0](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.8.0-rc1). La integración 0.9.0 se entrega localmente; no se crea una publicación externa automáticamente. E15 y sus paquetes anteriores se conservan. Fuentes actuales en el repositorio de trabajo; cachés, perfiles y binarios permanecen fuera del historial Git. [Configuración y reconstrucción](docs/GITHUB.md).
+Descarga pública anterior: [RC1 0.8.0](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.8.0-rc1). La integración 0.9.0 está publicada como [Release preliminar](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.9.0-vivo) por petición expresa del usuario. E15 y sus paquetes anteriores se conservan. Fuentes actuales en el repositorio de trabajo; cachés, perfiles y binarios permanecen fuera del historial Git. [Configuración y reconstrucción](docs/GITHUB.md).
 
 ## Uso inicial del paquete (referencia histórica)
 

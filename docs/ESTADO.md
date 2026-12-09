@@ -50,7 +50,7 @@ Git local main con remoto origin público por instrucción expresa del usuario. 
 
 ## Última entrega
 
-Entrega actual local: 0.9.0-vivo, fuente e202c1e0d10e69596ce5fb8ec723ca55ffa7c360. Prólogo/despertar por campaña con omisión y recuperación, diálogos progresivos y compactos, HUD minimalista, fragmentos únicos y taller opcional, presentación de enemigos/puertas, voces españolas del sistema y cuatro capas de parallax por familia. 154/154 pruebas, 1.783 aserciones, seis de auditoría, recorrido físico completo y tres finales, cinco comprobaciones nativas y ZIP extraído nativo/gráfico correctos. Dieciocho casos de rendimiento del ejecutable final; modo limitado con media de 60 FPS en este equipo. Detalle y límites en docs/evidencias/VIVO_V1_INFORME.md. ZIP local y hashes en VIVO_V1_release.json. Versiones anteriores conservadas; no se publica una nueva Release automáticamente. Revisión humana de interfaz/voz/ritmo/dificultad, mando y segundo equipo pendientes.
+Entrega actual publicada: 0.9.0-vivo, fuente e202c1e0d10e69596ce5fb8ec723ca55ffa7c360. Prólogo/despertar por campaña con omisión y recuperación, diálogos progresivos y compactos, HUD minimalista, fragmentos únicos y taller opcional, presentación de enemigos/puertas, voces españolas del sistema y cuatro capas de parallax por familia. 154/154 pruebas, 1.783 aserciones, seis de auditoría, recorrido físico completo y tres finales, cinco comprobaciones nativas y ZIP extraído nativo/gráfico correctos. Dieciocho casos de rendimiento del ejecutable final; modo limitado con media de 60 FPS en este equipo. Detalle y límites en docs/evidencias/VIVO_V1_INFORME.md. ZIP local y hashes en VIVO_V1_release.json. Versiones anteriores conservadas. Release preliminar v0.9.0-vivo publicada por petición expresa del usuario; ZIP y etiqueta verificados. Revisión humana de interfaz/voz/ritmo/dificultad, mando y segundo equipo pendientes.
 
 ## Decisiones y recortes
 
@@ -103,3 +103,5 @@ Entrega anterior: E01 revisión 1; consultar docs/evidencias/E01_INFORME.md y to
 
 
 2026-12-06 — Usuario: «Continua con la siguiente etapa», después de 0.7.1. Aceptación operativa de E13 y autorización de E14. Confirma «Por ahora, solo este equipo»: segundo ordenador y mando físico no disponibles. Se prepara 0.8.0-rc1 desde un commit exacto, copia sin caché y plantillas fijadas; se miden escenas gráficas reales. El banco sigue pospuesto. No se inicia E15 ni se inventan resultados de otros dispositivos.
+
+2026-12-09 — Usuario: «subes los cambios realizados a github». Autoriza subir los commits pendientes y el ZIP probado de 0.9.0-vivo al repositorio público existente. main incluye informes; la etiqueta v0.9.0-vivo fija e202c1e, fuente del ejecutable. Digest SHA256 y tamaño del adjunto público coinciden. Se mantienen revisiones humanas pendientes; publicar no constituye aceptación final. Evidencia: docs/evidencias/VIVO_V1_GITHUB.json.

@@ -21,7 +21,10 @@
     "sha256": "f46462dd437a33af423c1a0d30f25ec0d101875e42950ff75f11a6e8f6965662"
   },
   "extracted_game": ".tools/living_package_e202c1e0d10e/extraido/Ecos-del-Ultimo-Horizonte",
-  "published": false,
+  "published": true,
   "zip_native": "PASS",
-  "zip_graphical": "PASS"
+  "zip_graphical": "PASS",
+  "release_url": "https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.9.0-vivo",
+  "download_url": "https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/download/v0.9.0-vivo/Ecos-del-Ultimo-Horizonte-0.9.0-Vivo-Windows.zip",
+  "github_asset_digest_verified": true
 }

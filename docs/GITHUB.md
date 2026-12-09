@@ -1,6 +1,6 @@
 # Proyecto fuente en GitHub
 
-Destino autorizado: repositorio público `ByMessias/EcosDelUltimoHorizonte`. Versión local del juego: 0.9.0-vivo, integración posterior a E15 para revisión humana. La Release pública conservada es 0.8.0-rc1. Se suben escenas, scripts, recursos gráficos y sonoros, datos, GUT con su licencia, pruebas, herramientas y documentación de diseño/verificación.
+Destino autorizado: repositorio público `ByMessias/EcosDelUltimoHorizonte`. Versión local del juego: 0.9.0-vivo, integración posterior a E15 para revisión humana. La Release pública actual es 0.9.0-vivo; RC1 se conserva como entrega anterior. Se suben escenas, scripts, recursos gráficos y sonoros, datos, GUT con su licencia, pruebas, herramientas y documentación de diseño/verificación.
 
 ## Abrir el proyecto en otra máquina
 
@@ -45,3 +45,7 @@ Se conservan la Release pública RC1 y su etiqueta exacta. E15 prepara localment
 ## Integración local VIVO-V1 · 2026-12-09
 
 Fuente exacta del ejecutable 0.9.0-vivo: e202c1e0d10e69596ce5fb8ec723ca55ffa7c360. Prólogo, economía opcional, voces, parallax y HUD minimalista integrados por encargo. Los informes se registran después sin cambiar el juego. ZIP local, no publicado automáticamente; detalle en [VIVO_V1_INTEGRACION.md](VIVO_V1_INTEGRACION.md) e [informe](evidencias/VIVO_V1_INFORME.md). Para reproducir RC1, usar su etiqueta y sus instrucciones históricas; los comandos actuales de esta página verifican VIVO-V1.
+
+## Publicación autorizada · 2026-12-09
+
+El usuario solicita subir los cambios a GitHub. Se actualiza main y se publica [0.9.0-vivo](https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.9.0-vivo), con el ZIP Windows como adjunto. La etiqueta apunta a e202c1e, fuente exacta del ejecutable; main añade informes posteriores sin cambiar el juego. ZIP de 57.316.880 bytes, digest verificado contra el local. Repositorio público, sin cachés, perfiles o credenciales. Esta autorización sustituye la reserva de publicación automática de los apartados históricos anteriores. Revisión humana del juego pendiente.

@@ -1,0 +1,14 @@
+{
+  "date": "2026-12-09",
+  "repository": "https://github.com/ByMessias/EcosDelUltimoHorizonte",
+  "visibility": "public",
+  "release": "https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/tag/v0.9.0-vivo",
+  "download": "https://github.com/ByMessias/EcosDelUltimoHorizonte/releases/download/v0.9.0-vivo/Ecos-del-Ultimo-Horizonte-0.9.0-Vivo-Windows.zip",
+  "tag": "v0.9.0-vivo",
+  "source_commit": "e202c1e0d10e69596ce5fb8ec723ca55ffa7c360",
+  "bytes": 57316880,
+  "sha256": "f46462dd437a33af423c1a0d30f25ec0d101875e42950ff75f11a6e8f6965662",
+  "asset_id": 855716975,
+  "verification": "PASS",
+  "prerelease": true
+}
