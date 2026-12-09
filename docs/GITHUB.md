@@ -1,6 +1,6 @@
 # Proyecto fuente en GitHub
 
-Destino autorizado: repositorio público `ByMessias/EcosDelUltimoHorizonte`. Versión del juego: 0.8.0-rc1, con E13 aceptada como base y E14 pendiente de revisión humana. Se suben escenas, scripts, recursos gráficos y sonoros, datos, GUT con su licencia, pruebas, herramientas y documentación de diseño/verificación.
+Destino autorizado: repositorio público `ByMessias/EcosDelUltimoHorizonte`. Versión del juego: 0.8.0-rc1, con E14 aceptada como base y E15 preparada para revisión final del equipo. Se suben escenas, scripts, recursos gráficos y sonoros, datos, GUT con su licencia, pruebas, herramientas y documentación de diseño/verificación.
 
 ## Abrir el proyecto en otra máquina
 
@@ -37,3 +37,7 @@ Descarga jugable actual: https://github.com/ByMessias/EcosDelUltimoHorizonte/rel
 La publicación fija finales de línea LF para que una clonación en Windows conserve las huellas del catálogo. Se normaliza texto y el espacio final de dos scripts sin modificar su comportamiento; se actualiza el sello y se comprueba contra los blobs preparados de Git.
 
 Actualización E13: candidata 0.7.1-qa para repetir los problemas reportados. Descarga pública en el mismo repositorio y Release preliminar; no se anuncia una beta final ni se marca E13 aprobada.
+
+## Entrega E15 local · 2026-12-08
+
+Se conservan la Release pública RC1 y su etiqueta exacta. E15 prepara localmente el juego con créditos externos actualizados, fuentes, reversión y borrador de distribución; no crea otra Release ni página externa automáticamente. Archivo de rutas y hashes: [evidencias/E15_paquete.json](evidencias/E15_paquete.json). Los nombres confirmados son Madelin Paulino, Jesús Taveras y Oliver Nuñez; las tres revisiones humanas y procedencia de recursos siguen pendientes.

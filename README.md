@@ -1,6 +1,6 @@
 # Ecos del Último Horizonte
 
-Proyecto Godot 4.7.2. Candidato **0.8.0-rc1** de E14 para revisión, sobre la campaña 0.7.1 aceptada como base. Se valida reconstrucción limpia, pruebas críticas y rendimiento; E15 no iniciada. Guía: [docs/E14_CANDIDATO.md](docs/E14_CANDIDATO.md).
+Proyecto Godot 4.7.2. Juego **0.8.0-rc1**, E14 aceptada como base. **E15 preparada para revisión final del equipo**: juego, fuentes exactas, reversión, instrucciones y borrador de distribución. No cambia las mecánicas ni publica una versión final. [Guía E15](docs/E15_ENTREGA.md), [informe](docs/evidencias/E15_INFORME.md) y [rutas/hashes de entrega local](docs/evidencias/E15_paquete.json).
 
 ## Probar la entrega actual
 
@@ -43,4 +43,4 @@ E/LT activa Eco; tras obtener H3, mantener conecta Ancla. G/arriba de cruceta al
 - plantillas/TAREA.md y plantillas/BUG.md: fichas para trabajo y revisión.
 - tool_versions.example.json: datos a completar en E01, no configuración ejecutable.
 
-El proyecto conserva V8 y la alfa E12 aceptada como base. E13 aceptada como base para continuar; E14 valida el candidato en el equipo disponible. Banco resonante propuesto y pospuesto por el usuario; no se añade moneda ni tienda. Quedan revisión humana de E14 y E15. No se inventan pruebas físicas de mando ni otro ordenador. Las instrucciones de publicar o contratar servicios no están incluidas en los permisos de trabajo por defecto.
+El proyecto conserva V8 y la alfa E12 aceptada como base. E13 aceptada como base para continuar; E14 valida el candidato en el equipo disponible. Banco resonante propuesto y pospuesto por el usuario; no se añade moneda ni tienda. Quedan las tres revisiones humanas de E15 y la decisión de distribución definitiva. No se inventan pruebas físicas de mando ni otro ordenador. Las instrucciones de publicar o contratar servicios no están incluidas en los permisos de trabajo por defecto.

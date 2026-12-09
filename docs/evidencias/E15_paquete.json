@@ -1,0 +1,30 @@
+{
+  "version": "0.8.0-rc1",
+  "source_commit": "bce047153eee57c1efa512d64af2bb13dcb1cfbd",
+  "packaging_commit": "d274b08d36eba748532cd14156c9767aabe1cf86",
+  "output": "entregas/E15_0.8.0-rc1_20261208_211658",
+  "extracted_game": ".tools/e15_20261208_211658/Extraido/Ecos-del-Ultimo-Horizonte",
+  "source_files_checked": 1117,
+  "inner_files_checked": 10,
+  "archives_crc": "PASS",
+  "artifact_hashes": {
+    "Ecos-0.8.0-rc1-Windows-E15.zip": {
+      "bytes": 49363211,
+      "sha256": "9f9b692a269df8955e5a8cd534661f57ef080ccaa94820e5380e5257b420c071"
+    },
+    "Ecos-Fuentes-0.8.0-rc1-bce0471.zip": {
+      "bytes": 105012458,
+      "sha256": "1580bf121cebc262d574dd02d2ec40efaf756e5fcb783e25fb29257e86a77830"
+    },
+    "Reversion-0.7.1-Pruebas-Windows.zip": {
+      "bytes": 49353583,
+      "sha256": "586f40e96258179716705500775600dfce3d080dadccd4a2267a0c70e56c1927"
+    },
+    "ENTREGA_COMPLETA.zip": {
+      "bytes": 203884442,
+      "sha256": "76d4e138e4c4d26e7f8e521dcee5d25cac723fbaef9ec796e3f0d2fb22edf111"
+    }
+  },
+  "three_human_reviews": "pendientes",
+  "published": false
+}
